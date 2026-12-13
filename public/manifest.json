@@ -1,0 +1,16 @@
+{
+  "name": "Japanese Lifestyle Mastery",
+  "short_name": "JP Mastery",
+  "description": "Learn, understand, and adopt authentic Japanese habits, skills, and philosophies adapted for India & Tamil Nadu.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F3",
+  "theme_color": "#3F624D",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
