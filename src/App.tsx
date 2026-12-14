@@ -2193,6 +2193,120 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "yomikikase-listen-retell",
+    "category": "skills",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Yomikikase",
+    "kanji": "読み聞かせ",
+    "pronunciation": "yo-mi-ki-ka-se",
+    "title": {
+      "en": "Yomikikase — Read aloud, then let the listener retell",
+      "ta": "யோமிகிகாசே — வாசித்துக் காட்டி, கேட்டவரைச் சொல்ல விடுங்கள்",
+      "tanglish": "Yomikikase — Satham-a padi, ketta kadhaiya solla vidu"
+    },
+    "summary": {
+      "en": "Read one short scene aloud, pause once, then check one detail without turning the story into a test.",
+      "ta": "ஒரு சிறிய காட்சியை வாசித்துக் காட்டுங்கள். ஒரு இடத்தில் நிறுத்தி, கதையில் நடந்த ஒன்றைச் சொல்ல விடுங்கள்.",
+      "tanglish": "Oru chinna scene-a read panni, oru pause vidu. Appuram nadandha oru detail-a avanga sollattum."
+    },
+    "englishExplanation": "Yomikikase means reading aloud to a listener. A reading partner supplies the words; the listener can follow the pictures, infer what happened or ask a question. In our adaptation, read a short scene through once and give the listener a quiet moment to describe an event. Separate a detail stated in the story from a guess about what might happen next.",
+    "tamilExplanation": "யோமிகிகாசே என்றால் ஒருவருக்கு வாசித்துக் காட்டுவது. படிக்கிறவர் கதையைச் சொல்கிறார்; கேட்கிறவர் படத்தைப் பார்க்கலாம், நடந்ததை நினைக்கலாம், கேள்வி கேட்கலாம். இந்தப் பயிற்சியில் ஒரு சிறிய காட்சியை முழுதாக வாசித்துவிட்டு, கேட்டவருக்குச் சொல்ல நேரம் கொடுங்க. கதையில் சொன்ன விஷயத்தையும் அடுத்து என்ன நடக்கலாம் என்ற ஊகத்தையும் பிரிச்சுப் பாருங்க.",
+    "tanglishExplanation": "Yomikikase-na orutharukku read panni kaatturadhu. Listener picture-a paakalaam, nadandhadha yosikkalaam, question kekkalaam. Oru chinna scene-a full-aa read pannittu, avanga own words-la solla time kudu. Text-la vandha fact-um, next enna nadakkum-nu guess-um vera.",
+    "historicalBackground": "Japan’s International Library of Children’s Literature, part of the National Diet Library, documents a children’s story-hour program with picture books. Japan’s education ministry lists listening to folktales and stories read aloud among early primary language activities. These are examples of institutional practice, not an origin date or evidence that the method is unique to Japan.",
+    "whyItExists": "Shared reading makes a text available even when a listener is not yet ready to read it independently. A short retell lets both people notice which story detail was heard and which was inferred.",
+    "realLifePractice": "Choose a short passage you may read aloud at home. Read once, pause and invite one free retell. Let the listener pass, or point to a picture instead of speaking.",
+    "scienceAndPsychology": "One accurate detail shows immediate recall for this particular scene. It is not a standardized reading score or proof of long-term retention. Another day, ask for the same detail without first rereading; if the listener is unsure, revisit the relevant sentence with them.",
+    "mythVsReality": {
+      "myth": "The reader has to stop after every sentence and ask a question.",
+      "reality": "The story can flow first. One optional open question is enough to compare what was heard with what was guessed."
+    },
+    "practicalBenefits": [
+      "Use a short shared-reading routine.",
+      "Distinguish a stated fact from a prediction.",
+      "Practice listening without rushing to correct the other person."
+    ],
+    "realLifeStory": "Fictional scene: Mani hears that a notebook was moved under a shelf so rain would not reach it. He says the notebook was lost. His reading partner points back to the sentence about where it was placed, rather than treating the whole retell as wrong.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Read → pause → retell → check",
+      "nodes": [
+        "Read one short scene",
+        "Give the listener a pause",
+        "Invite one detail in their words",
+        "Find the evidence together"
+      ],
+      "caption": "A plausible prediction is not a stated story event. Keep both on the page with different labels."
+    },
+    "indianAdaptation": "Use an original Tamil or English family story or a short permitted picture-book passage. A translation or locally familiar story is an adaptation; you need not imitate Japanese family or school routines.",
+    "stepByStep": [
+      "Use this original two-sentence scene: “It began to rain. Nila placed her notebook under the shelf, then went to close the window.”",
+      "Read the whole scene aloud once. Leave a short pause. Ask, “Where did Nila put the notebook?” Let the listener finish or choose not to answer.",
+      "Find the stated detail together: under the shelf. Then ask one optional prediction: “What might Nila do next?” Label it as a guess, not part of the scene.",
+      "If working solo, read once, cover the scene, and say one detail from memory. Uncover and locate the sentence that supports it."
+    ],
+    "twoMinuteExercise": {
+      "title": "Stated or guessed?",
+      "instruction": "Label “The notebook went under the shelf” as stated. Label “Nila will move it later” as a prediction. Explain what line supports the first label."
+    },
+    "challenges": {
+      "daily": "Try one shared scene and record one detail that the listener chose to retell.",
+      "weekly": "Use an unseen scene, ask the same kind of question, and compare whether you can separate what was stated from what you inferred."
+    },
+    "commonMistakes": [
+      "Correcting the listener before they finish.",
+      "Treating a plausible prediction as a story fact.",
+      "Treating one missed detail as proof that the listener did not understand the story."
+    ],
+    "limitations": "This brief adaptation is not a literacy assessment, not a guaranteed memory intervention, and not a claim about how all Japanese families read. Use age-appropriate text and respect the listener’s decision to stop.",
+    "reflectionQuestions": [
+      "Which sentence supported your retell?",
+      "Was there a place where you added a detail that the story did not state?"
+    ],
+    "memoryTechnique": "Read it, pause, tell it, point to it.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Story hour for children",
+        "creator": "International Library of Children’s Literature"
+      },
+      {
+        "type": "Article",
+        "title": "Japanese language curriculum",
+        "creator": "Ministry of Education, Culture, Sports, Science and Technology, Japan"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Story hour for children",
+        "author": "International Library of Children’s Literature, National Diet Library",
+        "year": "Undated",
+        "note": "Primary description of the library program; not an effectiveness study.",
+        "url": "https://www.kodomo.go.jp/en/promote/activity/storytelling"
+      },
+      {
+        "title": "Chapter 2, Section 1: Japanese Language",
+        "author": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+        "year": "Undated web edition",
+        "note": "Institutional example of listening to stories read aloud in early primary language activities.",
+        "url": "https://www.mext.go.jp/a_menu/shotou/cs/1320015.htm"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "யோமிகிகாசேனா ஒருவருக்கு வாசித்துக் காட்டுவது. ஒரு குட்டிக் காட்சியை முழுசா வாசிச்சுட்டு கொஞ்சம் அமைதியா இருங்க.",
+        "நிலா புத்தகத்தை எங்கே வைத்தா என்று கேளுங்க. பதில் சொல்ல அவசரப்படுத்த வேண்டாம்.",
+        "கதையில் சொன்னது வேறு, அடுத்து என்ன ஆகும்னு நாம நினைக்கிறது வேறு. சொன்ன விஷயத்துக்கு அந்த வரியைப் பார்த்துச் சரிபாருங்க."
+      ],
+      "deepScript": [
+        "ஜப்பானின் தேசிய நாடாளுமன்ற நூலகத்தின் குழந்தைகள் இலக்கியப் பிரிவு, குழந்தைகளுக்கான கதை நேரத்தைப் பதிவு செய்திருக்கிறது. எல்லா குடும்பமும் இப்படித்தான் படிக்கும்னு அதிலிருந்து சொல்ல முடியாது.",
+        "இந்தக் காட்சியைக் கேளுங்க. மழை ஆரம்பிச்சது. நிலா தனது குறிப்பேட்டை அலமாரிக்குக் கீழே வைத்து, ஜன்னலை மூடப் போனா.",
+        "ஒரு நிமிஷம் படத்தை மனசுக்குள்ள நினைச்சுப் பாருங்க. குறிப்பேடு எங்கே போச்சு? அலமாரிக்குக் கீழேன்னு கதையிலேயே இருக்கு. அடுத்து அதை அவள் நகர்த்துவான்னு சொன்னா அது ஊகம்.",
+        "நீங்க தனியா இருந்தா, வரிகளை மறைச்சு ஒரு விவரத்தைச் சொல்லிப் பாருங்க. பிறகு வரியைத் திறந்து சரிபாருங்க. இது இப்போ ஞாபகம் இருந்த ஒரு விஷயத்தைக் காட்டுது; நாளைக்கும் ஞாபகம் இருக்கும்னு உத்தரவாதம் இல்லை."
+      ]
+    }
+  },
 ];
 
 // ============================================================================
