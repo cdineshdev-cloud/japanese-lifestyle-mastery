@@ -1685,6 +1685,352 @@ const LESSONS: Lesson[] = [
         'அதனால உங்க எல்லா நல்ல பழக்கங்களுக்கும் அடித்தளம் 7 முதல் 8 மணி நேர ஆழமான இரவுத் தூக்கம்தான். ராத்திரி தூங்குறதுக்கு 45 நிமிஷம் முன்னாடி போனைத் தள்ளி வச்சு, முகம் கை கால் கழுவி, நாளைக்குச் செய்ய வேண்டிய 3 விஷயங்களைக் குறிச்சு வச்சிட்டுத் தூங்குங்க. இதுதான் உண்மையான ஜப்பானிய ஆரோக்கியம்!'
       ]
     }
+  },
+  {
+    id: 'ichigo-ichie',
+    category: 'mindset',
+    priority: 'Useful',
+    durationMin: 8,
+    jpName: 'Ichigo Ichie',
+    kanji: '一期一会',
+    pronunciation: 'I-chi-go I-chi-e',
+    title: {
+      en: 'Ichigo Ichie — Treasuring Every Unrepeatable Moment',
+      ta: 'இச்சிகோ இச்சியே — மீண்டும் வராத தருணங்களைக் கொண்டாடுதல்',
+      tanglish: 'Ichigo Ichie — Every Moment Is Once-in-a-Lifetime'
+    },
+    summary: {
+      en: 'Rooted in 16th-century tea master Sen no Rikyū and 19th-century statesman Ii Naosuke, Ichigo Ichie trains full presence in everyday meetings and family conversations.',
+      ta: 'ஒரே நபரை நாம் தினமும் சந்தித்தாலும், இன்றைய சந்திப்பு வாழ்க்கையில் ஒரே ஒரு முறை மட்டுமே நிகழ்கிறது என்ற விழிப்புணர்வு.',
+      tanglish: 'Tea master Sen no Rikyu & Ii Naosuke sonna philosophy: even daily family tea-time or friend meeting is unrepeatable — give full presence.'
+    },
+    englishExplanation: 'Ichigo Ichie literally means "one time, one meeting." Even if you meet the same parents, friends, or colleagues every single week, today’s exact moment—with today’s light, mood, and age—will never repeat. Giving your undivided attention without glancing at your phone turns ordinary routines into memorable human moments.',
+    tamilExplanation: 'இச்சிகோ இச்சியே என்றால் "வாழ்க்கையில் ஒரு முறை மட்டுமே நிகழும் சந்திப்பு". நாம தினமும் அம்மா, அப்பா, நண்பர்கள் கூட உட்கார்ந்து காபி குடிக்கலாம். ஆனா இன்னைக்கு சாயங்காலம், இந்த வயசுல, இந்தச் சூழல்ல நடக்கிற உரையாடல் வாழ்க்கையில இன்னொரு தடவை அப்படியே வராது! அதனால யார்கூடப் பேசினாலும் போனைப் பார்க்காம முழு மனசோட இருக்கணும்.',
+    tanglishExplanation: 'Ichigo Ichie na "one time, one meeting." Same friends or family kooda daily pesinaalum, innaiku indha exact moment thirumba varadhu. Phone scroll pannaama full attention koduthaa ordinary tea-time kooda unforgettable-aa maarum.',
+    historicalBackground: 'Traced to 16th-century tea master Sen no Rikyū’s expression "ichigo ni ichido" (one chance in a lifetime, recorded by disciple Yamanoue Sōji), and crystallized in the mid-19th century by Hikone Castle lord and Tairō Ii Naosuke in his treatise "Chanoyu Ichie Shū."',
+    whyItExists: 'Human brains go on autopilot with people we see often, saving our best warmth for rare strangers while neglecting loved ones.',
+    realLifePractice: 'In a traditional Chaji tea gathering, the host cleans every utensil, places one seasonal flower, and greets each guest as if this gathering will never happen again.',
+    scienceAndPsychology: 'Positive psychology research on "savoring" and active-constructive responding shows that undivided presence during ordinary conversations strengthens relationship trust and lowers loneliness.',
+    mythVsReality: {
+      myth: 'Ichigo Ichie only applies to rare once-in-a-lifetime trips or exotic events.',
+      reality: 'Ii Naosuke specifically wrote that it matters most when host and guests see each other frequently—because familiarity breeds carelessness.'
+    },
+    practicalBenefits: [
+      'Deepens warmth with parents, spouses, children, and friends.',
+      'Breaks habitual phubbing (phone-snubbing) at the dining table.',
+      'Reduces future regret by being genuinely present today.'
+    ],
+    realLifeStory: 'In "Chanoyu Ichie Shū," Lord Ii Naosuke wrote that even though host and guests meet often socially, any single day’s gathering can never be repeated identically—so the host must pour sincere heart into preparing the tea and the guest must receive it with equal attentiveness.',
+    diagramType: 'triad',
+    diagramData: {
+      title: 'Practicing Ichigo Ichie Daily',
+      nodes: ['Phone Face-Down', 'Full Eye Contact', 'Sincere Listening'],
+      caption: 'Ordinary conversations become extraordinary when you stop multitasking.'
+    },
+    indianAdaptation: 'During evening filter coffee or dinner with family in Tamil Nadu, place your phone face-down in another room for 20 minutes. Ask one genuine question to your parents or elders and listen without rushing to check WhatsApp.',
+    stepByStep: [
+      'Choose one daily interaction today (breakfast, a phone call with parents, or a tea break with a colleague).',
+      'Put your phone away before starting.',
+      'Notice one small detail—their tone, smile, or story—and respond warmly.',
+      'Close the conversation with genuine gratitude.'
+    ],
+    twoMinuteExercise: {
+      title: '2-Minute Undivided Tea / Coffee Pause',
+      instruction: 'Next time you drink water, tea, or coffee with someone—or even alone—spend 2 full minutes tasting it and listening without touching any screen.'
+    },
+    challenges: {
+      daily: 'Have one 15-minute phone-free conversation with family or a friend today.',
+      weekly: 'Send one thoughtful voice note or message thanking someone for a recent moment.'
+    },
+    commonMistakes: [
+      'Saving full politeness for clients or strangers while rushing family members.',
+      'Trying to photograph every moment instead of living it.'
+    ],
+    limitations: 'Being present does not mean tolerating disrespectful conversations—cherish healthy moments and maintain calm boundaries where needed.',
+    reflectionQuestions: [
+      'Who in my life gets my distracted half-attention because I see them every day?',
+      'What ordinary moment from this week would I miss five years from now?'
+    ],
+    memoryTechnique: 'Ichi-go Ichi-e = "1 Chance, 1 Encounter."',
+    recommendedResources: [
+      { type: 'Article', title: 'Ichi-go ichi-e History (Sen no Rikyū & Ii Naosuke)', creator: 'Wikipedia / Chanoyu Ichie Shū' },
+      { type: 'Article', title: 'The Meaning of Ichigo Ichie', creator: 'Senbird Tea Cultural Guide' }
+    ],
+    citations: [
+      { title: 'Ichi-go ichi-e', author: 'Wikipedia (citing Yamanoue Sōji Ki & Chanoyu Ichie Shū)', year: '2025', note: 'Traces Sen no Rikyū’s 16th-century phrase and Ii Naosuke’s 19th-century tea treatise.', url: 'https://en.wikipedia.org/wiki/Ichi-go_ichi-e' }
+    ],
+    tamilAudio: {
+      quickScript: [
+        'வணக்கம்! நாம அம்மா, அப்பா, நண்பர்கள் கூட தினமும் பேசுறதால, "இன்னொரு நாள் பேசிக்கலாம்"னு போனைப் பார்த்துக்கிட்டே தலையாட்டுவோம். அதுக்கு ஜப்பானியத் தீர்வுதான் இச்சிகோ இச்சியே.',
+        '16-ஆம் நூற்றாண்டுல தேநீர் குரு சென் நோ ரிக்யூவும், 19-ஆம் நூற்றாண்டுல ஈ நவோசுகேவும் சொன்னது: ஒரே ஆளை தினம் பார்த்தாலும், இன்றைய சந்திப்பு வாழ்க்கையில ஒரே ஒரு தடவைதான் நடக்குது!',
+        'இன்னைக்குச் சாயங்காலம் காபி குடிக்கும்போது 10 நிமிஷம் போனைத் தூர வச்சிட்டு, வீட்டுல உள்ளவங்க பேசுறதை முழு மனசோடக் கேட்டுப் பாருங்க!'
+      ],
+      deepScript: [
+        'வணக்கம் நண்பரே! இன்னைக்கு உறவுகளையும் வாழ்க்கையையும் ரொம்ப அழகாக்குற இச்சிகோ இச்சியே என்ற கதையைப் பார்க்கலாம்.',
+        'ஜப்பான்ல ஈ நவோசுகே என்ற ஒரு ஆளுநர் தேநீர் விருந்து பத்தி ஒரு புத்தகம் எழுதினாரு. அதுல அவர் ஒரு ஆழமான விஷயம் சொன்னாரு: "விருந்தினரும் நாமும் அடிக்கடி சந்திச்சாலும், இன்றைய தேநீர் சந்திப்பு மீண்டும் இதே போல ஒருபோதும் திரும்ப வராது."',
+        'நாம என்ன தப்பு பண்ணுறோம்னா, புது ஆளுங்ககிட்ட ரொம்பப் பொறுமையாப் பேசுவோம்; ஆனா தினம் பார்க்குற அம்மா, அப்பா, மனைவி, நண்பர்கள்கிட்ட போனைப் பார்த்துக்கிட்டே அவசரமாப் பேசுவோம்.',
+        'இச்சிகோ இச்சியே நமக்குச் சொல்லித் தர்றது எளிமையானது: யார்கூடப் பேசினாலும் அந்த 10 நிமிஷம் உங்க முழு கவனத்தையும் கொடுங்க. சாதாரணத் தேநீர் நேரம்கூட வாழ்க்கையின் பொக்கிஷமா மாறிடும்.'
+      ]
+    }
+  },
+  {
+    id: 'zanshin-followthrough',
+    category: 'discipline',
+    priority: 'Useful',
+    durationMin: 8,
+    jpName: 'Zanshin',
+    kanji: '残心',
+    pronunciation: 'Zan-shin',
+    title: {
+      en: 'Zanshin — The Art of Calm Follow-Through',
+      ta: 'ஜன்ஷின் — வேலையை முடித்த பிறகும் தொடரும் விழிப்புணர்வு',
+      tanglish: 'Zanshin — Remaining Mind & Clean Follow-Through'
+    },
+    summary: {
+      en: 'In Kyūdō archery and Zen arts, the shot isn’t over when the arrow leaves the bow—Zanshin teaches clean finishing without rushing to the next distraction.',
+      ta: 'ஒரு வேலை முடிந்தவுடன் அவசரமாகத் தாவாமல், கடைசி 10 வினாடிகள் அமைதியாகவும் நேர்த்தியாகவும் நிறைவு செய்யும் ஜப்பானிய ஒழுக்கம்.',
+      tanglish: 'Task mudinja udane careless-aa jump pannaama, calm awareness-oda clean finish kodukkura martial arts & Zen discipline.'
+    },
+    englishExplanation: 'Zanshin literally means "remaining mind" or "lingering spirit." In Japanese archery (Kyūdō), an archer holds calm posture and focus even after the arrow hits the target. In daily work, most errors happen in the final 5%—forgetting to attach a file, leaving tools scattered, or slamming a laptop shut without noting tomorrow’s next step.',
+    tamilExplanation: 'ஜன்ஷின் என்றால் "எஞ்சியிருக்கும் விழிப்புணர்வு". ஜப்பானிய வில்வித்தையில அம்பு இலக்கைத் தொட்ட பிறகும், வில்லாளி உடனே திரும்பாம சில விநாடிகள் அமைதியா நின்னு கவனிப்பாரு. நம்ம வாழ்க்கையில நிறையத் தப்புகள் வேலை முடியுற கடைசி 5% நேரத்துலதான் நடக்குது — ஈமெயில்ல ஃபைல் இணைக்க மறக்குறது, பேனாவை மூடாம போடுறது. கடைசி வரைக்கும் அமைதியா முடிக்கிறதுதான் ஜன்ஷின்.',
+    tanglishExplanation: 'Zanshin na "remaining mind." Kyudo archery-la arrow release aanadhukappuramum archer calm posture maintain pannuvaaru. Namma life-la most mistakes last 5% rush-la dhaan nadakkudhu — attachment miss panradhu, clean-up skip panradhu. Clean finish dhaan Zanshin.',
+    historicalBackground: 'Rooted in classical Japanese martial arts (Budō—Kyūdō, Kendō, Aikidō, Karate) and Zen arts (Chadō, Shodō). An old samurai proverb captures it: "When the battle is over, tighten the chin strap" (Katte kabuto no o o shimeyo).',
+    whyItExists: 'Premature relaxation right as a task ends causes careless mistakes, dropped commitments, and mental clutter that bleeds into the next activity.',
+    realLifePractice: 'After writing a calligraphy stroke, holding the brush briefly; after finishing a meeting, taking 60 seconds to summarize action items; after cooking, wiping the stove cleanly.',
+    scienceAndPsychology: 'Closing a cognitive loop cleanly (Zeigarnik effect resolution) reduces lingering background anxiety and prevents transition errors between tasks.',
+    mythVsReality: {
+      myth: 'Zanshin means staying tense and paranoid 24 hours a day.',
+      reality: 'Martial arts teachers define Zanshin as relaxed, alert presence—calm posture without stiffness.'
+    },
+    practicalBenefits: [
+      'Eliminates silly "last-second" errors in emails, exams, and coding.',
+      'Leaves every workspace ready for your future self.',
+      'Creates calm mental transitions between work and family time.'
+    ],
+    realLifeStory: 'In Japanese Kyūdō competitions, an archer can hit the center of the target and still lose points if they drop their posture carelessly the moment the arrow leaves the bow—because true mastery includes how you finish.',
+    diagramType: 'stages',
+    diagramData: {
+      title: 'The 3-Beat Zanshin Finish',
+      nodes: ['Complete Core Task', 'Pause & Verify (5 Sec)', 'Reset Space / Note Next Step'],
+      caption: 'How you finish one task shapes how you start the next.'
+    },
+    indianAdaptation: 'Before sending any important WhatsApp, email, or UPI payment, practice a 5-second Zanshin check (verify recipient, amount, attachment). After closing your study/work session, take 30 seconds to cap pens, close extra tabs, and write tomorrow’s #1 starting line.',
+    stepByStep: [
+      'Finish your current task.',
+      'Instead of immediately grabbing your phone, pause for 5 slow seconds.',
+      'Double-check the final 5% (attachment, spelling, shut-off switch, clean desk).',
+      'Transition calmly to the next activity.'
+    ],
+    twoMinuteExercise: {
+      title: '2-Minute Clean Shutdown',
+      instruction: 'Look at your current browser tabs or desk. Close 3 finished tabs/items cleanly and write down the exact first step for your next work session.'
+    },
+    challenges: {
+      daily: 'Apply a 5-second Zanshin verification pause before hitting Send on important messages today.',
+      weekly: 'Practice a clean 1-minute shutdown ritual at the end of every workday this week.'
+    },
+    commonMistakes: [
+      'Confusing Zanshin with anxious over-checking—one calm 5-second check is enough.',
+      'Rushing straight from one call/task into the next with zero transition breath.'
+    ],
+    limitations: 'Avoid turning Zanshin into obsessive-compulsive re-checking of locks or messages 10 times; one calm verification is the sweet spot.',
+    reflectionQuestions: [
+      'Which "last-5% rush" mistake happens to me most often?',
+      'How would my evenings feel if I closed work cleanly every day?'
+    ],
+    memoryTechnique: 'Zanshin = "Zen Finish" — pause 5 seconds after the finish line.',
+    recommendedResources: [
+      { type: 'Article', title: 'The Meaning of Zanshin in Martial Arts & Life', creator: 'WSKF / Karate Philosophy' },
+      { type: 'Article', title: 'The Samurai’s Path: Embracing Zen and Zanshin', creator: 'Tozando Cultural Blog (2026)' }
+    ],
+    citations: [
+      { title: 'The Five Spirits of Budo: Zanshin', author: 'Karate Philosophy', year: '2025', note: 'Explains Zanshin (残心) across Kyūdō, Kendō, Aikidō, Chadō, and Shodō.', url: 'https://www.karatephilosophy.com/the-five-spirits-of-budo-cultivating-the-martial-mindset-for-karate-and-life-part-1/' }
+    ],
+    tamilAudio: {
+      quickScript: [
+        'வணக்கம்! ஒரு வேலையை 95% சூப்பரா செஞ்சிட்டு, கடைசி 5%-ல அவசரப்பட்டுச் சொதப்பி இருக்கீங்களா? அதுக்கு ஜப்பானியத் தீர்வுதான் ஜன்ஷின்.',
+        'ஜப்பானிய வில்வித்தையில அம்பு இலக்கைத் தொட்ட பிறகும், வில்லாளி உடனே திரும்பாம சில விநாடிகள் அமைதியா நின்னு கவனிப்பாரு.',
+        'நாமும் முக்கியமான ஈமெயில், யூபிஐ பணம் அனுப்புறது, இல்லன்னா படிப்பை முடிக்கிறதுக்கு முன்னாடி 5 விநாடி நிறுத்திச் சரிபார்த்தா, கடைசி நிமிஷத் தப்புகள் முற்றிலும் மறையும்!'
+      ],
+      deepScript: [
+        'வணக்கம் நண்பரே! ஜப்பானியத் தற்காப்புக் கலைகள்ல ஒரு பழமொழி இருக்கு: "போர் முடிந்த பிறகு, தலைக்கவசத்தின் கயிற்றை இறுக்கிக் கட்டு!" இதைத்தான் ஜன்ஷின்னு சொல்றாங்க.',
+        'ஜன்ஷின் என்றால் "எஞ்சியிருக்கும் விழிப்புணர்வு". நாம பல நேரங்கள்ல ஒரு தேர்வு எழுதி முடிச்சதும் கடைசிப் பக்கத்தைச் சரிபார்க்காம, இல்லன்னா ஆபீஸ் வேலை முடிஞ்சதும் மேசையைச் சுத்தம் பண்ணாம அவசரமா எந்திரிச்சு ஓடுவோம்.',
+        'அந்த அவசரத்துலதான் முக்கியமான ஃபைல் இணைக்க மறக்குறது, சாவியைத் தொலைக்கிறது எல்லாம் நடக்குது. ஜன்ஷின் சொல்றது: எந்த வேலையும் அது சுத்தமா முடிக்கப்படுற வரைக்கும் முடியல! இன்னைக்கு ஒவ்வொரு வேலையையும் முடிக்கும்போது 5 விநாடி அமைதியா மூச்சு விட்டு நிறைவு செஞ்சு பாருங்க.'
+      ]
+    }
+  },
+  {
+    id: 'poka-yoke-systems',
+    category: 'discipline',
+    priority: 'Essential',
+    durationMin: 8,
+    jpName: 'Poka-Yoke',
+    kanji: 'ポカヨケ',
+    pronunciation: 'Po-ka Yo-ke',
+    title: {
+      en: 'Poka-Yoke — Mistake-Proofing Your Daily Life',
+      ta: 'போக்கா-யோக்கே — தவறுகளே நடக்காமல் தடுக்கும் அமைப்புகள்',
+      tanglish: 'Poka-Yoke — Mistake-Proofing Systems Over Willpower'
+    },
+    summary: {
+      en: 'Invented at Toyota by Shigeo Shingo in the 1960s: stop blaming yourself for human forgetfulness and design simple physical or digital guardrails.',
+      ta: 'மனிதர்கள் மறப்பது இயல்பு; நம்மை நாமே திட்டிக்கொள்வதற்குப் பதிலாகத் தவறு நடக்காதபடி சூழலை வடிவமைக்கும் டொயோட்டா முறை.',
+      tanglish: 'Toyota engineer Shigeo Shingo (1960s) create panna mistake-proofing method — blame willpower illaama, error nadakkaadha setup design panradhu.'
+    },
+    englishExplanation: 'Poka-Yoke means "avoiding inadvertent errors." Toyota industrial engineer Shigeo Shingo realized that scolding workers for forgetting a screw never works—because humans get tired or distracted. Instead, he designed simple pins, trays, and sensors so an error is physically impossible or immediately obvious (just like a USB-C/HDMI plug or a car that won’t start unless the brake is pressed).',
+    tamilExplanation: 'போக்கா-யோக்கே என்றால் "கவனக்குறைவால் நடக்கும் தவறுகளைத் தடுக்கும் அமைப்பு". 1960-ல டொயோட்டா பொறியாளர் ஷிகியோ ஷிங்கோ ஒரு உண்மையைக் கண்டுபிடிச்சாரு: "கவனமா இரு"னு திட்டுறதால தப்பு நிக்காது; மனுஷங்க மறக்கிறது இயல்பு. அதுக்குப் பதிலா தப்பே நடக்க முடியாதபடி சின்ன மாற்றம் செய்யணும் — உதாரணமா சிம் கார்டு ஒரே திசையில மட்டும் போற மாதிரி வெட்டு இருக்கிறது போக்கா-யோக்கேதான்!',
+    tanglishExplanation: 'Poka-Yoke na "mistake-proofing." 1960s-la Toyota engineer Shigeo Shingo sonnadhu: "be careful" nu blame panradhu waste — system-a design pannunga. SIM card notch, microwave auto-off, keys hanging right by the front door — idhellam daily life Poka-Yoke dhaan!',
+    historicalBackground: 'Formalized by Shigeo Shingo at Toyota in the 1960s. Originally called "baka-yoke" (fool-proofing), Shingo renamed it "poka-yoke" (from a shogi chess term meaning avoiding an accidental blunder) to respect workers and focus on fixing processes rather than blaming people.',
+    whyItExists: 'Relying on willpower and memory alone fails when you are stressed, sleepy, or busy.',
+    realLifePractice: 'Using a 2-slot tray where parts only fit one way, setting automatic bill reminders, or keeping daily medicine right beside your morning water bottle.',
+    scienceAndPsychology: 'Behavioral design shows that "forcing functions" and environmental defaults outperform conscious intention by removing reliance on fallible prospective memory.',
+    mythVsReality: {
+      myth: 'Poka-Yoke is only for factory machines and software engineers.',
+      reality: 'Every household uses Poka-Yoke: putting your umbrella inside your shoe bag on rainy days or turning off app notifications during study hours.'
+    },
+    practicalBenefits: [
+      'Eliminates recurring daily annoyances (forgetting keys, missing bills, doomscrolling).',
+      'Replaces self-blame with smart, compassionate environment design.',
+      'Saves mental energy for creative work.'
+    ],
+    realLifeStory: 'When assembly workers at a factory occasionally forgot to install a spring under a switch, Shigeo Shingo didn’t lecture them—he had workers place the exact 2 springs in a small dish before assembling each unit; if a spring remained in the dish, they instantly knew one was missed.',
+    diagramType: 'cycle',
+    diagramData: {
+      title: 'Designing a Personal Poka-Yoke',
+      nodes: ['Spot Recurring Slip', 'Stop Blaming Willpower', 'Add Physical/Digital Guardrail', 'Error Becomes Impossible'],
+      caption: 'Fix the environment, not your self-esteem.'
+    },
+    indianAdaptation: 'Tired of forgetting your helmet, keys, or lunchbox in the morning? Hang a wall hook right by the main door latch (Poka-Yoke!). Keep your phone charger in the living room instead of beside your pillow so midnight scrolling becomes physically inconvenient. Use auto-pay or calendar alerts for EB/rent bills.',
+    stepByStep: [
+      'Write down ONE small mistake you repeated 3+ times this month.',
+      'Ask: "What physical cue or digital block would prevent this automatically?"',
+      'Set up that guardrail in 2 minutes (e.g., door hook, app timer, pill box, checklist).',
+      'Test it for 7 days and refine if needed.'
+    ],
+    twoMinuteExercise: {
+      title: '2-Minute Guardrail Setup',
+      instruction: 'Pick one recurring slip (like late-night phone scrolling or forgetting water). Move one object in your room right now—put the water bottle on your desk and the phone charger across the room.'
+    },
+    challenges: {
+      daily: 'Use one physical Poka-Yoke cue today instead of relying on memory.',
+      weekly: 'Mistake-proof 3 recurring friction points in your study, finances, or home.'
+    },
+    commonMistakes: [
+      'Building overly complicated systems that take more effort than the habit itself.',
+      'Continuing to scold yourself ("I am so careless") instead of redesigning the cue.'
+    ],
+    limitations: 'Don’t over-automate life so much that you stop paying attention in safety-critical situations like driving.',
+    reflectionQuestions: [
+      'What recurring mistake have I been blaming on "laziness" that just needs a better setup?',
+      'Which single object in my room, if moved 3 meters, would instantly improve my evening?'
+    ],
+    memoryTechnique: 'Poka-Yoke = "Put Guardrails, Not Guilt."',
+    recommendedResources: [
+      { type: 'Article', title: 'Poka-Yoke (Mistake-Proofing) Origins & Examples', creator: 'Wikipedia / Shigeo Shingo' },
+      { type: 'Article', title: 'A Complete Guide to Poka-Yoke in Six Sigma', creator: 'SixSigma.us (2024)' }
+    ],
+    citations: [
+      { title: 'Poka-yoke', author: 'Wikipedia (Shigeo Shingo / Toyota Production System)', year: '2025', note: 'Documents 1960s origin, rename from baka-yoke, and forcing-function examples.', url: 'https://en.wikipedia.org/wiki/Poka-yoke' },
+      { title: 'A Complete Guide to Poka-Yoke in Six Sigma', author: 'SixSigma.us', year: '2024', note: 'Details Shigeo Shingo’s shift from blaming workers to fixing process design.', url: 'https://www.6sigma.us/lean-tools/poka-yoke-six-sigma/' }
+    ],
+    tamilAudio: {
+      quickScript: [
+        'வணக்கம்! அடிக்கடி சாவி மறந்து போகுதா, இல்லன்னா ராத்திரி போன் பார்த்துட்டே தூங்க லேட் ஆகுதா? உங்களை நீங்களே திட்டிக்காதீங்க — டொயோட்டா பொறியாளர் ஷிகியோ ஷிங்கோ சொல்லிக் கொடுத்த போக்கா-யோக்கே முறையைப் பயன்படுத்துங்க.',
+        'மனுஷங்க மறக்கிறது இயல்பு. அதனால "நினைவா இருக்கணும்"னு முயற்சி பண்ணாம, தப்பே நடக்காத மாதிரி சின்ன அமைப்பை உருவாக்குங்க.',
+        'போன் சார்ஜரைப் படுக்கைக்குப் பக்கத்துல வைக்காம ஹால்ல வைங்க; சாவியைக் கதவு தாழ்ப்பாள் பக்கத்துலயே மாட்டுங்க — இதுதான் வாழ்க்கையை எளிதாக்குற போக்கா-யோக்கே!'
+      ],
+      deepScript: [
+        'வணக்கம் நண்பரே! 1960-ல டொயோட்டா தொழிற்சாலையில ஷிகியோ ஷிங்கோ என்ற பொறியாளர் ஒரு பெரிய மாற்றத்தைக் கொண்டு வந்தாரு.',
+        'தொழிலாளர்கள் ஒரு சுவிட்ச்ல ஸ்பிரிங் போட மறந்தப்போ, மேலாளர்கள் அவங்களைத் திட்டினாங்க. ஆனா ஷிங்கோ, "மனுஷங்க சோர்வாகும்போது மறப்பது இயல்பு; அவங்களைத் திட்டாதீங்க"னு சொல்லி, ஒவ்வொரு யூனிட்டுக்கும் ரெண்டு ஸ்பிரிங்கை ஒரு சின்னத் தட்டுல வைக்கச் சொன்னாரு. தட்டுல ஸ்பிரிங் மிஞ்சினா, போட மறந்துட்டோம்னு உடனே தெரிஞ்சுடும்!',
+        'இதைத்தான் போக்கா-யோக்கே — அதாவது தவறு நடக்காமல் தடுக்கும் அமைப்புனு சொல்றாங்க. நம்ம தமிழ்நாட்டு வாழ்க்கையில இதை எப்படிப் பயன்படுத்தலாம்? ராத்திரி போன் பார்க்கிறதைத் தவிர்க்க, சார்ஜரைப் படுக்கையறைக்கு வெளியே வைங்க. காலையில தண்ணி குடிக்க மறக்குறீங்களா, எழுந்தவுடனே பல் தேய்க்குற இடத்துலயே ஒரு பாட்டில் தண்ணி வைங்க. மன உறுதியை நம்புறதை விடச் சூழலை புத்திசாலித்தனமா வடிவமைக்கிறது ரொம்பச் சுலபம்!'
+      ]
+    }
+  },
+  {
+    id: 'miya-daiku-ryoanji',
+    category: 'art',
+    priority: 'Optional',
+    durationMin: 9,
+    jpName: 'Miya-daiku & Karesansui',
+    kanji: '宮大工・枯山水',
+    pronunciation: 'Mi-ya Dai-ku & Ka-re-san-sui',
+    title: {
+      en: 'Miya-daiku & Ryōan-ji — Invisible Integrity & Quiet Perspective',
+      ta: 'மியா-தைக்கு & ரியோவான்-ஜி — யாரும் பார்க்காத இடத்திலும் நேர்மை',
+      tanglish: 'Miya-daiku & Ryōan-ji — Hidden Craft & Perspective'
+    },
+    summary: {
+      en: 'Learn from 1,300-year-old nail-free wooden joinery at Hōryū-ji and Kyoto’s Ryōan-ji rock garden (where only 14 of 15 stones can be seen at once).',
+      ta: 'ஆணிகள் இன்றி 1,300 ஆண்டுகள் நிற்கும் ஹோரியு-ஜி கோவில் மரவேலைப்பாடும், 15 கற்களில் 14 மட்டுமே தெரியும் ரியோவான்-ஜி தோட்டத்தின் வாழ்க்கைப் பாடமும்.',
+      tanglish: '1,300+ years nail-illama nikkira Horyu-ji Miya-daiku carpentry & Kyoto Ryoan-ji 15 stones Zen lesson.'
+    },
+    englishExplanation: 'Two extraordinary Japanese cultural treasures teach quiet wisdom. First, Japan’s traditional temple carpenters (Miya-daiku) built structures like Hōryū-ji’s 607 CE five-story pagoda without metal nails—using hidden interlocking wood joints (shiguchi and tsugite) perfected where no eye will ever see. Second, Kyoto’s 15th-century Ryōan-ji Karesansui (dry rock garden) arranges 15 stones so that from any spot on the veranda, at least one stone stays hidden—reminding us that human perspective is always incomplete.',
+    tamilExplanation: 'ஜப்பானோட ரெண்டு அற்புதமான வரலாற்றுக் கதைகள்: முதல் கதை, நாராவுல இருக்கிற ஹோரியு-ஜி கோவில் 1,300 வருஷத்துக்கு மேல ஒரு இரும்பு ஆணி கூட இல்லாம நிலநடுக்கங்களையும் தாண்டி நிக்குது! அதைக் கட்டின "மியா-தைக்கு" தச்சர்கள், வெளிய தெரியாத உள் இணைப்புகள்தான் கட்டிடத்தைத் தாங்குதுன்னு அங்கேயே அதிகக் கவனம் செலுத்தினாங்க. ரெண்டாவது கதை, கியோட்டோவின் ரியோவான்-ஜி கல் தோட்டம் — அங்க 15 கற்கள் இருக்கு, ஆனா எந்தக் கோணத்துல இருந்து பார்த்தாலும் 14 கற்கள்தான் தெரியும்! மனிதப் பார்வை எப்பவுமே முழுமையற்றதுங்கிற பணிவை இது கற்றுத் தருது.',
+    tanglishExplanation: 'Two amazing Japanese stories: (1) Nara Horyu-ji temple (607 CE) stands 1,300+ years without a single nail—Miya-daiku carpenters perfected hidden wood joints nobody can see! (2) Kyoto Ryoan-ji garden has 15 stones, but from any veranda angle only 14 are visible—reminding us we never see the whole truth from one angle.',
+    historicalBackground: 'Hōryū-ji’s five-story pagoda (dated to 607 CE, UNESCO World Heritage Site) showcases earthquake-resilient dry-wood joinery guarded by master carpenters like Tsunekazu Nishioka. Ryōan-ji Temple in Kyoto (founded 1450 by Hosokawa Katsumoto, rock garden c. late 15th century) is one of the world’s finest Karesansui gardens.',
+    whyItExists: 'To remind craftspeople that true quality lives in invisible foundations, and to remind thinkers that humility comes from knowing we only see 14 of the 15 stones.',
+    realLifePractice: 'Doing honest work even when nobody is grading or watching (hidden joinery), and pausing during an argument to ask: "Which 15th stone am I missing from my angle?"',
+    scienceAndPsychology: 'Intellectual humility—recognizing the limits of one’s current viewpoint—is strongly linked to better problem-solving, lower polarization, and deeper creative insight.',
+    mythVsReality: {
+      myth: 'Traditional wooden joinery alone guarantees every old Japanese house survives all earthquakes.',
+      reality: 'While Hōryū-ji’s engineered pagoda endured 13 centuries, modern seismic engineering (shin-taishin 1981) remains essential because heavy-roofed older homes suffered heavily in the 1995 Kobe quake.'
+    },
+    practicalBenefits: [
+      'Inspires quiet pride in doing unseen foundational work cleanly.',
+      'De-escalates arguments by reminding you that another angle reveals the hidden stone.',
+      'Brings calm appreciation for minimalist design and silence.'
+    ],
+    realLifeStory: 'Master carpenter Tsunekazu Nishioka, who guarded Hōryū-ji’s restoration, left a famous precept: "Read each timber’s character, not merely its measurements"—understanding the living material rather than forcing a rigid template.',
+    diagramType: 'triad',
+    diagramData: {
+      title: 'Craft & Perspective Lessons',
+      nodes: ['Unseen Integrity (Miya-daiku)', 'Read Context Not Just Rules', '14 of 15 Stones (Humility)'],
+      caption: 'True mastery builds strong invisible foundations and stays humble.'
+    },
+    indianAdaptation: 'Like Tamil Nadu’s magnificent Chola stone temples (Brihadeeswarar Temple) built with interlocking stone precision without mortar, Japan’s Miya-daiku honors timeless craftsmanship. Apply it to your studies, coding, or business: write clean code/notes even when no manager checks, and in family disagreements remember "the 15th stone"—listen to the other person’s angle before judging.',
+    stepByStep: [
+      'Pick one "unseen foundation" in your work today (clean notes, honest accounting, well-documented code) and make it tidy.',
+      'Next time you feel 100% certain in a disagreement, pause and ask: "What is the 15th stone visible only from their side?"',
+      'Spend 3 minutes gazing at a quiet natural scene without analyzing it.'
+    ],
+    twoMinuteExercise: {
+      title: '2-Minute 15th-Stone Perspective Shift',
+      instruction: 'Think of one person you disagreed with recently. Spend 2 minutes calmly imagining what the situation looks like from their seat on the veranda.'
+    },
+    challenges: {
+      daily: 'Do one piece of invisible foundational work cleanly without seeking credit.',
+      weekly: 'Practice the "15th Stone" question in one tough conversation this week.'
+    },
+    commonMistakes: [
+      'Only putting effort into flashy surface presentation while neglecting fundamentals.',
+      'Assuming your single viewpoint holds all 15 stones.'
+    ],
+    limitations: 'Historical admiration shouldn’t stop us from using modern safety standards (such as seismic engineering or modern ergonomics) where needed.',
+    reflectionQuestions: [
+      'Where in my life am I polishing the outside while neglecting the hidden joints?',
+      'What "15th stone" might I be missing in a current problem?'
+    ],
+    memoryTechnique: 'Hōryū-ji = "Hidden Joinery"; Ryōan-ji = "Remember 14/15 Perspective."',
+    recommendedResources: [
+      { type: 'Article', title: 'Ryōan-ji Rock Garden: The Fifteen Stones You Can’t All See', creator: 'Studio Matrx (2026)' },
+      { type: 'Article', title: 'Japan’s Culture of Prevention & Hōryū-ji Carpentry', creator: 'MDPI Sustainability (2022)' }
+    ],
+    citations: [
+      { title: 'Ryōan-ji Rock Garden: The Fifteen Stones You Can’t All See', author: 'Studio Matrx', year: '2026', note: 'Documents 5-2-3-2-3 stone composition, 14-visible-from-any-veranda-seat design, and Van Tonder et al. (Nature, 2002).', url: 'https://www.studiomatrx.org/architecture-canon/ryoan-ji-rock-garden' },
+      { title: 'Japan’s Culture of Prevention (Hōryū-ji 607 CE Carpentry)', author: 'MDPI Sustainability', year: '2022', note: 'Documents Miya-daiku nail-free interlocking joinery and Hōryū-ji pagoda.', url: 'https://www.mdpi.com/2071-1050/14/21/13742' }
+    ],
+    tamilAudio: {
+      quickScript: [
+        'வணக்கம்! இன்னைக்கு ஜப்பானோட ரெண்டு அற்புதமான கதைகளைக் கேட்கலாம்.',
+        'முதல் கதை: நாராவுல இருக்கிற ஹோரியு-ஜி கோவில் 1,300 வருஷமா ஒரு இரும்பு ஆணி கூட இல்லாம நிக்குது! அதைக் கட்டின மியா-தைக்கு தச்சர்கள், வெளிய யாருக்கும் தெரியாத உள் இணைப்புகள்லதான் அதிக நேர்மையைக் காட்டினாங்க.',
+        'ரெண்டாவது கதை: கியோட்டோ ரியோவான்-ஜி தோட்டத்துல 15 கற்கள் இருக்கு — ஆனா எந்தப் பக்கத்துல இருந்து பார்த்தாலும் 14 கற்கள்தான் தெரியும்! வாழ்க்கையில நமக்கு எல்லாம் தெரியாதுங்கிற பணிவை இது சொல்லித் தருது!'
+      ],
+      deepScript: [
+        'வணக்கம் நண்பரே! நம்ம தஞ்சாவூர் பெரிய கோவில் மாதிரி, ஜப்பானோட ஹோரியு-ஜி கோவில் கட்டிடக்கலையின் அதிசயம். 607-ஆம் வருஷம் கட்டப்பட்ட இந்த மரக் கோவில், இரும்பு ஆணியே இல்லாம மரத்தை மரத்தோட பூட்டி 1,300 வருஷமா நிலநடுக்கங்களைத் தாங்கி நிக்குது.',
+        'அந்தக் கோவிலைப் பாதுகாத்த தலைமைத் தச்சர் சுனேகாசு நிஷியோக்கா சொன்ன அழகான வார்த்தை: "மரத்தோட அளவை மட்டும் பார்க்காதே; அந்த மரத்தோட குணத்தைப் படி!" நாம வேலை செய்யும்போது யாரும் பார்க்காத இடத்துலயும் நேர்மையா அடித்தளம் போட்டா, நம்ம வளர்ச்சி காலத்தைத் தாண்டி நிற்கும்.',
+        'அதேபோல கியோட்டோவின் ரியோவான்-ஜி கல் தோட்டத்துல 15 கற்கள் இருக்கு. ஆனா நீங்க எந்த இடத்துல உட்கார்ந்து பார்த்தாலும் 14 கற்கள்தான் கண்ணுக்குத் தெரியும்; ஒண்ணு மறைஞ்சிருக்கும். ஒரு விவாதம் வரும்போது, "என் இடத்துல இருந்து 14 கல் தான் தெரியுது; அவங்க இடத்துல இருந்து அந்த 15-வது கல் தெரியலாம்"னு நினைச்சுப் பாருங்க — வாழ்க்கை ரொம்ப அமைதியாகும்.'
+      ]
+    }
   }
 ];
 
