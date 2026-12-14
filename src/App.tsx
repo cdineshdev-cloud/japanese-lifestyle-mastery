@@ -2761,6 +2761,120 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "tenugui-use-and-air",
+    "category": "lifestyle",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Tenugui",
+    "kanji": "手ぬぐい",
+    "pronunciation": "teh-noo-goo-ee",
+    "title": {
+      "en": "Tenugui — Give a damp cloth room",
+      "ta": "தெனுகுய் — ஈரத் துணியை விரித்து வையுங்கள்",
+      "tanglish": "Tenugui — Eera thuniya virichu vai"
+    },
+    "summary": {
+      "en": "Explore a versatile Japanese cotton cloth and compare two ways to set out a damp spot.",
+      "ta": "பல பயன்பாடுகள் கொண்ட ஜப்பானிய பருத்தித் துணியை அறிந்து, ஈரப் பகுதியை இரண்டு முறையில் வைத்து ஒப்பிடுங்கள்.",
+      "tanglish": "Japanese cotton cloth-a eppadi use panraanga nu paaru; eeramaana paguthiya rendu layout-la compare pannu."
+    },
+    "englishExplanation": "A tenugui is a Japanese flat-woven cotton cloth. It can be used for wiping hands and can also be worn as a head wrap. This lesson picks one everyday use instead of asking you to buy a tenugui. After wiping with a clean cloth, notice which part is damp. Compare what happens when that part is exposed and when it is tucked inside a loose fold. Keep the cloth out of the way and use a tray so it cannot drip on the floor.",
+    "tamilExplanation": "தெனுகுய் என்பது ஜப்பானிய பருத்தித் துணி. கைகளைத் துடைக்கவும் தலையில் கட்டவும் இதைப் பயன்படுத்தியிருக்கிறார்கள். இந்தப் பயிற்சிக்கு வீட்டிலுள்ள சுத்தமான பருத்தித் துணி போதும். ஈரப் பகுதியை ஒரு முறை திறந்து வைத்தும், மற்றொரு முறை தளர்வாக மடிப்புக்குள் வைத்தும் பாருங்கள். இரண்டிலும் ஒரே நேரம் கழித்து அந்தப் பகுதியைச் சரிபாருங்கள்.",
+    "tanglishExplanation": "Tenugui-na Japanese cotton thuni. Kai thudaikka, thalai-la katta maadhiri pala use irukku. Indha practice-ku veetula irukkura clean cotton thuni podhum. Eera paguthiya oru trial-la open-aa vai. Innoru trial-la loose fold-kulla vai. Rendu trial-layum ore wait time mudinja appuram adhe paguthiya check pannu.",
+    "historicalBackground": "Japan National Tourism Organization documents hand wiping and several other uses for tenugui. Niponica also records uses such as a hand towel and head wrap. These are examples of a versatile cloth, not evidence that every household uses it the same way or follows one traditional drying rule.",
+    "whyItExists": "One lightweight cloth can serve several practical purposes. The habit to borrow here is to notice what state it is in after use and choose where to put it next.",
+    "realLifePractice": "After wiping, return the clean cloth to a dedicated place and leave the damp area visible. Decide whether this makes it easier to notice before reusing the cloth.",
+    "scienceAndPsychology": "The comparison changes only the arrangement. A rough touch comparison gives local evidence, not an evaporation rate or a sanitation result. Room conditions, cloth thickness and starting wetness can change what you observe.",
+    "mythVsReality": {
+      "myth": "A tenugui will always dry in a fixed amount of time.",
+      "reality": "The material and conditions matter. Record what you actually observe; the result may be unclear."
+    },
+    "practicalBenefits": [
+      "Give a damp cloth a consistent spot after using it.",
+      "Compare two arrangements with equipment already at home.",
+      "Record 'no clear difference' when the check is inconclusive."
+    ],
+    "realLifeStory": "Fiction: Devi wipes her hands after rinsing a cup. The cloth looks dry on the outside of a loose fold, but its hidden corner still feels damp. She starts checking the damp corner, not the outer face.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Spot → arrange → wait → check",
+      "nodes": [
+        "Dampen one marked corner",
+        "Compare exposed and loosely folded",
+        "Wait the same time",
+        "Check the same patch"
+      ],
+      "caption": "Use a few drops of clean water and an ordinary washable tray, away from electronics."
+    },
+    "indianAdaptation": "Use a small clean cotton hand towel or handkerchief you already own. This borrows a reuse habit; it does not rename that cloth or put one culture’s label on another.",
+    "stepByStep": [
+      "Mark a corner on a scrap of paper next to the cloth. Add the same small number of drops of clean water to that corner of the cloth each trial.",
+      "Place the cloth on a clean tray with the damp corner exposed. Set a short timer and record how the same corner feels at the end.",
+      "Let the cloth dry fully and repeat with the same starting amount and wait time, this time tucking the corner into a loose fold in the same spot.",
+      "Write what you observed: exposed felt less damp, folded felt less damp, or no clear difference. If the room conditions changed, note that too."
+    ],
+    "twoMinuteExercise": {
+      "title": "Which patch would you check?",
+      "instruction": "The fold looks dry from outside. Point to the corner that was actually damp and predict what you’ll check when the timer ends."
+    },
+    "challenges": {
+      "daily": "Give a hand cloth one place to rest after use and notice where the damp patch is.",
+      "weekly": "Repeat on a comparable day. Record an inconclusive result instead of guessing."
+    },
+    "commonMistakes": [
+      "Touching two different patches and comparing them.",
+      "Starting one trial with a wetter cloth.",
+      "Treating a dry-feeling patch as proof of cleanliness."
+    ],
+    "limitations": "This is a clean-water cloth comparison, not a hygiene, disinfecting or product-performance test. Avoid dye-testing, heaters or electrical equipment.",
+    "reflectionQuestions": [
+      "Why check the same patch in both arrangements?",
+      "What would make this trial inconclusive?"
+    ],
+    "memoryTechnique": "Spot, spread, check: know where the water started before comparing the result.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Tenugui hand towels",
+        "creator": "Japan National Tourism Organization"
+      },
+      {
+        "type": "Article",
+        "title": "Souvenirs of Japan: Tenugui",
+        "creator": "Web Japan / Niponica"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Tenugui hand towels",
+        "author": "Japan National Tourism Organization",
+        "year": "Undated web copy",
+        "note": "Documents flat-woven cotton and uses as a towel or handkerchief.",
+        "url": "https://www.japan.travel/en/japan-magazine/2007_tenugui/"
+      },
+      {
+        "title": "Souvenirs of Japan: Tenugui",
+        "author": "Web Japan / Niponica",
+        "year": "Issue 19",
+        "note": "Describes several ways to use the cloth, including wiping and a head wrap.",
+        "url": "https://web-japan.org/niponica/pdf/niponica19/no19_en.pdf#page=15"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "தெனுகுய் ஒரு ஜப்பானிய பருத்தித் துணி.",
+        "நம்ம பயிற்சிக்கு வீட்டில இருக்கிற சுத்தமான துணியே போதும்.",
+        "ஈரம் பட்ட அதே மூலையை இரண்டு முறையும் பார்த்து ஒப்பிடுங்க."
+      ],
+      "deepScript": [
+        "துணியின் ஒரு மூலையில சில துளி சுத்தமான தண்ணீர் விடுங்க. தட்டு மேல அந்த மூலையைத் திறந்து வைங்க.",
+        "ஒரே நேரம் கழிச்சு அந்தப் பகுதி எப்படி இருக்குனு பாருங்க. துணி முழுசா காய்ந்ததும் மறுபடியும் தொடங்குங்க.",
+        "இந்த முறை ஈர மூலை தளர்வான மடிப்புக்குள்ள இருக்கட்டும். அதே நேரம் கழிச்சு, அதே இடத்தைப் பாருங்க.",
+        "வித்தியாசம் தெரியலன்னா அப்படியே எழுதுங்க. துணி காய்ந்த மாதிரி தோணினாலும், அது சுத்தம்னு இந்தப் பயிற்சி நிரூபிக்காது."
+      ]
+    }
+  },
 ];
 
 // ============================================================================
@@ -3735,7 +3849,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley'].includes(lesson.id)} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
