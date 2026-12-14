@@ -394,5 +394,32 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "quickScript": [],
       "deepScript": []
     }
+  },
+  {
+    id: 'sento-wash-before-shared-soak', category: 'social', priority: 'Useful', durationMin: 7, jpName: 'Sentō', kanji: '銭湯', pronunciation: 'sen-tō',
+    title: { en: 'Sentō: Wash first, soak second', ta: 'செந்தோ: முதலில் கழுவுங்க, பிறகு தொட்டியில் இறங்குங்க', tanglish: 'Sentō: First wash pannunga, appuram soak pannunga' },
+    summary: { en: 'Tell the washing station and the shared soaking pool apart before your first visit.', ta: 'முதல் முறை போகும்போது, கழுவும் இடம் எது, எல்லாரும் பயன்படுத்தும் தொட்டி எது என்று தெரிஞ்சுக்கோங்க.', tanglish: 'First visit-la wash panra idam vera, shared soak pool vera-nu identify pannunga.' },
+    englishExplanation: 'In a sentō, a Japanese public bathhouse, the washing station and the soaking pool have different jobs. At the station, wash and rinse off before getting into the shared pool. Keep your towel out of the pool water. Picture a visitor who finishes washing but still has soap lather on one elbow: the next step is to rinse at the station, not to rinse in the pool. A nice-looking tub is not a second washing station.',
+    tamilExplanation: 'செந்தோ என்பது ஜப்பானியப் பொதுக் குளியலிடம். அங்கே உடலைக் கழுவும் இடத்துக்கும், எல்லாரும் உட்காரும் தண்ணீர்த் தொட்டிக்கும் தனித்தனி வேலை. முதலில் கழுவும் இடத்திலேயே சோப்பு நுரையை முழுசாகக் கழுவுங்க. பிறகுதான் பொதுத் தொட்டியில் இறங்கணும். துண்டைத் தொட்டித் தண்ணீரில் நனைக்காதீங்க. முழங்கையில் நுரை இருந்தால், தொட்டிக்குள் போய்க் கழுவாமல் குழாயிலேயே கழுவுங்க.',
+    tanglishExplanation: 'Sentō-na Japanese public bathhouse. Wash station-la body wash panni soap full-aa rinse pannunga. Appuram shared pool-la soak pannalaam; towel-a pool water-kulla vidaadheenga. Elbow-la soap foam therinjaa, next step pool-la iranguradhu illa: station-la rinse-a mudikkaradhu.',
+    historicalBackground: 'GO TOKYO describes sentō as neighbourhood public baths. In Tokyo they became more common when many households lacked bathing facilities after the Second World War. People also used them to meet neighbours. A sentō is a public bathhouse, not necessarily a natural hot spring.',
+    whyItExists: 'A separate washing area keeps soap and the washing process out of water used by other visitors.',
+    realLifePractice: 'Read the venue rules before entering and ask staff if you cannot identify the washing station.',
+    scienceAndPsychology: 'This is a shared-space design example: one station handles washing and a separate pool handles soaking. It is not a lesson on health effects.',
+    mythVsReality: { myth: 'If I am about to rinse, stepping into the pool is fine.', reality: 'Finish rinsing at the washing station before you enter the shared pool.' },
+    practicalBenefits: ['Put the first-visit steps in the right order.', 'Recognise which action belongs in each area.'],
+    realLifeStory: 'Fictional scene: At the edge of the pool, Ravi spots a white patch of lather on his elbow. He goes back to the faucet, rinses it away, and returns with his towel out of the water.',
+    diagramType: 'stages', diagramData: { title: 'Two areas, two jobs', nodes: ['Washing station', 'Rinse completely', 'Shared pool', 'Keep towel out'], caption: 'Finish washing and rinsing before entering the shared pool.' },
+    indianAdaptation: 'Use a paper diagram, not a real bath. The transferable idea is that preparation belongs at the preparation station, not in a shared area. Local facility rules may differ.',
+    stepByStep: ['On paper draw a faucet and a shared pool.', 'Write wash and rinse under the faucet; write soak under the pool.', 'Put a towel token outside the pool. Add a soap bubble to the elbow of a stick figure.', 'Say where the figure goes next and why. Check: it goes to the faucet to rinse.'],
+    twoMinuteExercise: { title: 'The soap-on-elbow test', instruction: 'Without looking, draw the two stations and explain what to do if soap is still on your elbow.' },
+    challenges: { daily: 'Recall the two zones in order without reopening the lesson.', weekly: 'Explain why a sentō does not have to be an onsen, then recall the towel rule.' },
+    commonMistakes: ['Treating the soaking pool as a rinse station.', 'Assuming one venue’s rules apply everywhere.'],
+    limitations: 'Follow on-site rules and staff guidance. The exercise does not require visiting a bath or using hot water.',
+    reflectionQuestions: ['Why rinse before entering rather than in the pool?', 'What should you do with the towel as you enter?'],
+    memoryTechnique: 'Wash and rinse at the tap. Soak in the pool.',
+    recommendedResources: [{ type: 'Article', title: 'Japanese Bathing Culture Uncovered: A Guide to Sento', creator: 'GO TOKYO' }],
+    citations: [{ title: 'Japanese Bathing Culture Uncovered: A Guide to Sento', author: 'GO TOKYO', year: '2018', note: 'History, washing before entering and keeping towels out of the water.', url: 'https://www.gotokyo.org/en/story/guide/japanese-bathing-culture-uncovered-a-guide-to-sento/index.html' }, { title: 'Guide to Bathing in Japan', author: 'Japan National Tourism Organization', year: 'n.d.', note: 'Cross-checks the difference between sentō and onsen and explains shared bathing etiquette.', url: 'https://www.japan.travel/en/guide/bathing-manners-and-tips/' }],
+    tamilAudio: { quickScript: [], deepScript: [] }
   }
 ];
