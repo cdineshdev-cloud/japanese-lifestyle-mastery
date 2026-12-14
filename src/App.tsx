@@ -1,3 +1,4 @@
+import { practiceTimerLabel, practiceTimerSeconds, resetPracticeTimer, togglePracticeTimer, updatePracticeTimer } from './practice-timer';
 import RecordedNarration from './RecordedNarration';
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import {
@@ -3583,8 +3584,9 @@ export default function App() {
   const [hydrated, setHydrated] = useState<boolean>(false);
 
   // 2-Minute Exercise Timer State
-  const [timerSec, setTimerSec] = useState<number>(120);
-  const [timerRunning, setTimerRunning] = useState<boolean>(false);
+  const [practiceTimer, setPracticeTimer] = useState(resetPracticeTimer);
+  const timerSec = practiceTimerSeconds(practiceTimer);
+  const timerRunning = practiceTimer.phase === 'running';
 
   // Global Persistent Tamil Audio Player State
   const [audioLessonId, setAudioLessonId] = useState<string>('radio-taiso-morning');
@@ -3667,26 +3669,27 @@ export default function App() {
     };
   }, []);
 
-  // 2-Minute Exercise Timer Effect
+  // The deadline is monotonic, so delayed callbacks do not add phantom time.
   useEffect(() => {
     if (!timerRunning) return;
-    const id = window.setInterval(() => {
-      setTimerSec(prev => {
-        if (prev <= 1) {
-          setTimerRunning(false);
-          showToast('2-minute beginner exercise complete! Great Kaizen step.');
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
-    return () => window.clearInterval(id);
-  }, [timerRunning, showToast]);
+    const tick = () => setPracticeTimer(prev => updatePracticeTimer(prev, performance.now()));
+    const id = window.setInterval(tick, 1000);
+    document.addEventListener('visibilitychange', tick);
+    window.addEventListener('focus', tick);
+    return () => {
+      window.clearInterval(id);
+      document.removeEventListener('visibilitychange', tick);
+      window.removeEventListener('focus', tick);
+    };
+  }, [timerRunning]);
 
-  // Reset timer when switching lessons
   useEffect(() => {
-    setTimerRunning(false);
-    setTimerSec(120);
+    if (practiceTimer.phase === 'done') showToast('Practice timer finished.');
+  }, [practiceTimer.phase, showToast]);
+
+  // A different lesson starts a separate optional practice timer.
+  useEffect(() => {
+    setPracticeTimer(resetPracticeTimer());
     if (selectedLessonId) lessonTitleRef.current?.focus({ preventScroll: true });
   }, [selectedLessonId]);
 
@@ -4343,21 +4346,21 @@ export default function App() {
             </div>
             <div className={`rounded-xl p-4 flex items-center justify-between ${bgCard} border`}>
               <div>
-                <div className="text-2xl font-mono font-bold text-emerald-700 dark:text-emerald-400">
+                <div role="timer" aria-label="Practice time remaining" aria-live="off" className="text-2xl font-mono font-bold text-emerald-700 dark:text-emerald-400">
                   {mins}:{secs}
                 </div>
                 <div className={`text-[11px] ${mutedText}`}>Practice right now</div>
               </div>
               <div className="flex items-center gap-2">
                 <button
-                  onClick={() => setTimerRunning(!timerRunning)}
+                  onClick={() => setPracticeTimer(prev => togglePracticeTimer(prev, performance.now()))}
                   className="px-3.5 py-2 rounded-xl bg-[#3F624D] text-white text-xs font-medium flex items-center gap-1"
                 >
                   {timerRunning ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
-                  {timerRunning ? 'Pause' : 'Start 2m'}
+                  {practiceTimerLabel(practiceTimer)}
                 </button>
                 <button
-                  onClick={() => { setTimerRunning(false); setTimerSec(120); }}
+                  onClick={() => setPracticeTimer(resetPracticeTimer())}
                   className={`p-2 rounded-xl border ${bgSoft}`}
                   aria-label="Reset timer"
                 >
@@ -5382,11 +5385,9 @@ export default function App() {
         {lang === 'ta' ? 'முக்கிய பகுதிக்குச் செல்' : 'Skip to main content'}
       </a>
       {/* Toast Notification */}
-      {toast && (
-        <div className="fixed top-4 right-4 z-50 px-4 py-2.5 rounded-xl bg-[#3F624D] text-white text-xs font-medium shadow-lg flex items-center gap-2">
-          <Check className="w-4 h-4" /> {toast}
-        </div>
-      )}
+      <div role="status" aria-atomic="true" className={toast ? 'fixed top-4 right-4 z-50 px-4 py-2.5 rounded-xl bg-[#3F624D] text-white text-xs font-medium shadow-lg flex items-center gap-2' : 'sr-only'}>
+        {toast && <><Check aria-hidden="true" className="w-4 h-4" /> {toast}</>}
+      </div>
 
       {/* Top Navigation Bar (Hidden in Distraction-Free Mode) */}
       {!focusMode && (
