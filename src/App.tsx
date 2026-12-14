@@ -2419,6 +2419,120 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "kamishibai-sequence-cards",
+    "category": "skills",
+    "priority": "Useful",
+    "durationMin": 8,
+    "jpName": "Kamishibai",
+    "kanji": "紙芝居",
+    "pronunciation": "ka-mi-shi-ba-i",
+    "title": {
+      "en": "Kamishibai — Reveal one story card at a time",
+      "ta": "கமிஷிபாய் — கதையை ஒரு பட அட்டையாகக் காட்டுங்கள்",
+      "tanglish": "Kamishibai — Oru story card-a ovvonna kaattu"
+    },
+    "summary": {
+      "en": "Use three original picture cards to show what changed in a story, then test whether the order makes sense.",
+      "ta": "மூன்று பட அட்டைகளை உருவாக்கி, கதையில் என்ன மாறியது என்று காட்டுங்கள். அட்டைகளின் வரிசை பொருந்துகிறதா என்று பாருங்கள்.",
+      "tanglish": "Moonu picture cards vachchu story-la enna maaruchu nu kaattu. Order sariyaa irukkaa nu appuram check pannu."
+    },
+    "englishExplanation": "Kamishibai is Japanese picture-card storytelling: the audience sees the picture while the performer uses the text on the back of the sheets. In a formal performance, the performer slides sheets in a small stage called a butai. Our tabletop adaptation uses three cards and no stage. Unlike retelling an already read story, this exercise asks what the audience can know before the next picture is revealed.",
+    "tamilExplanation": "கமிஷிபாய் என்பது பட அட்டைகளை வைத்து கதை சொல்லும் ஜப்பானிய முறை. பார்ப்பவர்களுக்கு முன்பக்கப் படம் தெரியும். கதை சொல்பவர் அட்டைகளின் பின்புறத்தில் உள்ள வரிகளைப் பயன்படுத்துவார். வழக்கமான நிகழ்ச்சியில் புடாய் என்ற சிறிய மேடையில் அட்டைகளை நகர்த்துவார்கள். இங்கே மேடை இல்லாமல் மூன்று அட்டைகளை வைத்து, அடுத்த படம் வரும்முன் என்ன தெரியும் என்று பார்ப்போம்.",
+    "tanglishExplanation": "Kamishibai-la audience front picture-a paakkum; storyteller card backside text-a use pannuvaar. Formal performance-la butai nu oru small stage irukkum. Namma three-card exercise-ku stage vendaam. Adutha card varradhukku munnaadi audience-ku enna theriyum nu check pannuvom.",
+    "historicalBackground": "The International Kamishibai Association of Japan describes the form as developing in Japan around 1930 and explains live presentation in a butai. Japan’s National Diet Library children’s literature branch notes performances using Japanese originals, translations and original local work. These are documented accounts of the form and examples of use, not proof every performance follows a single method.",
+    "whyItExists": "Showing one scene at a time lets the storyteller control which clue is available now and which event is revealed next.",
+    "realLifePractice": "Use three scrap-paper cards to tell a short original tale without slides, equipment or copied book artwork.",
+    "scienceAndPsychology": "Putting cards in order can demonstrate understanding of this story sequence. It is neither a memory treatment nor evidence that all picture stories improve learning. A picture alone may show an event without giving its cause.",
+    "mythVsReality": {
+      "myth": "A wooden theatre is necessary for the first home exercise.",
+      "reality": "Formal presentation uses a butai; a three-card tabletop adaptation can practice reveal order without one."
+    },
+    "practicalBenefits": [
+      "Check which event a picture actually shows.",
+      "Compare chronological order with evidence of cause.",
+      "Keep a listener involved without forcing a right answer."
+    ],
+    "realLifeStory": "Fiction: Ravi puts the card with a full water cup before the card with the rain. His friend thinks the cup was already full. Ravi swaps the cards, then notices the pictures still do not prove that rain was the only source of water.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Show → pause → reveal → check",
+      "nodes": [
+        "Show the empty cup",
+        "Pause and accept different predictions",
+        "Reveal rain beside the cup",
+        "Show the cup with water; separate order from cause"
+      ],
+      "caption": "The pictures give sequence clues. A prediction is something the cards have not shown yet."
+    },
+    "indianAdaptation": "Draw your own everyday scene on the back of scrap paper and tell it in Tamil or English. This is a local learning adaptation, not a claim that all Indian and Japanese storytelling traditions are the same.",
+    "stepByStep": [
+      "Draw three small pictures: an empty cup, rain beside the cup, and the cup holding water. Write one short narration line separately for each picture.",
+      "Show only the first card and read its line. Let the listener predict what could change, or simply point to what is visible.",
+      "Reveal the other two in intended order. Ask what changed and which card supplies the evidence.",
+      "Try the same pictures in a different order. Ask what new inference the listener made. In both versions, separate observed order from exclusive cause."
+    ],
+    "twoMinuteExercise": {
+      "title": "Before the reveal",
+      "instruction": "Cover cards two and three. Name one fact the first card shows and one thing it cannot prove. Then swap the last two cards and explain how the story changes."
+    },
+    "challenges": {
+      "daily": "Try a two-minute three-card story, no printing needed.",
+      "weekly": "Make a different scene and see whether a listener finds the intended order without verbal hints."
+    },
+    "commonMistakes": [
+      "Showing all three cards before inviting a prediction.",
+      "Treating the picture as proof of a cause it does not establish.",
+      "Calling the home exercise a full formal performance."
+    ],
+    "limitations": "This is an introductory adaptation and not a guaranteed memory intervention. Use original or permission-cleared pictures. A listener can decline; describe each picture aloud when needed.",
+    "reflectionQuestions": [
+      "What did the listener know before the second card appeared?",
+      "If the final image looks the same after changing order, what story fact still changed?"
+    ],
+    "memoryTechnique": "Show, pause, reveal, check. One card changes what the audience knows.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "What’s Kamishibai?",
+        "creator": "International Kamishibai Association of Japan"
+      },
+      {
+        "type": "Article",
+        "title": "World Kamishibai Day report note",
+        "creator": "International Library of Children’s Literature"
+      }
+    ],
+    "citations": [
+      {
+        "title": "What’s Kamishibai?",
+        "author": "International Kamishibai Association of Japan",
+        "year": "Undated",
+        "note": "Association’s account of card format and formal performance; the tabletop task is an adaptation.",
+        "url": "https://www.kamishibai-ikaja.com/en/kamishibai-eng.html"
+      },
+      {
+        "title": "World Kamishibai Day performance report note",
+        "author": "International Library of Children’s Literature, National Diet Library",
+        "year": "2021",
+        "note": "Catalogue note documenting varied source works and languages, not an outcome study.",
+        "url": "https://www.kodomo.go.jp/info/child/2021/2021-008"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "கமிஷிபாய் என்றால் பட அட்டைகளை வைத்து கதை சொல்வது.",
+        "முதல் அட்டையில் காலி கப். அடுத்து என்ன ஆகும்னு கேட்டவரை யோசிக்க விடுங்க.",
+        "புது படம் காட்டினதும், என்ன மாறிச்சு என்று பாருங்க. ஊகம் வேறு, படம் காட்டுறது வேறு."
+      ],
+      "deepScript": [
+        "வழக்கமான கமிஷிபாய் நிகழ்ச்சியில் புடாய் என்ற சிறிய மேடையில் பட அட்டைகளை நகர்த்துவாங்க.",
+        "நம்ம பயிற்சிக்கு மேடை வேண்டாம். காலி கப், மழை, தண்ணீர் உள்ள கப் என்று மூன்று படங்கள் வரையுங்க.",
+        "ஒவ்வொரு படத்தையும் தனித்தனியா காட்டுங்க. முதல் படம் பார்த்ததும், ஒரு ஊகம் சொல்ல நேரம் கொடுங்க.",
+        "இப்போ கடைசி இரண்டு படங்களின் வரிசையை மாற்றுங்க. கதை எப்படி மாறுது? படம் காட்டாத காரணத்தை உண்மைன்னு சொல்லாதீங்க."
+      ]
+    }
+  },
 ];
 
 // ============================================================================
@@ -3393,7 +3507,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={lesson.id==='nengajo-thank-you-card'} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
