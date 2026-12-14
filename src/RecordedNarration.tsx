@@ -5,8 +5,8 @@ import type {Mode} from './recording-gate';
 import {recordedNarrationManifest} from './recorded-narration-manifest';
 import {narrationReviews} from './recorded-narration-reviews';
 
-export default function RecordedNarration({lessonId, scripts, onPlay}: {
-  lessonId: string; scripts: {quickScript: string[]; deepScript: string[]}; onPlay: () => void;
+export default function RecordedNarration({lessonId, scripts, onPlay, showRecordingPending = false}: {
+  lessonId: string; scripts: {quickScript: string[]; deepScript: string[]}; onPlay: () => void; showRecordingPending?: boolean;
 }) {
   const entries = (['quick','deep'] as const).flatMap(mode => {
     const spec = recordedNarrationManifest[`${lessonId}/${mode}`];
@@ -31,7 +31,7 @@ export default function RecordedNarration({lessonId, scripts, onPlay}: {
     window.addEventListener('jlm-browser-narration', stop);
     return () => { window.removeEventListener('jlm-browser-narration', stop); clear(); };
   }, []);
-  if (!current) return null;
+  if (!current) return showRecordingPending ? <p className="text-sm">Recorded audio pending. Read the transcript or use a Tamil browser voice if available.</p> : null;
   async function load() {
     if (!current || pending) return;
     clear(); setUrl(''); setPending(true); setMessage('');

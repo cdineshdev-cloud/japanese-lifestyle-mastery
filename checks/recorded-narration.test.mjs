@@ -30,7 +30,7 @@ test('empty manifest/receipt preserve the browser transcript path; native contro
  assert.match(read('recorded-narration-manifest.ts'),/= \{\};/);
  assert.match(read('recorded-narration-reviews.ts'),/= \{\};/);
  const p=read('RecordedNarration.tsx'), a=read('App.tsx');
- assert.match(p,/if \(!current\) return null/);
+ assert.match(p,/if \(!current\) return showRecordingPending/);
  assert.match(p,/<audio[^>]+max-w-full w-full[^>]+controls/);
  assert.match(a,/View Tamil Transcript/);
 });

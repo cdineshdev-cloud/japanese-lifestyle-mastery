@@ -2308,6 +2308,117 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "nengajo-thank-you-card",
+    "category": "social",
+    "priority": "Optional",
+    "durationMin": 7,
+    "jpName": "Nengajō",
+    "kanji": "年賀状",
+    "pronunciation": "nen-ga-jō",
+    "title": {
+      "en": "Nengajō — Write a New Year card with one real detail",
+      "ta": "நெங்காஜோ — ஒரு நினைவோடு புத்தாண்டு வாழ்த்து",
+      "tanglish": "Nengajō — Oru real detail-oda New Year card"
+    },
+    "summary": {
+      "en": "Explore Japan’s New Year postcard custom and draft one specific greeting on paper, without sending anything.",
+      "ta": "ஜப்பானின் புத்தாண்டு அட்டைப் பழக்கத்தை அறிந்து, அனுப்பாமல் காகிதத்தில் ஒரு வாழ்த்து எழுதிப் பாருங்கள்.",
+      "tanglish": "Japan New Year postcard custom-a therinjittu, anuppaama paper-la oru specific wish ezhudhalaam."
+    },
+    "englishExplanation": "Nengajō are Japanese New Year greetings, traditionally exchanged as postcards. A short card can greet the recipient, mention a real shared moment and close with a wish. These are choices for our practice, not a formula that every Japanese writer follows. For the first draft, use a fictional recipient and no address.",
+    "tamilExplanation": "நெங்காஜோ என்பது ஜப்பானில் புத்தாண்டு வாழ்த்தை அஞ்சலட்டையில் பகிரும் வழக்கம். வாழ்த்து, இருவருக்கும் நினைவில் இருக்கும் ஒரு சம்பவம், அடுத்த ஆண்டுக்கான ஒரு நல்ல விருப்பம் என்று மூன்று சிறிய வரிகளில் எழுதிப் பாருங்க. எல்லாரும் இப்படித்தான் எழுதணும் என்ற விதி இல்லை. இந்தப் பயிற்சிக்கு கற்பனைப் பெயர் மட்டும் போதும்; முகவரி வேண்டாம்.",
+    "tanglishExplanation": "Nengajō-na Japan-la New Year greeting postcard share panra custom. Greeting, rendu perukkum therinja oru detail, next year-ku oru wish nu moonu line draft pannalaam. Idhu practice structure dhaan; Japan-la ellaarum same format follow panraanga-nu illa.",
+    "historicalBackground": "Web Japan describes a history of New Year greeting visits and the use of postcards for greetings. Japan Post’s Pen Friend Club also documents Nengajō as a New Year custom. These sources describe the practice; they do not tell us how often a particular household sends cards today.",
+    "whyItExists": "A greeting lets people acknowledge a relationship and express good wishes at the turn of the year even when they are not meeting in person.",
+    "realLifePractice": "Draft a note to fictional Maya after a study session. “Happy New Year. Thanks for drawing the subnet example when I got stuck. I hope your first week of classes goes smoothly.” Keep it as a practice card; sending is not part of the lesson.",
+    "scienceAndPsychology": "The practice checks whether details have a clear referent: the recipient should be able to tell what you are thanking them for. It does not measure or promise improvements in wellbeing, memory or relationships.",
+    "mythVsReality": {
+      "myth": "A card counts only if it uses Japanese writing, a zodiac design, and a real mailing address.",
+      "reality": "This is a cultural learning exercise. Use any writing language you understand; focus on a greeting and one specific shared detail. Do not confuse a local practice card with a Japanese postal product."
+    },
+    "practicalBenefits": [
+      "Practice writing a short greeting with a concrete reason.",
+      "Separate a cultural description from a claim about every individual.",
+      "Turn a generic thank-you into a note someone can understand."
+    ],
+    "realLifeStory": "Fictional example: Leela first writes “Thanks for everything.” Then she remembers how Maya drew the subnet boundary on a scrap of paper, and replaces the vague line with that shared moment.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Greeting → shared detail → next-year wish",
+      "nodes": [
+        "Open with a greeting",
+        "Name one actual or fictional shared moment",
+        "Close with a wish"
+      ],
+      "caption": "Keep the draft private; the exercise ends after checking the three parts."
+    },
+    "indianAdaptation": "Try the same three-part structure in a Tamil or English New Year practice card. Tamil New Year and the Japanese New Year are different observances; borrowing a writing structure does not make them the same tradition.",
+    "stepByStep": [
+      "Take scrap paper and choose a fictional recipient. Do not include a phone number, address, or other private details.",
+      "Write a short New Year greeting in Tamil, Tanglish, or English.",
+      "Replace “thanks for everything” with one detail from the fictional scene: someone explained a diagram, returned a notebook, or helped check a number.",
+      "Close with a short wish. Read the draft back and underline the detail that explains the thank-you. Keep the card unsent."
+    ],
+    "twoMinuteExercise": {
+      "title": "Make one vague line specific",
+      "instruction": "Start with “Thanks for your help.” Rewrite just that line using fictional Maya’s subnet sketch. Keep your greeting and closing wish unchanged."
+    },
+    "challenges": {
+      "daily": "Write an unsent three-line card with one clear shared detail.",
+      "weekly": "Write a second unsent card for a different fictional situation and check that the new detail does not simply repeat the first."
+    },
+    "commonMistakes": [
+      "Treating the three lines as a mandatory Japanese formula.",
+      "Using details about the recipient that are not part of the exercise.",
+      "Writing “thanks for everything” without naming anything."
+    ],
+    "limitations": "This short adaptation is not a Japanese postal guide, an instruction to contact anyone, or proof that every family observes the custom. No card is sent; no personal information is needed.",
+    "reflectionQuestions": [
+      "Which words make the recipient understand what you are thanking them for?",
+      "What was borrowed from the example, and what remains specific to the Japanese context?"
+    ],
+    "memoryTechnique": "Greet, remember, wish: one job for each line.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Writing Nengajo",
+        "creator": "Web Japan · Kids Web Japan"
+      },
+      {
+        "type": "Article",
+        "title": "JPPFC News: Nengajo",
+        "creator": "Japan Post · Pen Friend Club"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Writing Nengajo",
+        "author": "Web Japan · Kids Web Japan",
+        "year": "Undated",
+        "note": "Describes the custom and the postcard format. Not a measure of current participation.",
+        "url": "https://web-japan.org/kidsweb/explore/calendar/december/nengajo.html"
+      },
+      {
+        "title": "JPPFC News: Nengajo",
+        "author": "Japan Post · Pen Friend Club",
+        "year": "Undated collection",
+        "note": "Postal organization’s cultural description. Exercise here is original and unsent.",
+        "url": "https://www.pfc.post.japanpost.jp/english/news/index.html"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "நெங்காஜோன்னா ஜப்பானில் புத்தாண்டுக்கு அனுப்புற வாழ்த்து அட்டை. இன்னைக்கு ஒரு practice card எழுதுவோம்; யாருக்கும் அனுப்ப வேண்டாம்.",
+        "முதல் line ஒரு greeting. அடுத்த line, மாயா உங்களுக்கு subnet diagram வரைஞ்சு உதவியது மாதிரி ஒரு specific detail. கடைசி line ஒரு wish."
+      ],
+      "deepScript": [
+        "ஜப்பானின் புத்தாண்டு வாழ்த்துப் பழக்கத்திலிருந்து ஒரு writing idea எடுத்துக்கலாம். இது எல்லாரும் ஒரே மாதிரி அட்டை எழுதணும் என்ற விதி இல்லை.",
+        "மாயாவுக்கு ஒரு imaginary card. எல்லாத்துக்கும் நன்றி என்பதற்குப் பதிலாக, subnet boundary புரியாமல் இருந்தப்ப நீ வரைஞ்ச படம் உதவிச்சு என்று சொல்லிப் பாருங்க.",
+        "உங்க note-ஐ நீங்களே படிச்சுப் பாருங்க. எது greeting? எந்த detail நன்றிக்குக் காரணம்? கடைசியில் என்ன wish? மூணும் தெரிஞ்சா practice முடிஞ்சது."
+      ]
+    }
+  },
 ];
 
 // ============================================================================
@@ -3282,7 +3393,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={lesson.id==='nengajo-thank-you-card'} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
