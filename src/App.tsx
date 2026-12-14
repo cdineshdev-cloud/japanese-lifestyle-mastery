@@ -3434,6 +3434,115 @@ const LESSONS: Lesson[] = [
         "நாளைக்கு நினைச்சுப் பாருங்க. இன்னைக்கு அலமாரியில் இடம் இருந்ததுனால, நேத்தும் இருந்ததுன்னு சொல்ல முடியுமா? முடியாது. அந்த நேரத்துக்கு ஆதாரம் வேணும்."
       ]
     }
+  },
+  {
+    "id": "shisa-kanko-check-observed-label",
+    "category": "discipline",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Shisa Kankō",
+    "kanji": "指差喚呼",
+    "pronunciation": "shee-sah kahn-koh",
+    "title": {
+      "en": "Shisa Kankō: Say what you actually checked",
+      "ta": "பார்த்ததைச் சுட்டி, பார்த்தபடியே சொல்லுங்கள்",
+      "tanglish": "Shisa Kankō: Paatha label-a sariya sollu"
+    },
+    "summary": {
+      "en": "Check the actual label before you say it matches.",
+      "ta": "பொருந்துகிறது என்று கூறுமுன், உண்மையில் உள்ள குறியீட்டைப் பாருங்கள்.",
+      "tanglish": "Match-nu solla munnaadi actual label enna-nu check pannu."
+    },
+    "englishExplanation": "Point-and-call checks are used in Japanese railway work. This is a safe desk adaptation: look at an object, point to its visible label if comfortable, say what it actually shows, and compare it with what the task asks for. Saying the planned answer is not the same as checking.",
+    "tamilExplanation": "வேலையில் தவறு வராமல் இருக்க, பார்த்த பொருளைச் சுட்டி அதன் நிலையைச் சொல்லும் முறையை ஜப்பானிய ரயில்வே பணிகளில் பயன்படுத்துகிறார்கள். நம்முடைய பயிற்சி காகிதத்தில் மட்டும்: எதிர்பார்த்த பெயரைச் சொல்லாமல், அட்டையில் உண்மையில் உள்ள பெயரைப் படியுங்கள்.",
+    "tanglishExplanation": "Final card venum-nu mind-la irundhaalum, kai-la irukkuradhula Draft-nu irundhaa “Draft” nu dhaan sollanum. Appuram expected label-oda compare pannu. Check pannaama “OK” sollaadha.",
+    "historicalBackground": "JICA railway training documents describe Shisa Kanko as a safety-check action. The Railway Technical Research Institute also published a computer-based point-and-call training study. This lesson adapts the pattern only for a fictional desk exercise.",
+    "whyItExists": "A spoken check is useful only if it names something you actually observed.",
+    "realLifePractice": "Write Draft and Final on two scraps. Set a paper task that asks for Final, turn the labels face down and pick one. Reveal, read, and compare before moving either card.",
+    "scienceAndPsychology": "The 2012 RTRI paper reports a training program with separate tasks and participant ratings of perceived usefulness. It does not establish that our card exercise reduces everyday mistakes or prevents accidents.",
+    "mythVsReality": {
+      "myth": "Calling out “OK” proves that the label was checked.",
+      "reality": "A repeated “OK” supplies no evidence about the card. Name the visible label and compare it with the expected label."
+    },
+    "practicalBenefits": [
+      "Name an observed state rather than repeating a target.",
+      "Pause at a mismatch before proceeding.",
+      "Adapt the check silently in a quiet shared space."
+    ],
+    "realLifeStory": "Priya means to pick the Final sample card, but reveals Draft. She says “Draft, not Final” and selects again. If the label were unreadable, she would stop and verify rather than guessing.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Look → name → compare → decide",
+      "nodes": [
+        "Look at the selected card",
+        "Name the visible label",
+        "Compare with expected label",
+        "Pause on mismatch or unknown"
+      ],
+      "caption": "Describe the evidence before deciding it matches."
+    },
+    "indianAdaptation": "Use scrap notebook paper and a pencil. Pointing is optional; look at or touch the card and say, write or read the label silently. The silent version is a learning adaptation, not a railway protocol.",
+    "stepByStep": [
+      "Write Draft and Final on separate paper cards.",
+      "Turn both face down. The task is to select Final.",
+      "Reveal one card and name its actual label.",
+      "Compare that label with the task. If it is different or unreadable, pause and verify."
+    ],
+    "twoMinuteExercise": {
+      "title": "Name the label before you match",
+      "instruction": "Pick one of two fictional label cards: Draft or Final. Reveal it, state the visible label, then decide if it matches Final. Afterward, cover part of the label and practise saying “not verified” instead of guessing."
+    },
+    "challenges": {
+      "daily": "Use one low-stakes label check at your desk.",
+      "weekly": "Swap the expected label and explain what tells you to stop."
+    },
+    "commonMistakes": [
+      "Saying the expected label without looking.",
+      "Treating an unreadable label as a match.",
+      "Applying a solo habit instead of required training or checks at work."
+    ],
+    "limitations": "Paper practice only. Do not use this exercise as instructions for railway, driving, medical, electrical or other safety-critical work. Pointing and calling is not a substitute for workplace procedures or independent verification.",
+    "reflectionQuestions": [
+      "You expect Final and see Draft. What should you say first?",
+      "The label is smudged: is it a match, mismatch, or unverified? Why?"
+    ],
+    "memoryTechnique": "Say what you see, not what you expect.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Experience-based PC Learning System for Human Error Prevention by Point-and-Call Checks",
+        "creator": "Railway Technical Research Institute"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Experience-based PC Learning System for Human Error Prevention by Point-and-Call Checks",
+        "author": "Shigemori, Sato & Masuda (Quarterly Report of RTRI)",
+        "year": "2012",
+        "note": "Primary report on training tasks and perceived usefulness, not evidence for the paper-card exercise.",
+        "url": "https://www.jstage.jst.go.jp/article/rtriqr/53/4/53_231/_article/-char/en"
+      },
+      {
+        "title": "JICA railway training material, Shisa-Kanko",
+        "author": "Japan International Cooperation Agency",
+        "year": "2023",
+        "note": "Documents the term and railway safety context; this lesson does not prescribe railway actions.",
+        "url": "https://openjicareport.jica.go.jp/pdf/12380036_02.pdf#page=247"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "கார்டைத் திருப்பி, அதுல என்ன எழுதிருக்குன்னு பாருங்க.",
+        "ஃபைனல் வேணும்னு நினைச்சாலும், டிராஃப்ட் தெரிஞ்சா டிராஃப்ட்னுதான் சொல்லணும்.",
+        "எழுத்து சரியா தெரியலையா? மேட்ச் ஆச்சுன்னு சொல்லாம, இன்னும் உறுதி ஆகலன்னு சொல்லுங்க."
+      ],
+      "deepScript": [
+        "ஜப்பான் ரயில்வேல, பார்த்த விஷயத்தைக் காட்டி அது என்ன நிலையில இருக்குன்னு சொல்லும் செக் இருக்கு. நம்ம பயிற்சி காகிதத்துல மட்டும்.",
+        "ரெண்டு கார்டு எடுத்துக்கோங்க. ஒண்ணுல டிராஃப்ட், இன்னொண்ணுல ஃபைனல். ரெண்டையும் திருப்பி வச்சு ஒண்ணை எடுத்துப் பாருங்க.",
+        "நமக்கு ஃபைனல் தேவை. ஆனா கையில டிராஃப்ட் இருந்தா, டிராஃப்ட், இது ஃபைனல் இல்லைன்னு சொல்லுங்க. அப்புறம் தான் அடுத்த கார்டை எடுங்க.",
+        "நாளைக்கு நினைச்சுப் பாருங்க. கார்டுல எழுத்து அழிஞ்சிருந்தா? அது மேட்ச் ஆச்சுன்னு அர்த்தம் இல்லை. இன்னும் உறுதி செய்யலன்னு அர்த்தம்."
+      ]
+    }
   }
 ];
 
@@ -4400,7 +4509,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail','tadoku-keep-the-story','chigirie-torn-edge','genchi-genbutsu-observe-first'].includes(lesson.id)} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail','tadoku-keep-the-story','chigirie-torn-edge','genchi-genbutsu-observe-first','shisa-kanko-check-observed-label'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />

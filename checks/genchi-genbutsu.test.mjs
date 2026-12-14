@@ -5,8 +5,10 @@ import {searchLessons} from '../src/lesson-search.ts';
 test('Genchi Genbutsu lesson is discoverable and only advertises supported narration',()=>{
  const app=readFileSync(new URL('../src/App.tsx',import.meta.url),'utf8');
  const start=app.indexOf('\n  {\n    "id": "genchi-genbutsu-observe-first"');
- const end=app.indexOf('\n];',start);
- const l=JSON.parse(app.slice(start,end));
+ const close=app.indexOf('\n];',start);
+ const next=app.indexOf('\n  {',start+1);
+ const end=next<0||next>close?close:next;
+ const l=JSON.parse(app.slice(start,end).trim().replace(/,$/,''));
  assert.equal(searchLessons([l],'skills','現地現物').length,1);
  assert.equal(searchLessons([l],'skills','genbutsu').length,1);
  assert.equal(searchLessons([l],'art','genbutsu').length,0);
@@ -14,5 +16,5 @@ test('Genchi Genbutsu lesson is discoverable and only advertises supported narra
  assert.match(l.twoMinuteExercise.instruction,/circle the hypothesis/);
  assert.equal(l.citations.length,1);
  assert.ok(l.tamilAudio.deepScript.every(s=>/[\u0b80-\u0bff]/.test(s)));
- assert.match(app,/showRecordingPending=\{\[[^\]]*'genchi-genbutsu-observe-first'\]\.includes\(lesson\.id\)\}/);
+ assert.match(app,/showRecordingPending=\{\[[^\]]*'genchi-genbutsu-observe-first'[^\]]*\]\.includes\(lesson\.id\)\}/);
 });
