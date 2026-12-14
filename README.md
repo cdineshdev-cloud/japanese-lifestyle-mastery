@@ -28,3 +28,9 @@ npm run preview
 ```
 
 The build checks TypeScript and writes the production site to `dist/`. Use the production preview to test the service worker.
+
+## Production checkpoints
+
+New lessons are drafted from attributable sources and checked for cultural context, limits and practical application. The production target is four complete lessons per hour (six when capacity permits). A lesson with unverified audio is not counted as a complete spoken lesson. The browser voice requires Tamil support; saving a script is not downloading audio.
+
+The shared production coordinator uses dependency checks, expiring leases and verified release receipts. The existing schedule is paused; production can run through the next eligible checkpoint during an authorized session. It is not an always-on worker. GitHub auto-deployment is verified against its exact production revision.
