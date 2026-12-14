@@ -211,17 +211,17 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "tanglish": "Kanban: Use aanadhum mattum replenish pannunga"
     },
     "summary": {
-      "en": "Use an empty batch to signal one replacement, then see why a card does not guarantee physical stock.",
-      "ta": "ஒரு தொகுப்பு காலியானதும் அதற்கான மாற்றுத் தொகுப்பை மட்டும் கேட்டு, அட்டை இருப்பதால் மட்டும் சரக்கு இருப்பதில்லை என்று பார்க்கலாம்.",
-      "tanglish": "Oru batch kaali aanaa one replacement request anuppunga; card irukkaradhu stock irukkaradhukku proof illa."
+      "en": "Use a card to request one replacement batch. Test exactly when a three-slip spare stops covering the wait.",
+      "ta": "ஒரு அட்டை மூலம் ஒரு தொகுப்பைக் கேளுங்கள். மூன்று சீட்டுகள் கொண்ட இருப்பு எவ்வளவு நேரம் போதும் என்று சோதியுங்கள்.",
+      "tanglish": "Oru card-la one refill batch request pannunga. Moonu spare slips evlo wait cover pannum-nu test pannunga."
     },
-    "englishExplanation": "A replenishment kanban is a signal to replace used supplies. In Toyota’s pull example, the later process requests parts from the earlier one, rather than receiving more on an unrelated timer. At home, start with two bundles of three paper slips. When the first bundle is empty, send one card to replace three and draw from the spare. If the card is already outstanding, do not send a duplicate because another slip was used. The hidden prerequisite is enough spare stock to cover the wait for ordinary replenishment.",
-    "tamilExplanation": "பயன்படுத்திய பொருளுக்கு மாற்றுப் பொருள் கேட்கும் குறிப்பு replenishment kanban. Toyota-வின் pull முறையில் அடுத்த கட்டமே முந்தைய கட்டத்திடம் தேவையான பொருளைக் கேட்கும். வீட்டுப் பயிற்சியில் தலா மூன்று காகிதச் சீட்டுகள் உள்ள இரண்டு தொகுப்புகளை வையுங்கள். முதல் தொகுப்பு காலியானதும், மூன்றை நிரப்ப ஒரு அட்டை அனுப்பி, இரண்டாவது தொகுப்பைப் பயன்படுத்துங்கள். ஏற்கெனவே கோரிக்கை நிலுவையில் இருந்தால், அடுத்த சீட்டைப் பயன்படுத்தியதற்காக மீண்டும் கோர வேண்டாம். வரும் வரை தாங்கப் போதுமான இருப்பு தேவை.",
-    "tanglishExplanation": "Used supply-a replace panna request card dhaan replenishment kanban. Toyota pull-la next process thevaiyana parts-a previous process-kitta kekkum. Veetla two bundles, bundle-ku 3 paper slips. First bundle kaali aana 3 refill-kku one card anuppittu spare use pannunga. Card already pending-na innoru slip use pannadhukkaaga duplicate card vendaam. Refill vara varaikkum spare podhumaanu first check pannunga.",
+    "englishExplanation": "A replenishment kanban asks for a replacement after something is used. Toyota describes the later process taking parts it needs and the earlier process replacing them. Try a small desk model. As soon as bundle A is empty, send one card for three slips; bundle B still has three. Use one spare slip per round. If the refill arrives after three waiting rounds, you have a slip for each round. If it arrives after four waiting rounds, the fourth round has no slip. The card is still pending in both cases; the difference is how long the spare must last.",
+    "tamilExplanation": "பயன்படுத்திய பொருளை மீண்டும் நிரப்பக் கேட்கும் குறிப்பு தான் replenishment kanban. Toyota விளக்கத்தில் அடுத்த கட்டம் தேவையான பாகங்களை எடுத்துக்கொள்ளும்; முந்தைய கட்டம் எடுத்த அளவை நிரப்பும். மேசைப் பயிற்சியில் A தொகுப்பு காலியானதும் மூன்று சீட்டுகள் கேட்டு ஓர் அட்டையை அனுப்புங்க. B-ல் இன்னும் மூன்று சீட்டுகள் உண்டு. ஒவ்வொரு சுற்றிலும் ஒரு சீட்டு எடுங்க. மூன்று காத்திருப்புச் சுற்றுகளுக்குப் பிறகு நிரப்பினால் இருப்பு போதும். நான்கு சுற்றுகள் காத்திருந்தால் நான்காவது சுற்றில் சீட்டு கிடைக்காது. இரண்டு நிலையிலும் அட்டை நிலுவையில் இருக்கும்; மாறுவது காத்திருக்கும் நேரம்.",
+    "tanglishExplanation": "Use panna porula refill panna kekkura signal dhaan replenishment kanban. Toyota pull-la next process thevaiyana parts-a edukkum; previous process edutha alava refill pannum. Namma desk model-la A kaali aana udane 3 slips-ku one card anuppunga. B-la 3 spare slips irukku. Round-ku one slip edunga. 3 waiting rounds-ku appuram refill vandhaa stock podhum. 4 rounds wait aanaa, fourth round-la slip kidaikkaadhu. Rendu case-layum card pending dhaan; wait time mattum maarudhu.",
     "historicalBackground": "Toyota’s explanation places kanban cards in its Just-in-Time pull system. This desk exercise abstracts one signal and a spare bundle; it does not describe every Toyota card, batch rule or digital system.",
     "whyItExists": "An agreed signal connects observed usage to one replenishment quantity instead of relying on a guess or unlimited top-ups.",
     "realLifePractice": "Model one low-stakes stationery item with two labelled pockets before considering any real restocking routine.",
-    "scienceAndPsychology": "The test measures logic, not cost savings. Compare the same usage sequence with and without an outstanding-card check, and count duplicate requests.",
+    "scienceAndPsychology": "This comparison changes the delivery wait only. Keep starting spare stock, demand and refill quantity constant. Record separately whether a card is pending and whether you can fill a request. One shortage in a toy trial is an illustration, not a real inventory forecast.",
     "mythVsReality": {
       "myth": "Any list of tasks or coloured sticky notes is the replenishment mechanism explained here.",
       "reality": "This mechanism has a trigger, an amount and closure. The card alone is not the parts, an error-proofing guarantee, or evidence that the spare exists."
@@ -233,25 +233,25 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     "realLifeStory": "Fictional scene: Ravi adds a second refill card because the first card hasn’t returned. His sister points to the first card in the pending slot; they count the spare slips before deciding what to do.",
     "diagramType": "stages",
     "diagramData": {
-      "title": "Kanban — Trace what changes",
+      "title": "Kanban: separate the request and the stock",
       "nodes": [
-        "Use first bundle",
-        "First bundle empty: send one card",
-        "Use spare while card is pending",
-        "Receive one batch and close the card"
+        "Pocket A is empty → send one card for three slips",
+        "While pending → cover one request per round from pocket B",
+        "At the start of the chosen arrival round → refill A and close the card",
+        "If a request cannot be filled before arrival → mark one shortage"
       ],
-      "caption": "Information moves upstream; the replacement stock moves back to the point of use."
+      "caption": "Pending means a request exists. It does not mean another slip is available."
     },
     "indianAdaptation": "Use used-envelope pockets and six paper slips at a Tamil Nadu study desk. Avoid items where running out could have serious consequences.",
     "stepByStep": [
-      "Mark two pockets A and B; fill each with three slips. Write one card: ‘Replace three; target pocket A’.",
-      "Remove all three from A, pass the card from the user side to a marked Pending space once, and then take one slip from B.",
-      "Count the evidence: two slips remain in B, A is empty and one card is outstanding. Do not send a duplicate request for A.",
-      "Return three slips to A and close the card. Repeat with a changed case: if B is empty before the return, report shortage rather than treating the card as stock."
+      "Label two envelopes A and B. Put three slips in each. Write one card: ‘Refill A with three’. Empty A and put the card in Pending once. This is the starting position for both trials.",
+      "Trial 1: Call out rounds 1 through 4. At the beginning of round 4, put three slips into A and close the card. In each round, use one slip, from B before arrival and from A after arrival. Record what happens each round.",
+      "Reset to empty A, three in B and one pending card. Trial 2: Move the delivery to the start of round 5. Keep demand at one slip per round. If no slip is available, say or write ‘shortage’ instead of using a slip or sending a duplicate card.",
+      "Compare round 4: Trial 1 fills the request from A; Trial 2 cannot. Explain what changed, and point to separate evidence for the pending card and available stock."
     ],
     "twoMinuteExercise": {
-      "title": "When does the signal fire?",
-      "instruction": "Draw 3 → 2 → 1 → 0 for pocket A. Point to the trigger, say the replacement quantity, and show what proves a request is already pending."
+      "title": "Which round runs out?",
+      "instruction": "Without drawing a table, write or say ‘B has 3, 2, 1, 0’ as requests are filled in rounds 1 through 3. A is still empty. The refill arrives at the start of round 5. Name the first round with no slip and explain what the pending card does not prove."
     },
     "challenges": {
       "daily": "Repeat with a five-slip bundle and state which number changed and which rule stayed.",
@@ -264,8 +264,8 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     ],
     "limitations": "This is a toy model for replaceable stationery, not a recommendation to run down essential supplies. Real inventory needs lead-time, variability and supplier checks.",
     "reflectionQuestions": [
-      "What evidence separates a pending request from available stock?",
-      "How would a longer delivery time change what you check before choosing a spare size?"
+      "If the refill arrives at the start of round 4, can that round's request be filled? Where does the slip come from?",
+      "If arrival moves to round 5 without changing demand, what evidence shows a shortage rather than just a pending request?"
     ],
     "memoryTechnique": "Use → signal → spare → refill. Track the card and the stock separately.",
     "recommendedResources": [
@@ -501,6 +501,33 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     memoryTechnique: 'One card, many voices, room for each.',
     recommendedResources: [{ type: 'Article', title: 'Irodori Elementary 1, Lesson 18: Yosegaki', creator: 'The Japan Foundation' }],
     citations: [{ title: 'Irodori Elementary 1, Lesson 18', author: 'The Japan Foundation', year: 'n.d.', note: 'Describes group message collections, occasions and the shikishi board.', url: 'https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L18.pdf#page=26' }, { title: 'Learning about Myself while Learning about East Asian History', author: 'The University of Tokyo', year: 'n.d.', note: 'Documents a student’s actual card with handwritten messages from classmates.', url: 'https://www.u-tokyo.ac.jp/en/whyutokyo/people006.html' }],
+    tamilAudio: { quickScript: [], deepScript: [] }
+  },
+  {
+    id: 'soroban-read-one-rod', category: 'learning', priority: 'Useful', durationMin: 7, jpName: 'Soroban', kanji: 'そろばん', pronunciation: 'so-ro-ban',
+    title: { en: 'Soroban: Read one rod', ta: 'சொரொபான்: ஒரு கம்பியிலுள்ள எண்ணைப் படிப்போம்', tanglish: 'Soroban: Oru rod-la enna digit-nu padippom' },
+    summary: { en: 'Read a digit from the beads moved toward the horizontal bar, without counting the beads left at rest.', ta: 'குறுக்குக் கோட்டை நோக்கி நகர்த்திய மணிகளை மட்டும் பார்த்து இலக்கத்தைக் கண்டுபிடிங்க.', tanglish: 'Crossbar pakkam move panna beads mattum paathu digit-ai kandupidinga.' },
+    englishExplanation: 'On one rod of a modern Japanese soroban, the upper bead is worth five and each of the four lower beads is worth one. Only beads moved toward the horizontal bar count. If the upper bead is down and two lower beads are up, the rod shows 5 + 2 = 7. If you move the upper bead away while keeping the two lower beads in place, the same rod shows 2. The value changed because a five stopped counting, not because the total number of beads changed.',
+    tamilExplanation: 'நவீன ஜப்பானிய சொரொபானின் ஒரு கம்பியில் மேலே ஒரு மணி, கீழே நான்கு மணிகள் இருக்கும். மேல் மணியின் மதிப்பு ஐந்து; கீழே உள்ள ஒவ்வொரு மணிக்கும் மதிப்பு ஒன்று. நடுவிலுள்ள குறுக்குக் கம்பியை நோக்கி நகர்த்திய மணிகளை மட்டும் கணக்கில் எடுங்க. மேல் மணியையும் இரண்டு கீழ் மணிகளையும் நடுவை நோக்கி நகர்த்தினால் 5 + 2 = 7. மேல் மணியை மட்டும் நடுவிலிருந்து விலக்கினால் மதிப்பு 2 ஆகும்.',
+    tanglishExplanation: 'Modern Japanese soroban-la oru rod-ku mela oru bead; keezha naalu beads. Mela irukkura bead value five. Keezha oru bead value one. Naduvula irukkura crossbar pakkam move panna beads mattum count. Upper bead-ai keezha, rendu lower beads-ai mela move panninaa 5 + 2 = 7. Upper bead-ai mattum crossbar-lendhu thalli vechaa 2.',
+    historicalBackground: 'The League of Japan Abacus Associations describes the modern one-upper/four-lower layout and its development from earlier designs. Science Museum Group documents a 2001 example built for decimal calculation. Some historical examples have a different bead arrangement and should not be used to infer the modern layout.',
+    whyItExists: 'One five-bead plus four one-beads lets one rod distinguish all ten digits, from zero through nine.',
+    realLifePractice: 'Use a labelled paper rod to explain one digit clearly, rather than trying to copy advanced finger techniques.',
+    scienceAndPsychology: 'The rod shows a representation of a digit. It does not demonstrate any claim about general memory, IQ or calculation speed.',
+    mythVsReality: { myth: 'One upper bead and two lower beads means three.', reality: 'It means seven if all three are moved toward the bar: the upper bead contributes five.' },
+    practicalBenefits: ['Separate bead count from bead value.', 'Read 0–9 on one modern soroban rod.'],
+    realLifeStory: 'Fictional scene: Kavi sees three active beads and says three. She checks the upper bead’s label, says five plus two, then slides that upper bead away to confirm the new value is two.',
+    diagramType: 'stages', diagramData: { title: 'Read the rod', nodes: ['Find the bar', 'Upper toward bar? Add 5', 'Count active lower beads', 'Add the two values'], caption: 'An inactive bead contributes nothing, even though you can still see it.' },
+    indianAdaptation: 'Use paper discs or pencil circles on one vertical line. Write 5 above and 1 beside the four lower tokens. No purchase or special arithmetic skill is needed.',
+    stepByStep: ['Draw one vertical rod and a horizontal bar. Make one paper token above the bar and four below.', 'Start with all tokens far from the bar and name the digit: zero.', 'Move the upper token down toward the bar and three lower tokens up toward it. Say 5 + 3 = 8.', 'Move only the upper token back. Read the new digit: three. Predict what happens if you then move one more lower token toward the bar.'],
+    twoMinuteExercise: { title: 'Change one bead', instruction: 'Show six using one upper and one lower active bead. Move only the lower active bead away, then read the result: five.' },
+    challenges: { daily: 'Draw one rod for 4, 5 and 9 without checking the example.', weekly: 'Ask yourself to spot the false example: six shown with six lower beads. Explain why that cannot appear on this rod.' },
+    commonMistakes: ['Counting every visible bead rather than the active ones.', 'Treating the upper bead as one.', 'Using the older five-lower-bead layout without noting the difference.'],
+    limitations: 'This is one-digit reading, not arithmetic across rods or a lesson in formal finger technique. In the paper model, grouped lower tokens move up as a cluster as needed.',
+    reflectionQuestions: ['Why does moving only the upper bead away change seven to two?', 'How are zero and five different if none of the lower beads are active?'],
+    memoryTechnique: 'Toward the bar counts. Top is five; bottom is ones.',
+    recommendedResources: [{ type: 'Article', title: 'History of the Soroban', creator: 'League of Japan Abacus Associations' }],
+    citations: [{ title: 'History of the Soroban', author: 'League of Japan Abacus Associations', year: 'n.d.', note: 'Documents the five-unit and one-unit counters and modern versus earlier layouts.', url: 'https://www.shuzan.jp/english/history/' }, { title: 'Soroban Japanese abacus, 2001', author: 'Science Museum Group', year: 'n.d.', note: 'Physical example with one bead worth five and four worth one on a rod.', url: 'https://collection.sciencemuseumgroup.org.uk/objects/co8001107' }, { title: 'Abacus Glossary: A. Basic Terms Regarding the Abacus', author: 'Japan Soroban Museum', year: 'n.d.', note: 'Defines the one-bead, five-bead and beam terminology.', url: 'https://soroban-museum.note.jp/n/nea7be2c9e44d?hl=en' }],
     tamilAudio: { quickScript: [], deepScript: [] }
   }
 ];
