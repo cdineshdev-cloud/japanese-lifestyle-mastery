@@ -4184,6 +4184,9 @@ export default function App() {
   // ============================================================================
   return (
     <div className={`min-h-screen flex flex-col transition-colors duration-200 ${bgPage}`}>
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-[#3F624D] focus:px-4 focus:py-2 focus:text-white">
+        {lang === 'ta' ? 'முக்கிய பகுதிக்குச் செல்' : 'Skip to main content'}
+      </a>
       {/* Toast Notification */}
       {toast && (
         <div className="fixed top-4 right-4 z-50 px-4 py-2.5 rounded-xl bg-[#3F624D] text-white text-xs font-medium shadow-lg flex items-center gap-2">
@@ -4295,7 +4298,7 @@ export default function App() {
         )}
 
         {/* Main View Area */}
-        <main className="flex-1 min-w-0 p-4 sm:p-6 lg:p-8">
+        <main id="main-content" tabIndex={-1} className="flex-1 min-w-0 scroll-mt-20 p-4 sm:p-6 lg:p-8">
           {renderMainContent()}
         </main>
       </div>
