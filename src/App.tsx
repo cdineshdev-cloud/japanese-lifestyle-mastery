@@ -2533,6 +2533,120 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "bento-compartment-plan",
+    "category": "skills",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Bentō",
+    "kanji": "弁当",
+    "pronunciation": "ben-toh",
+    "title": {
+      "en": "Bentō — Check the layout before carrying",
+      "ta": "பென்தோ — எடுத்துச் செல்லும் பெட்டியைத் திட்டமிடுங்கள்",
+      "tanglish": "Bento — Box-a bag-ku munnadi test pannu"
+    },
+    "summary": {
+      "en": "Use paper shapes in a reusable container to compare fit and movement before choosing a layout.",
+      "ta": "ஒரே பெட்டிக்குள் காகிதத் துண்டுகளை இரண்டு விதமாக வைத்து, எது குறைவாக நகர்கிறது என்று பாருங்கள்.",
+      "tanglish": "Paper pieces-a ore box-la rendu layout panni, edhula shift kammi-nu check pannu."
+    },
+    "englishExplanation": "A bentō is a portable meal packed for a particular place and moment. Some boxes use divisions to keep parts separate; this is one design rather than a rule for all bentō. In this non-food layout practice, make three paper shapes and name where each is to stay. Compare the same parts in the same box, with and without a suitable divider.",
+    "tamilExplanation": "பென்தோ என்பது எடுத்துச் சென்று சாப்பிடப் பெட்டியில் அடுக்கும் உணவு. சில பெட்டிகளில் உள்ள பிரிப்புகள், உள்ளே இருக்கும் பகுதிகள் கலக்காமல் இருக்க உதவும். எல்லாப் பென்தோவுக்கும் பிரிப்பு இருக்க வேண்டும் என்ற விதி இல்லை. இந்தப் பயிற்சியில் உணவுக்குப் பதிலாக மூன்று காகிதத் துண்டுகளைப் பயன்படுத்துவோம். பிரிப்பு இருக்கும்போதும் இல்லாதபோதும் அவை எங்கே இருக்கின்றன என்று பாருங்கள்.",
+    "tanglishExplanation": "Bento-na oru idathukku carry panni saapida pack panra meal. Sila box-la divider vechu parts-a separate pannuvaanga. Ellaa bento-vum appadi illa. Inga food vendaam. Ore box, ore moonu paper pieces; divider mattum maathi edhula movement kammi-nu paaru.",
+    "historicalBackground": "Web Japan describes portable bentō eaten at school, work and on outings. Japan’s Ministry of Agriculture describes multiple forms, including divided makunouchi and Shokado boxes. These examples show variety rather than a required national layout or single origin story.",
+    "whyItExists": "The layout helps someone see and retrieve the separate contents after carrying a box. A divider changes one route by which items can move; it does not make a box suitable for every purpose.",
+    "realLifePractice": "Test a reusable box you already own with paper pieces. Keep only the divider that makes your intended layout easier to recognize after gentle movement.",
+    "scienceAndPsychology": "This is a simple one-variable comparison. Keep the same container, paper shapes and motion. A change in position is evidence for this trial only; it does not measure leaks, temperature, hygiene or nutritional quality.",
+    "mythVsReality": {
+      "myth": "A divided or neat box is automatically spill-proof and suitable for every meal.",
+      "reality": "Dividers change separation. This dry paper exercise cannot establish spill or food safety."
+    },
+    "practicalBenefits": [
+      "Plan where each part belongs.",
+      "Test fit after movement, not just at the desk.",
+      "Compare two arrangements without buying a new container."
+    ],
+    "realLifeStory": "Fiction: Kavi labels three paper pieces for a school prop. They look tidy in an open box, but one moves to the wrong lane when the closed box travels across the table. She retests the same lane with a loose folded-paper divider before changing containers.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Plan → pack → move → observe",
+      "nodes": [
+        "Choose three labeled dry paper pieces",
+        "Record starting zones in the same container",
+        "Compare a divider with no divider",
+        "Count what crosses a boundary"
+      ],
+      "caption": "Keep the movement gentle and consistent. This is not a leak test."
+    },
+    "indianAdaptation": "Use a clean, dry existing tiffin box or small cardboard box and make a divider from folded scrap paper. This adapts the design principle; it is not a claim that all Indian tiffin routines are bentō.",
+    "stepByStep": [
+      "Label three dry paper rectangles A, B and C. Draw three intended zones on a separate sketch.",
+      "Place the pieces in these zones in a light container. Close its lid and tilt it gently once while holding it over the table. Count pieces that crossed into a different zone.",
+      "Reset the same pieces, orientation and motion. Add a folded-paper divider if it fits without pushing the lid. Repeat the count.",
+      "Write which layout kept the labels in their intended zones more often in these trials. If both work, keep the simpler one and record the limit."
+    ],
+    "twoMinuteExercise": {
+      "title": "Which pieces crossed?",
+      "instruction": "Imagine no divider: two pieces crossed. With a divider: zero crossed. Write the dry-test observation, then name one claim you cannot make from it."
+    },
+    "challenges": {
+      "daily": "Try the dry comparison with scrap paper and the box you already use.",
+      "weekly": "Try a differently shaped paper piece while leaving other conditions unchanged."
+    },
+    "commonMistakes": [
+      "Changing the box and divider at the same time.",
+      "Judging only the open-box layout before movement.",
+      "Calling a dry layout test a leak test."
+    ],
+    "limitations": "No hot food, liquid, nutrition advice, purchasing or children carrying anything is involved. This paper comparison does not test whether actual food stays cold, hygienic or safe.",
+    "reflectionQuestions": [
+      "What changed between the two runs?",
+      "What extra evidence would you need before calling the box leakproof?"
+    ],
+    "memoryTechnique": "Same box, same move, one change.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "What Is Bento?",
+        "creator": "Kids Web Japan"
+      },
+      {
+        "type": "Article",
+        "title": "Culinary Journeys Around Japan: Bento lunch boxes",
+        "creator": "Ministry of Agriculture, Forestry and Fisheries"
+      }
+    ],
+    "citations": [
+      {
+        "title": "What Is Bento?",
+        "author": "Web Japan",
+        "year": "Undated",
+        "note": "Cultural examples of taking bentō to school, work and outings.",
+        "url": "https://web-japan.org/kidsweb/virtual/bento/bento01.html"
+      },
+      {
+        "title": "Culinary Journeys Around Japan: Bento lunch boxes",
+        "author": "Ministry of Agriculture, Forestry and Fisheries, Japan",
+        "year": "Undated web copy",
+        "note": "Official booklet on several regional and divided forms; not a requirement for all bentō.",
+        "url": "https://www.maff.go.jp/j/shokusan/gaisyoku/pamphlet/pdf/washoku_english.pdf#page=36"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "பென்தோ என்பது எடுத்துச் செல்லப் பெட்டியில் அடுக்கும் உணவு.",
+        "நம்ம பயிற்சிக்கு உணவு வேண்டாம். மூன்று காகிதத் துண்டுகள் போதும்.",
+        "பிரிப்பு வைத்ததும், எந்தத் துண்டு நகர்ந்தது என்று பாருங்க."
+      ],
+      "deepScript": [
+        "சில பென்தோ பெட்டிகளில் உள்ளே பிரிப்புகள் இருக்கும். எல்லாப் பெட்டிகளும் ஒரே மாதிரி இல்லை.",
+        "மூன்று காகிதத் துண்டுகளை வைத்து, ஒவ்வொன்றும் எங்கே இருக்கணும் என்று குறிச்சுக்கோங்க.",
+        "பெட்டியை மூடி, மேசை மேலே மெதுவா சாயுங்க. பிரிப்பு வைத்தும், வைக்காமலும் ஒப்பிடுங்க.",
+        "காகிதம் நகர்ந்ததா என்று மட்டும் இங்க பார்க்கிறோம். பெட்டி கசியாதுன்னு இந்தச் சோதனை சொல்லாது."
+      ]
+    }
+  },
 ];
 
 // ============================================================================
@@ -3507,7 +3621,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards'].includes(lesson.id)} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
