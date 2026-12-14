@@ -2989,6 +2989,120 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "etegami-one-noticed-detail",
+    "category": "lifestyle",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Etegami",
+    "kanji": "絵手紙",
+    "pronunciation": "eh-teh-gah-mee",
+    "title": {
+      "en": "Etegami — Sketch one detail, write one line",
+      "ta": "எதேகாமி — ஒரு விவரத்தை வரைந்து ஒரு வரி எழுதுங்கள்",
+      "tanglish": "Etegami — Oru detail draw pannu, oru line ezhudhu"
+    },
+    "summary": {
+      "en": "Explore Japanese picture letters and make a paper observation card with one specific detail.",
+      "ta": "ஜப்பானிய ஓவியக் கடிதங்களை அறிந்து, கவனித்த ஒரு விவரத்தைக் காகிதத்தில் பதிவு செய்யுங்கள்.",
+      "tanglish": "Japanese picture letter pathi padichu, nee notice panna oru detail-a paper-la ezhudhu."
+    },
+    "englishExplanation": "Etegami pairs a hand-drawn picture with a short message. A University of Electro-Communications workshop used subjects such as seasonal flowers, vegetables and toys. This lesson adapts the format to one object at home. Draw one feature you can actually see, then write a line that tells the recipient why you noticed it. A plain paper practice card is enough.",
+    "tamilExplanation": "எதேகாமி என்பது கையால் வரைந்த படத்தோடு ஒரு சிறிய செய்தியைச் சேர்க்கும் ஓவியக் கடிதம். வீட்டில் இருக்கும் ஒரு பொருளைப் பாருங்கள். உண்மையில் கவனித்த ஒரு அம்சத்தை வரைந்து, அது ஏன் உங்கள் கவனத்தை ஈர்த்தது என்று ஒரு வரி எழுதுங்கள்.",
+    "tanglishExplanation": "Etegami-na kaiyaala draw panna picture-oda oru short message. Veetula oru porula paaru. Unakku nijamaa therinja oru detail-a draw pannu. Adhu edhukku kannula pattuchunu oru line ezhudhu.",
+    "historicalBackground": "Japan Post Pen Friend Club describes etegami as a letter with a drawing and a short message. The University of Electro-Communications documents using illustrated postcards for messages in a cross-cultural seminar. These sources describe examples, not a fixed rule for every picture letter.",
+    "whyItExists": "A small image can show what caught your eye. One specific line can explain why that detail mattered to you or to the imagined reader.",
+    "realLifePractice": "When writing a note to a friend, replace a generic opening with one shared observation if it helps the reader understand the moment.",
+    "scienceAndPsychology": "This is an observation and writing exercise, not a study of memory or mental health. You can check whether your line names a visible detail without claiming that the activity improves attention.",
+    "mythVsReality": {
+      "myth": "The practice only counts if you use a brush and mail the card.",
+      "reality": "Here you are adapting one idea with pencil on scrap paper. Mailing and specialist materials are not needed for this exercise."
+    },
+    "practicalBenefits": [
+      "Name a visible detail instead of relying on a generic description.",
+      "Use the drawing and words for different jobs.",
+      "Finish a small card without buying supplies."
+    ],
+    "realLifeStory": "Fiction: Asha sketches the chip on the handle of a blue cup. Her line reads, “The chipped handle reminds me of our first kitchen.” The image shows the mark; the words explain the connection.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Observe → sketch → address → reread",
+      "nodes": [
+        "Pick one familiar object",
+        "Sketch one visible feature",
+        "Write one line to an imagined reader",
+        "Check whether words add context"
+      ],
+      "caption": "Pencil and scrap paper are enough. The example is fictional."
+    },
+    "indianAdaptation": "Use a steel tumbler, a leaf or an old notebook. Write in the language you would naturally use with that reader; no address or mailing is needed.",
+    "stepByStep": [
+      "Choose one object and look at its surface or shape.",
+      "Sketch one detail you can point to, such as a scratch or a curled edge.",
+      "Write one sentence for an imagined reader that connects to the detail without merely naming the object.",
+      "Read both parts. If the words only repeat the picture, add why the detail caught your attention."
+    ],
+    "twoMinuteExercise": {
+      "title": "Can your reader find the detail?",
+      "instruction": "Compare “Nice cup” and “The chip in the blue handle reminds me of our first kitchen.” Which line points to a visible feature and adds a connection?"
+    },
+    "challenges": {
+      "daily": "Choose one familiar object and describe a real detail in one line.",
+      "weekly": "Make two small observation cards and compare whether the words add context beyond the pictures."
+    },
+    "commonMistakes": [
+      "Writing a generic line disconnected from the drawing.",
+      "Spending most of the practice time polishing the drawing.",
+      "Treating a paper exercise as a test of attention or memory."
+    ],
+    "limitations": "The exercise borrows a picture-letter format; it does not prescribe traditional materials, teach all of etegami or require sending anything.",
+    "reflectionQuestions": [
+      "Which part of your card was directly observed?",
+      "What does the sentence add that the picture cannot show?"
+    ],
+    "memoryTechnique": "See it, sketch it, say why.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Pen Friend Club news: Etegami",
+        "creator": "Japan Post"
+      },
+      {
+        "type": "Article",
+        "title": "Illustrated letter seminar",
+        "creator": "University of Electro-Communications"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Pen Friend Club news: Etegami",
+        "author": "Japan Post Pen Friend Club",
+        "year": "Undated web copy",
+        "note": "Describes the hand drawing and short message format.",
+        "url": "https://www.pfc.post.japanpost.jp/english/news/"
+      },
+      {
+        "title": "Etegami Class: Cross-Cultural Understanding Seminar",
+        "author": "University of Electro-Communications",
+        "year": "2010",
+        "note": "Documents postcard subjects and the short messages attached to drawings.",
+        "url": "https://www.fedu.uec.ac.jp/en/current/blog/illustrated-letter-class-a-seminar-for-cross-cultural-understanding-2010.html"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "எதேகாமி என்பது கையால வரைஞ்ச படம், அதோட ஒரு குட்டிச் செய்தி.",
+        "வீட்டுல இருக்கிற ஒரு பொருளைப் பார்த்து, உங்க கண்ணுல பட்ட ஒரு அம்சத்தை வரைங்க.",
+        "அது ஏன் உங்க கவனத்தைப் பிடிச்சதுனு ஒரு வரியில எழுதுங்க."
+      ],
+      "deepScript": [
+        "ஒரு கப் எடுத்துப் பாருங்க. கைப்பிடியில சின்ன கீறல் இருந்தா, அந்த இடத்தை மட்டும் வரைந்து பாருங்க.",
+        "நல்ல கப் என்று எழுதினா அந்தக் கீறல் ஏன் முக்கியம்னு படிக்கிறவருக்குத் தெரியாது.",
+        "அந்தக் கீறலைப் பார்த்ததும் என்ன ஞாபகம் வந்தது என்று ஒரு வரி எழுதுங்க.",
+        "படம் எதைப் பார்த்தீங்கனு காட்டும். வரி அது ஏன் உங்களுக்கு முக்கியம்னு சொல்லும்."
+      ]
+    }
+  },
 ];
 
 // ============================================================================
@@ -3963,7 +4077,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell'].includes(lesson.id)} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
