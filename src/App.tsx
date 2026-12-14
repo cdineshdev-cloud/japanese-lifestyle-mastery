@@ -1,3 +1,4 @@
+import { searchLessons } from './lesson-search';
 import { practiceTimerLabel, practiceTimerSeconds, resetPracticeTimer, togglePracticeTimer, updatePracticeTimer } from './practice-timer';
 import RecordedNarration from './RecordedNarration';
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
@@ -3989,21 +3990,10 @@ export default function App() {
   // ============================================================================
   // COMPUTED ANALYTICS & FILTERING
   // ============================================================================
-  const filteredLessons = useMemo(() => {
-    return LESSONS.filter(l => {
-      if (categoryFilter !== 'all' && l.category !== categoryFilter) return false;
-      if (!searchQuery.trim()) return true;
-      const q = searchQuery.toLowerCase();
-      return (
-        l.jpName.toLowerCase().includes(q) ||
-        l.title.en.toLowerCase().includes(q) ||
-        l.title.ta.toLowerCase().includes(q) ||
-        l.title.tanglish.toLowerCase().includes(q) ||
-        l.summary.en.toLowerCase().includes(q) ||
-        l.englishExplanation.toLowerCase().includes(q)
-      );
-    });
-  }, [categoryFilter, searchQuery]);
+  const filteredLessons = useMemo(
+    () => searchLessons(LESSONS, categoryFilter, searchQuery),
+    [categoryFilter, searchQuery],
+  );
 
   const last7DaysChartData = useMemo(() => {
     const dates = getPastDates(7);
@@ -4655,7 +4645,8 @@ export default function App() {
                   <div className="relative">
                     <Search className="w-4 h-4 absolute left-3 top-2.5 opacity-50" />
                     <input
-                      type="text"
+                      type="search"
+                      aria-label={t.searchPlaceholder}
                       value={searchQuery}
                       onChange={e => setSearchQuery(e.target.value)}
                       placeholder={t.searchPlaceholder}
@@ -4670,6 +4661,7 @@ export default function App() {
               <div className="flex items-center gap-2 overflow-x-auto pb-1">
                 <button
                   onClick={() => setCategoryFilter('all')}
+                  aria-pressed={categoryFilter === 'all'}
                   className={`px-3 py-1.5 rounded-full text-xs font-medium shrink-0 transition ${
                     categoryFilter === 'all' ? 'bg-[#3F624D] text-white' : `${bgCard} border`
                   }`}
@@ -4680,6 +4672,7 @@ export default function App() {
                   <button
                     key={c.id}
                     onClick={() => setCategoryFilter(c.id)}
+                    aria-pressed={categoryFilter === c.id}
                     className={`px-3 py-1.5 rounded-full text-xs font-medium shrink-0 transition ${
                       categoryFilter === c.id ? 'bg-[#3F624D] text-white' : `${bgCard} border`
                     }`}
