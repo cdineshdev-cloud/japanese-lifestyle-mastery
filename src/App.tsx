@@ -2875,6 +2875,120 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "kumiko-check-one-cell",
+    "category": "lifestyle",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Kumiko",
+    "kanji": "組子",
+    "pronunciation": "koo-mee-koh",
+    "title": {
+      "en": "Kumiko — Check one cell before repeating",
+      "ta": "குமிகோ — மீண்டும் செய்வதற்கு முன் ஒரு வடிவத்தைச் சரிபாருங்கள்",
+      "tanglish": "Kumiko — Repeat panna munnadi oru cell-a check pannu"
+    },
+    "summary": {
+      "en": "Learn how small fitted parts form a lattice, then test a repeatable shape on paper.",
+      "ta": "சிறு மரத்துண்டுகள் சேர்ந்து உருவாக்கும் வடிவத்தை அறிந்து, காகிதத்தில் ஒரு வடிவத்தைச் சோதியுங்கள்.",
+      "tanglish": "Chinna parts fit aagi eppadi lattice varudhu nu paaru; paper-la oru shape-a check pannu."
+    },
+    "englishExplanation": "Kumiko is a Japanese woodcraft in which thin pieces are fitted together without nails to make geometric lattice patterns. Niponica shows an Ōkawa example with slits and grooves. Our paper exercise borrows one idea: check a small repeat against a reference before copying it. A paper sketch is not a kumiko joint.",
+    "tamilExplanation": "குமிகோவில் மெல்லிய மரத்துண்டுகள் ஆணி இல்லாமல் பொருந்தி வடிவத்தை உருவாக்குகின்றன. இங்கே மர வேலை செய்யப் போவதில்லை. காகிதத்தில் ஒரு வடிவத்தைப் போட்டு, அளவும் திசையும் சரியாக இருக்கிறதா என்று பார்த்த பிறகு அதையே மீண்டும் வரைவோம்.",
+    "tanglishExplanation": "Kumiko-la thin wood pieces nail illaama fit aagi pattern varum. Indha exercise woodwork illa. Paper-la oru cell draw panni, ruler-la length-um pencil mark vechu direction-um check pannitu next cell podu.",
+    "historicalBackground": "Web Japan describes kumiko as a traditional nail-free lattice technique. Niponica documents Ōkawa kumiko made with slits and grooves, including a train interior example. The practice below adapts one idea without claiming a universal workshop sequence.",
+    "whyItExists": "A repeated design lets many small fitted pieces form one larger pattern. A reference shape makes a repeat easier to check.",
+    "realLifePractice": "Use one approved sample as a reference before repeating a ruled notebook layout or drawing a row of tiles.",
+    "scienceAndPsychology": "This is a comparison, not evidence of a general skill or attention benefit. Size and orientation are two separate checks; neither alone proves that every repeat matches.",
+    "mythVsReality": {
+      "myth": "If a repeat is the right size, it must face the right way.",
+      "reality": "A cell can match the dimensions while its diagonal slopes the opposite way."
+    },
+    "practicalBenefits": [
+      "Separate size from direction.",
+      "Spot a repeat error before making more copies.",
+      "Keep one sample as a visual reference."
+    ],
+    "realLifeStory": "Fiction: Kavi marks a row of equal squares. The second diagonal points the wrong way even though both squares measure 20 mm. She fixes that one cell before drawing the rest.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Reference → measure → orient → repeat",
+      "nodes": [
+        "Draw one reference cell",
+        "Check the width",
+        "Check the diagonal",
+        "Repeat one cell"
+      ],
+      "caption": "Use pencil, a ruler and paper. No cutting or joinery is needed."
+    },
+    "indianAdaptation": "Try this with a notebook grid and a ruler. The pattern-checking practice is adapted here; it is not a replacement for the Japanese craft.",
+    "stepByStep": [
+      "Draw a 20 mm square and a diagonal from the bottom-left corner to the top-right. Label it Reference.",
+      "Draw a second 20 mm square. This time deliberately draw the diagonal from the top-left to the bottom-right.",
+      "Check the width and the diagonal separately. The sizes match but the orientation does not.",
+      "Correct the second diagonal, then draw one more cell and check both conditions before repeating."
+    ],
+    "twoMinuteExercise": {
+      "title": "Same width, wrong direction?",
+      "instruction": "Two squares have the same width. Their diagonals slope in opposite directions. Say which check passed and which failed before drawing the next one."
+    },
+    "challenges": {
+      "daily": "Look for a repeated pattern and name one size check and one orientation check.",
+      "weekly": "Draw a three-cell repeat and ask yourself which cell would still be wrong even with the correct width."
+    },
+    "commonMistakes": [
+      "Checking the width but ignoring orientation.",
+      "Copying several cells before checking the reference.",
+      "Calling the exercise a demonstration of real wood joinery."
+    ],
+    "limitations": "This lesson uses paper only. It does not teach woodworking tools, joints or structural use.",
+    "reflectionQuestions": [
+      "What can the ruler tell you but not the diagonal mark?",
+      "What would you correct before repeating a row?"
+    ],
+    "memoryTechnique": "Size, side, repeat: check how big and which way before drawing the next cell.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "The Delicacy of Kumiko Latticework",
+        "creator": "Web Japan"
+      },
+      {
+        "type": "Article",
+        "title": "Buildings Adorned With Wood",
+        "creator": "Niponica"
+      }
+    ],
+    "citations": [
+      {
+        "title": "The Delicacy of Kumiko Latticework",
+        "author": "Web Japan",
+        "year": "2023",
+        "note": "Nail-free assembly of thin wood into lattice patterns.",
+        "url": "https://web-japan.org/jvt/summary.html"
+      },
+      {
+        "title": "Japan: A Culture Nurtured by Wood",
+        "author": "Niponica / Web Japan",
+        "year": "Issue 32",
+        "note": "Ōkawa case: thin wood with fitted slits and grooves.",
+        "url": "https://web-japan.org/niponica/niponica32/en/feature/feature03.html"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "குமிகோவில் மெல்லிய மரத்துண்டுகளை ஆணி இல்லாமல் பொருத்தி வடிவம் செய்வாங்க.",
+        "நம்ம பயிற்சிக்கு காகிதம், பென்சில், ரூலர் போதும்.",
+        "சதுரம் சரியான அளவுல இருந்தாலும், சாய்வுக் கோடு எதிர் திசைல இருக்கலாம்."
+      ],
+      "deepScript": [
+        "முதல்ல இருபது மில்லிமீட்டர் சதுரம் ஒண்ணு வரைங்க. கீழ் இடது மூலையிலிருந்து மேல் வலது மூலைக்கு கோடு போடுங்க.",
+        "அதே அளவுல இன்னொரு சதுரம் வரைங்க. ஆனா இந்த முறை கோட்டை எதிர் திசைல போடுங்க.",
+        "இப்ப ரூலரை வெச்சு அளவைப் பாருங்க. அப்புறம் கோடு எந்தத் திசையில ஏறுதுனு பாருங்க.",
+        "அளவு சரி. திசை மட்டும் மாறியிருக்கு. அதை சரி பண்ணிட்டுத்தான் அடுத்த சதுரத்துக்கு போங்க."
+      ]
+    }
+  },
 ];
 
 // ============================================================================
@@ -3849,7 +3963,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air'].includes(lesson.id)} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
