@@ -1,22 +1,30 @@
-# Japanese Lifestyle Mastery — Learn, Understand & Adopt
+# Japanese Lifestyle Mastery
 
-An interactive, offline-first React + TypeScript + PWA personal development companion designed to help learners understand authentic Japanese habits, philosophies, skills, and creative practices and adapt them realistically to daily life in India & Tamil Nadu.
+A local-first study app for Japanese habits, learning techniques and daily practices. Read in English, Tamil or Tanglish, follow guided programs, track habits, and reflect in a private journal.
 
-## Features
-- 8 learning categories & 12 comprehensive 21-point lessons (English, Tamil, Tanglish)
-- Persistent Tamil audio player (Quick & Deep teacher modes, 0.75x–2x speed, seeking, live transcript)
-- 8 guided programs (7-Day to 365-Day journeys)
-- Personal Habit Tracker, Habit Stacking, 14-day calendar, Reflection Journal & Recharts Progress Dashboard
-- IndexedDB + localStorage persistence & JSON import/export
-- Offline-ready Android PWA (`manifest.json` + `sw.js`)
+## Stack and tools
 
-## Run Locally
-```bash
+| Area | What this project uses |
+| --- | --- |
+| Frontend | React 18, TypeScript 5, Vite 5, Tailwind CSS 3, PostCSS/Autoprefixer and Lucide icons. Recharts powers the progress dashboard. |
+| Offline | A web app manifest and custom service worker. After a successful visit, the app shell and built assets can load offline. Installation depends on browser and device support. |
+| Local data | IndexedDB with localStorage fallback, and JSON import/export. Progress and journal entries stay in the current browser. No app account or cloud sync. |
+| Tamil audio | Browser Web Speech synthesis reads the Quick/Deep scripts. Voice quality, Tamil availability and offline playback depend on the device. Transcripts remain available; there are no bundled MP3s. |
+| Hosting and verification | [Vercel](https://japanese-lifestyle-mastery.vercel.app) deploys from GitHub. Offline regression checks use Node’s test runner; keyboard navigation and offline reload were also tested in Chromium. |
+
+## Run locally
+
+```sh
 npm install
 npm run dev
 ```
 
-## Build for Production
-```bash
+## Build and test
+
+```sh
+node --test checks/offline.test.mjs
 npm run build
+npm run preview
 ```
+
+The build checks TypeScript and writes the production site to `dist/`. Use the production preview to test the service worker.
