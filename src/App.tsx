@@ -2036,6 +2036,84 @@ const LESSONS: Lesson[] = [
         'அதேபோல கியோட்டோவின் ரியோவான்-ஜி கல் தோட்டத்துல 15 கற்கள் இருக்கு. ஆனா நீங்க எந்த இடத்துல உட்கார்ந்து பார்த்தாலும் 14 கற்கள்தான் கண்ணுக்குத் தெரியும்; ஒண்ணு மறைஞ்சிருக்கும். ஒரு விவாதம் வரும்போது, "என் இடத்துல இருந்து 14 கல் தான் தெரியுது; அவங்க இடத்துல இருந்து அந்த 15-வது கல் தெரியலாம்"னு நினைச்சுப் பாருங்க — வாழ்க்கை ரொம்ப அமைதியாகும்.'
       ]
     }
+  },
+  {
+    id: 'furoshiki-reusable-wrap',
+    category: 'skills',
+    priority: 'Useful',
+    durationMin: 7,
+    jpName: 'Furoshiki',
+    kanji: '風呂敷',
+    pronunciation: 'fu-ro-shi-ki',
+    title: {
+      en: 'Furoshiki — One cloth, more than one use',
+      ta: 'ஃபுரோஷிகி — ஒரு துணி, பல பயன்பாடுகள்',
+      tanglish: 'Furoshiki — Oru cloth, pala uses'
+    },
+    summary: {
+      en: 'Wrap one light, unbreakable object with an existing square cloth, then check whether the folds hold before carrying.',
+      ta: 'வீட்டிலுள்ள சதுரத் துணியால் உடையாத, எடை குறைந்த பொருளை மடித்துக் கட்டி, பிடிப்பு சரியாக இருக்கிறதா என்று பார்க்கலாம்.',
+      tanglish: 'Veetla irukkura square cloth-la light, udaiyaadha item-a wrap panni, fold hold aagudha nu check pannalaam.'
+    },
+    englishExplanation: 'Furoshiki is a Japanese wrapping cloth used to wrap or carry goods. The object and the cloth come apart after use, so the cloth can serve another purpose. In this beginner exercise use a clean square cloth and a closed, lightly filled cardboard box. Place the box at its centre and use opposing corners. This is an adaptation for practice, not a claim that there is only one traditional technique.',
+    tamilExplanation: 'ஃபுரோஷிகி என்பது பொருளை மடித்துக் கட்டவும் எடுத்துச் செல்லவும் பயன்படும் ஜப்பானியத் துணி. முடிச்சை அவிழ்த்தால் அந்தத் துணியை மீண்டும் பயன்படுத்தலாம். முதல் முயற்சிக்கு சுத்தமான சதுரத் துணியும், உடையாத எடை குறைந்த அட்டைப்பெட்டியும் போதும். எதிர் மூலைகளைப் பயன்படுத்தும்போது துணி இறுக்கமாகப் பொருந்துகிறதா என்று மேசை மேல் வைத்து பாருங்க.',
+    tanglishExplanation: 'Furoshiki-na goods-a wrap panna, carry panna use panra Japanese cloth. Knot open panninaa adhe cloth next time use pannalaam. Inga light cardboard box-a centre-la vaichu opposite corners-a cover pannuvom. First table mela check; carry pandradhu appuram.',
+    historicalBackground: 'Japan’s Ministry of the Environment documents furoshiki as a reusable square cloth and illustrates different wraps. Its Mottainai Furoshiki campaign promotes reuse. Those resources establish the cultural example and the campaign, not that one modern wrapping pattern has a single origin date.',
+    whyItExists: 'A flexible cloth can adapt to the size and shape of an item, and the cloth itself is easy to unwrap, fold and reuse.',
+    realLifePractice: 'Try wrapping a lightweight notebook box for a gift exchange, then open it and reuse the same piece of cloth another day.',
+    scienceAndPsychology: 'Treat this as a small observation exercise, not proof of a health or environmental benefit. Vary only the box position: compare centred and off-centre placements, and note whether both sides have enough fabric to cover and tie.',
+    mythVsReality: {
+      myth: 'You need an expensive cloth or a new purchase before you can try Furoshiki.',
+      reality: 'For this home exercise a suitable clean square cloth you already own is enough. Not every fabric or wrap is appropriate for carrying every object.'
+    },
+    practicalBenefits: ['Practise checking fit and tension before carrying.', 'Find a repeat use for a suitable household cloth.', 'Notice what changes when the box is near an edge rather than centred.'],
+    realLifeStory: 'Fictional scene: Kavya sets a light cardboard gift box too close to one corner. The opposite ends do not meet comfortably, so she puts it back at the centre and checks the new fold on her desk instead of pulling harder.',
+    diagramType: 'stages',
+    diagramData: {
+      title: 'Centre → wrap → check → reuse',
+      nodes: ['Place the box in the centre', 'Use opposing corners', 'Check while supported', 'Undo, fold and reuse'],
+      caption: 'If the cloth slips or the corners do not reach, set the box down and adjust rather than forcing the wrap.'
+    },
+    indianAdaptation: 'In Tamil Nadu, practise with a clean square handkerchief or cotton offcut you already own, sized to fit a small cardboard gift box. The cloth is a local substitute, not a claim that Tamil and Japanese traditions are identical.',
+    stepByStep: [
+      'Spread a clean square cloth flat like a diamond on a table. Choose a closed, lightweight cardboard box with no sharp projections.',
+      'Set the box in the centre. Fold one corner over the box and tuck the opposite corner over it. Make sure the two remaining free corners can comfortably meet.',
+      'Bring those two corners together above the box and tie a secure, flat knot. If there is not enough cloth, stop and choose a smaller box or a larger square rather than stretching the corners.',
+      'With the box supported on the table, gently check each side for slipping. Only if it holds, lift it slightly with one hand supporting the bottom. Set it down, untie and fold the cloth for another use.'
+    ],
+    twoMinuteExercise: {
+      title: 'Which side ran out of cloth?',
+      instruction: 'On the table, compare one centred placement and one off-centre placement with the same box and cloth. Point to the corner that no longer reaches comfortably and reset the box to the centre.'
+    },
+    challenges: {
+      daily: 'Try one wrap with a light box and record whether both sides reached before tying.',
+      weekly: 'Reuse the same cloth for a second low-risk item. Compare fit without assuming the first fold will work for every shape.'
+    },
+    commonMistakes: ['Choosing a cloth too small for the knot.', 'Using something heavy, hot, sharp, or fragile for the first practice.', 'Assuming a neat-looking knot has passed a supported fit check.'],
+    limitations: 'Do not use this exercise for hot food, glass, sharp objects, heavy loads or a child to carry. Reuse opportunities depend on the material and how often the cloth is used; this activity does not measure environmental savings.',
+    reflectionQuestions: ['What changed when you moved the box off centre without replacing the cloth?', 'How did you check the wrap without relying on appearance alone?'],
+    memoryTechnique: 'Centre, Cover, Check, Reuse. Check comes before carry.',
+    recommendedResources: [
+      { type: 'Article', title: 'How to use Furoshiki', creator: 'Ministry of the Environment, Government of Japan' },
+      { type: 'Article', title: 'Mottainai Furoshiki campaign', creator: 'Ministry of the Environment, Government of Japan' }
+    ],
+    citations: [
+      { title: 'How to use Furoshiki', author: 'Ministry of the Environment, Government of Japan', year: '2006', note: 'Official examples of several uses; our desk-box exercise is an original beginner adaptation.', url: 'https://www.env.go.jp/en/focus/attach/060403-5.html' },
+      { title: 'Mottainai Furoshiki', author: 'Ministry of the Environment, Government of Japan', year: '2006', note: 'Japanese government reuse campaign, not a lifecycle estimate for this exercise.', url: 'https://www.env.go.jp/recycle/info/furoshiki/index.html' }
+    ],
+    tamilAudio: {
+      quickScript: [
+        'ஃபுரோஷிகி என்றால் ஜப்பானில் பொருட்களை மடித்துக் கட்டப் பயன்படுத்தும் துணி. நம்ம வீட்டில் ஏற்கெனவே இருக்கும் சதுரத் துணியை வைத்து ஒரு light box-ல் முயற்சி பண்ணலாம்.',
+        'Box-ஐ நடுவில் வைங்க. எதிர் மூலைகளை வைத்து cover பண்ணுங்க. முடிச்சு போடத் துணி சரியா எட்டலைன்னா, இழுக்காமல் box-ஐ நடுவுக்கு நகர்த்திப் பாருங்க.',
+        'தூக்குறதுக்கு முன்னாடி, மேசை மேலேயே wrap நழுவுதா என்று check பண்ணுங்க. இந்தச் சின்னப் பயிற்சிக்கு glass-ம் heavy box-ம் வேண்டாம்.'
+      ],
+      deepScript: [
+        'இன்னைக்கு ஒரு cloth-ஐ மீண்டும் பயன்படுத்துற practice. சதுரத் துணியை மேசையில் விரித்து, நடுவில் ஒரு lightweight cardboard box வைங்க.',
+        'எதிரில் இருக்கும் இரண்டு மூலைகளால் box-ஐ cover பண்ணுங்க. மீதி இரண்டு முனைகளும் சுலபமாகச் சேர்ந்தால் மட்டும் முடிச்சு போடுங்க. துணி எட்டலைன்னா சிறிய box அல்லது பெரிய cloth எடுத்துக்கலாம்.',
+        'அதே box-ஐ கொஞ்சம் ஓரமாக வைத்து ஒரு முறை பாருங்க. ஒரு பக்கம் அதிக துணி கிடைத்தாலும், இன்னொரு பக்கம் முடிச்சுக்கு போதாம போகலாம். எது மாறியது என்று நீங்களே சொல்லிப் பாருங்க.',
+        'இதை மேசை மேலேயே check பண்ணிட்டு, support கொடுத்து லேசா lift பண்ணலாம். பிறகு அவிழ்த்து மடித்து வையுங்க. மீண்டும் பயன்படுத்துற வழியை நாம practice பண்ணினோம்; எவ்வளவு waste குறைந்தது என்று இங்க அளக்கலை.'
+      ]
+    }
   }
 ];
 
