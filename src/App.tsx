@@ -2647,6 +2647,120 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "origami-mountain-valley",
+    "category": "art",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Origami",
+    "kanji": "折り紙",
+    "pronunciation": "oh-ree-gah-mee",
+    "title": {
+      "en": "Origami — One crease, two sides",
+      "ta": "ஓரிகாமி — ஒரு மடிப்பு, இரண்டு பக்கங்கள்",
+      "tanglish": "Origami — Ore crease, rendu sides"
+    },
+    "summary": {
+      "en": "Tell a mountain from a valley using a marked face, then check what changes when you flip the paper.",
+      "ta": "குறியிட்ட பக்கத்திலிருந்து மேடான மடிப்பையும் பள்ளமான மடிப்பையும் வேறுபடுத்திப் பாருங்கள்.",
+      "tanglish": "Paper-la oru side mark panni, mountain fold-um valley fold-um eppadi maarudhu nu paaru."
+    },
+    "englishExplanation": "Origami is the art of folding paper. Lay a scrap sheet in front of you and mark the face you are looking at with a small dot near a corner. Leaving it partly open, view the crease across its edge: if the middle ridge projects toward the viewer on the marked face, call it a mountain from that side. If the crease sinks away between the two panels, call it a valley. Flip the partly folded paper without bending the crease the other way. The same crease now looks like the opposite fold from the other face.",
+    "tamilExplanation": "ஓரிகாமி என்பது காகிதத்தை மடிக்கும் கலை. பார்க்கும் பக்கத்தின் ஓரத்தில் ஒரு புள்ளி வையுங்கள். காகிதத்தைப் பாதியாக மடித்து, கொஞ்சம் திறந்து ஓரத்திலிருந்து பாருங்கள். மடிப்பின் நடுப்பகுதி உங்களை நோக்கி மேடாக இருந்தால் அது மலை மடிப்பு. நடுப்பகுதி பள்ளமாக இருந்தால் அது பள்ள மடிப்பு. மடிப்பை மாற்றாமல் காகிதத்தைத் திருப்பினால், மறுபக்கத்திலிருந்து அதே மடிப்பு எதிர்மாறாகத் தெரியும்.",
+    "tanglishExplanation": "Origami-na paper folding art. Unakku theriyura side-la corner pakkam oru dot podu. Paper-a konjam madichu, odane full-a close pannama edge-la irundhu paaru. Nadu crease un pakkam medaa irundhaa mountain; ulla pallamaa irundhaa valley. Crease-a thirumba bend pannama paper-a mattum flip pannu. Adhe crease, vera side-la opposite maadhiri theriyum.",
+    "historicalBackground": "Web Japan describes formal folds for gifts and offerings as well as recreational origami. Its modern fold guide, prepared with ORIGAMI HOUSE, distinguishes the mountain, valley and turn-over symbols. This lesson uses an original scrap-paper exercise rather than reproducing any traditional model.",
+    "whyItExists": "A crease line marks location; it does not by itself say which way to fold. A diagram's direction and face orientation supply that missing information.",
+    "realLifePractice": "Before following a model, mark the starting face on a practice scrap. If a fold looks reversed, check whether the instructions turned the sheet over before remaking it.",
+    "scienceAndPsychology": "A fixed point of view makes the comparison checkable. This practice tests whether you can identify fold direction, not whether origami improves general memory or attention.",
+    "mythVsReality": {
+      "myth": "A crease is always a mountain or always a valley.",
+      "reality": "The label depends on the face you are viewing. The same crease can appear opposite from the back."
+    },
+    "practicalBenefits": [
+      "Keep track of the starting face when reading a diagram.",
+      "Spot a fold-direction error on a scrap before using your finished paper.",
+      "Explain the difference without memorizing a picture."
+    ],
+    "realLifeStory": "Fiction: Meena and Arun label the same crease differently. Before anyone refolds it, they mark which face each is looking at. With the same face in view, their labels agree.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Mark the face → inspect the crease → flip and recheck",
+      "nodes": [
+        "Dot near a corner",
+        "Ridge or hollow?",
+        "Flip the sheet, not the crease",
+        "Name the new view"
+      ],
+      "caption": "Keep the fold partly open so you can see its shape."
+    },
+    "indianAdaptation": "Use the unprinted side of a spare notebook page. Fancy origami paper is not required for this one-fold test.",
+    "stepByStep": [
+      "Place a scrap sheet in front of you. Mark the visible face near one corner.",
+      "Make one fold and leave the paper partly open.",
+      "View the edge from the dot side and name the crease shape: ridge or valley.",
+      "Predict what you will see from the other face. Flip the paper without reversing the bend, then check."
+    ],
+    "twoMinuteExercise": {
+      "title": "Predict before flipping",
+      "instruction": "The dot side shows a valley. Without bending the crease the other way, what should you see from the back? Check with your scrap."
+    },
+    "challenges": {
+      "daily": "Explain the change in one sentence without looking at the lesson.",
+      "weekly": "Take a new scrap and start with the opposite shape. Predict the flip before you check it."
+    },
+    "commonMistakes": [
+      "Refolding in the opposite direction instead of flipping the same crease.",
+      "Treating the outside of the paper as permanently the mountain face.",
+      "Pressing the fold completely flat before looking at its profile."
+    ],
+    "limitations": "This paper drill does not teach a whole model or imply one standard practice for all paper folding.",
+    "reflectionQuestions": [
+      "When you flipped the sheet, did the crease itself change or did your view change?",
+      "What clue tells you which face the next diagram uses?"
+    ],
+    "memoryTechnique": "Face first, then fold: point to your viewing face before saying mountain or valley.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Instruction symbols and basic folds",
+        "creator": "Web Japan / ORIGAMI HOUSE"
+      },
+      {
+        "type": "Article",
+        "title": "The History of Origami",
+        "creator": "Kids Web Japan"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Instruction symbols and basic folds",
+        "author": "Web Japan / ORIGAMI HOUSE",
+        "year": "Undated web copy",
+        "note": "Shows separate valley, mountain and turn-over diagrams.",
+        "url": "https://web-japan.org/nipponia/nipponia41/en/feature/folds.html"
+      },
+      {
+        "title": "The History of Origami",
+        "author": "Kids Web Japan",
+        "year": "Undated web copy",
+        "note": "Distinguishes formal folded ornaments and paper folding for recreation.",
+        "url": "https://web-japan.org/kidsweb/virtual/origami/exploring01.html"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "ஓரிகாமி என்பது காகிதத்தை மடிக்கும் கலை.",
+        "பார்க்கும் பக்கத்துல ஓரமா ஒரு புள்ளி வையுங்க. மடிப்பு மேடா இருக்கா, பள்ளமா இருக்கானு பாருங்க.",
+        "மடிப்பை மாற்றாம காகிதத்தைத் திருப்புங்க. அதே மடிப்பு மறுபக்கம் எதிர்மாறா தெரியும்."
+      ],
+      "deepScript": [
+        "ஒரு தேவையில்லாத காகிதம் போதும். நாம பார்க்கும் பக்கத்துல ஒரு மூலையில புள்ளி வையுங்க.",
+        "ஒரு மடிப்பு போட்டு, கொஞ்சம் திறந்தபடியே ஓரத்துல இருந்து பாருங்க.",
+        "மடிப்பு உங்க பக்கம் மேடா இருந்தா மலை மடிப்பு. உள்ளே பள்ளமா இருந்தா பள்ள மடிப்பு.",
+        "இப்ப மடிப்பை எதிர் திசையில வளைக்காம, காகிதத்தை மட்டும் திருப்புங்க. என்ன தெரியும்னு முதல்ல ஊகிச்சுட்டு, அப்புறம் சரி பாருங்க."
+      ]
+    }
+  },
 ];
 
 // ============================================================================
@@ -3621,7 +3735,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan'].includes(lesson.id)} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
@@ -4075,7 +4189,7 @@ export default function App() {
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
                 <h1 className="text-2xl font-bold">{heading}</h1>
-                <p className={`text-sm ${mutedText}`}>Every lesson includes all 21 structured elements, Tamil Nadu adaptation, 2-minute exercise & Tamil audio.</p>
+                <p className={`text-sm ${mutedText}`}>Lessons include a practical exercise, Tamil Nadu adaptation and Tamil narration scripts. Recorded audio is shown where available.</p>
               </div>
               {activeNav === 'explore' && (
                 <div className="flex items-center gap-2 flex-wrap">
