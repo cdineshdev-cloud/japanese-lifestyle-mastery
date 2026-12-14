@@ -19,16 +19,16 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "ta": "ஒரு மூலையில் வைத்த தாள் திரும்பினால் என்ன ஆகும் என்று கணித்து, இரண்டாவது வழிகாட்டியால் அதை நிறுத்திப் பாருங்க.",
       "tanglish": "Corner mattum pidichaa sheet thirumbumaa nu predict panni, second guide vechu test pannunga."
     },
-    "englishExplanation": "With two colour passes, putting the paper back in the same position is called registration. A corner guide (kagi kentō) locates the sheet, and an edge guide (hikitsuke kentō) prevents the paper from pivoting around that corner. Picture this: the right corner is fixed but the left end moves up 3 mm. The second colour then misses its target near the left edge. The extra guide is not a second corner; it sets the direction of the same edge.",
-    "tamilExplanation": "இரண்டு வண்ண அடுக்குகளை அச்சிடும்போது தாளை ஒவ்வொரு முறையும் ஒரே இடத்தில் வைப்பதுதான் registration. காகி கென்தோ மூலையின் இடத்தை நிர்ணயிக்கும்; ஹிகித்சுகே கென்தோ ஓரத்தை நேராக வைத்து தாள் சுழல்வதைத் தடுக்கும். வலது மூலை மாறாமல் இடது முனை 3 மி.மீ. மேலே போனால், இரண்டாவது வண்ணம் இடது ஓரத்தில் விலகும். இரண்டாவது வழிகாட்டி இன்னொரு மூலை இல்லை; அது அதே ஓரத்தின் திசையைக் கட்டுப்படுத்தும்.",
-    "tanglishExplanation": "Two colour passes-la paper ovvoru muraiyum adhe position-la irukkaradhu registration. Kagi kentō corner-a locate pannum; hikitsuke kentō same edge thirumbaama guide pannum. Right corner fixed-a irundhaalum left end 3 mm mela ponaal, left side-la second colour miss aagum. Second guide innoru corner illa; adhu same edge-oda direction-ai fix pannum.",
+    "englishExplanation": "Registration means placing the sheet in the same spot for each colour. In Japanese woodblock printing, the L-shaped kagi kentō seats the corner. The straight hikitsuke kentō gives the same bottom edge a second place to rest. A desk model shows why the extra contact helps: hold one corner point with a finger, without seating it in the L. If the far end swings 3 mm, the marks can miss there even though the corner stayed still. A finger on one point is not a seated L-guide.",
+    "tamilExplanation": "ஒவ்வொரு வண்ணத்தையும் அச்சிடும்போது தாளை அதே இடத்தில் வைப்பதுதான் registration. L வடிவ காகி கென்தோவில் மூலையைப் பொருத்துவார்கள். ஹிகித்சுகே கென்தோ அதே கீழ் ஓரம் தங்குவதற்கான இரண்டாவது இடம். ஒரு மூலைப் புள்ளியை மட்டும் விரலால் பிடித்துப் பாருங்க; L வடிவ வழிகாட்டியில் தாளைப் பொருத்த வேண்டாம். எதிர் முனை 3 மி.மீ. நகர்ந்தால், மூலை அசையாவிட்டாலும் அங்கே வண்ணக் குறிகள் விலகலாம். ஒரு புள்ளியைப் பிடிப்பதும், மூலையை L வடிவத்தில் பொருத்துவதும் ஒன்றில்லை.",
+    "tanglishExplanation": "Ovvoru colour pass-layum paper-ai adhe idathula vaikkaradhu registration. L-shaped kagi kentō-la corner seat aagum. Straight hikitsuke kentō adhe bottom edge-ku second contact kudukkum. Desk example-la L-la seat pannaama oru corner point-ai finger-la mattum hold pannunga. Far end 3 mm move aanaa, corner move aagaamale andha side-la marks miss aagalaam. One point-ai hold panradhu, L-guide-la corner-ai seat panradhu onnu illa.",
     "historicalBackground": "In multicolour Japanese woodblock printing, printers used registration marks to place a sheet consistently across impressions. Musashino Art University describes the corner and straight guides and also distinguishes guides cut into the block from guides on a separate support.",
     "whyItExists": "Matching one point does not necessarily match the direction of an edge. Repeatable placement requires both.",
     "realLifePractice": "Align two paper passes on a desk before trying to align several colours.",
-    "scienceAndPsychology": "Hold the point, paper and marks constant. Vary just the second stop, then compare the gap between coloured dots. This demonstration isolates pivot, not pressure, moisture or shrinkage.",
+    "scienceAndPsychology": "Keep the same sheet, pointer and target for both trials. Compare one-point contact with seating the corner and the straight guide together. This shows that a fixed point alone does not fix an edge direction; it does not isolate the effect of the straight guide from the L-guide.",
     "mythVsReality": {
-      "myth": "A sheet touching its corner guide is fully aligned.",
-      "reality": "The sheet can still rotate about that corner. Check the edge guide too."
+      "myth": "If one corner point lines up, the whole sheet must line up.",
+      "reality": "A fixed point alone still allows the sheet to turn. In the printing setup, seat the L-shaped corner and check that the same bottom edge meets the separate straight guide."
     },
     "practicalBenefits": [
       "Diagnose coloured outlines that look doubled.",
@@ -48,10 +48,10 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     },
     "indianAdaptation": "Use a paper offcut, a pencil and removable tape. This flat-paper model is not a claim that the exercise reproduces historical Japanese printing.",
     "stepByStep": [
-      "Place a small paper on reusable scrap card. Make an L-shaped corner stop at the lower-right and a separate tape stop farther along the bottom edge.",
-      "Put a registration target dot near the paper's left edge. Hold a ruler fixed on the backing as a pointer to the dot. Keep it in place between trials.",
-      "Move the sheet out and back. Hold only the corner point under a finger, leaving the two stop arms disengaged; turn the far end about 3 mm upward. Mark where the pointer lands.",
-      "Repeat using both guides. The new mark should lie nearer the first target; if not, check that the same edge contacts both guides."
+      "On a scrap backing card, make an L-stop at the lower right and a second raised tape stop along the same bottom edge. Seat the sheet against both; circle its right-corner position on the backing.",
+      "Make a target dot near the left end of the sheet. Set a ruler's tip over the dot and tape the other end of the ruler to the backing so the pointer cannot move.",
+      "Lift and reposition the sheet so just the corner point matches the circle, without seating the L-stop. Hold the point still and turn the far end slightly away from the stops. Mark where the fixed pointer now falls on the sheet.",
+      "Reseat the sheet against both guides. Mark the pointer's location in a different colour. Compare each new mark with the original target. If the second mark still misses, check the pointer and whether the same bottom edge meets both guides."
     ],
     "twoMinuteExercise": {
       "title": "Find the pivot",
@@ -62,8 +62,8 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "weekly": "Try a new paper size. Sketch the guides and explain what they do without looking at the lesson."
     },
     "commonMistakes": [
-      "Adding a stop on an unrelated edge without testing the angle.",
-      "Moving the target pointer between passes."
+      "Treating a finger on one point as the same as seating the sheet against the entire L-guide.",
+      "Moving the target pointer between passes or letting the paper sit against a different edge."
     ],
     "limitations": "This is a dry, desk-based alignment exercise, not an authentic printmaking demonstration. No cutting tools or inks are needed.",
     "reflectionQuestions": [
@@ -474,6 +474,33 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     memoryTechnique: 'People first, place second, price last.',
     recommendedResources: [{ type: 'Article', title: 'Fukushima New JET Guide: The Gift of Omiyage', creator: 'Fukushima Prefecture' }],
     citations: [{ title: 'Fukushima New JET Guide: The Gift of Omiyage', author: 'Fukushima Prefecture', year: 'n.d.', note: 'Describes individually wrapped regional foods as a typical shared example; its context is incoming JET participants.', url: 'https://wwwcms.pref.fukushima.jp/uploaded/attachment/470391.pdf#page=11' }, { title: 'Irodori Elementary 1, Lesson 17', author: 'The Japan Foundation', year: 'n.d.', note: 'Shows the term and a social souvenir-giving context, including non-food examples.', url: 'https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L17.pdf#page=5' }],
+    tamilAudio: { quickScript: [], deepScript: [] }
+  },
+  {
+    id: 'yosegaki-many-voices-one-card', category: 'social', priority: 'Useful', durationMin: 7, jpName: 'Yosegaki', kanji: '寄せ書き', pronunciation: 'yo-se-ga-ki',
+    title: { en: 'Yosegaki: Many voices on one card', ta: 'யொசெகாகி: ஒரே அட்டையில் பலரின் வாழ்த்துகள்', tanglish: 'Yosegaki: Oru card-la pala peroda vaazhthukkal' },
+    summary: { en: 'Leave room for different memories and make a group card readable at a glance.', ta: 'ஒவ்வொருவரின் நினைவுக்கும் இடம் கொடுத்து, குழு அட்டையைச் சுலபமாகப் படிக்கும்படி வடிவமைங்க.', tanglish: 'Ovvorutharoda nyabagathukkum idam kuduthu, group card-a easy-aa padikka mudiyura maari pannunga.' },
+    englishExplanation: 'A yosegaki gathers messages from different people on one object, often a card. The Japan Foundation describes examples for farewells and weddings. Imagine six classmates signing for a friend: if the first person fills the page, five voices get squeezed into the corner. Dividing the writing area into six zones first gives every contributor space. Keep each note in the writer’s own words and use one specific memory instead of making everyone copy the same greeting.',
+    tamilExplanation: 'யொசெகாகி என்பது பலர் தங்கள் செய்திகளை ஒரே அட்டையில் சேர்த்து எழுதுவது. ஜப்பான் ஃபவுண்டேஷன் பிரியாவிடை, திருமணம் போன்ற நிகழ்ச்சிகளை உதாரணமாகக் குறிப்பிடுகிறது. ஆறு நண்பர்கள் எழுத வேண்டிய அட்டையை முதல் நபரே நிரப்பினால் மற்றவர்களுக்கு ஓரத்தில் கொஞ்சம் இடம்தான் மிஞ்சும். முதலில் ஆறு பகுதிகள் ஒதுக்குங்க. ஒவ்வொருவரும் ஒரே வாழ்த்தை நகலெடுக்காமல், தங்களுக்கு நினைவில் இருக்கும் ஒரு நிகழ்வைத் தங்கள் சொற்களில் எழுதட்டும்.',
+    tanglishExplanation: 'Yosegaki-na pala peroda message-ai ore card-la serkkuradhu. Japan Foundation farewell, wedding-la indha maari cards use panradha example-aa kaattudhu. Aaru per ezhutha pora card-ai first person full-aa fill pannittaa mathavangalukku corner mattum dhaan kidaikkum. First aaru slots podunga. Ovvorutharum same greeting copy pannaama, avangalukku nyabagam irukkura oru moment-ai own words-la ezhuthalaam.',
+    historicalBackground: 'The Japan Foundation’s Irodori course describes group messages on paper or a card and identifies shikishi as a decorative board used for some examples. A University of Tokyo feature shows a real card with messages from a student’s classmates. These sources demonstrate use cases, not a universal rule or a verified origin.',
+    whyItExists: 'One object lets a recipient keep individual voices together, including a message from a contributor who cannot attend.',
+    realLifePractice: 'Invite optional contributions, agree who can see the card, and offer an easy way to submit without attending the event.',
+    scienceAndPsychology: 'This exercise compares layout and legibility, not emotional effects. When several messages compete for space, visible slots and margins make it easier to track which note belongs to whom.',
+    mythVsReality: { myth: 'A real yosegaki needs a fancy board and a message from everyone.', reality: 'The sources include paper or card. Contributions should be voluntary; the exercise works on a plain sheet.' },
+    practicalBenefits: ['Fit six individual notes on one readable page.', 'Turn a generic greeting into a short, specific memory.'],
+    realLifeStory: 'Fictional scene: For Priya’s last class, Kavya sketches six spaces around a blank centre. One note says, “You returned my lab notebook before the exam.” Another thanks Priya for explaining a tricky diagram. The two notes stay different and neither crowds out the next writer.',
+    diagramType: 'stages', diagramData: { title: 'Make space before collecting words', nodes: ['Choose the recipient', 'Mark optional message slots', 'Keep the writers’ words', 'Check spacing and names'], caption: 'Plan a small space for each voice, then check the reading order.' },
+    indianAdaptation: 'Use the blank side of an A4 sheet for a class farewell. Writers can choose Tamil, English or both. Keep private notes or signatures off social media unless the contributors consent.',
+    stepByStep: ['Draw a heading and six boxes on scrap paper, leaving a margin around each box.', 'Pretend that each box belongs to a different fictional classmate. In two boxes write one real-sounding action and a thank-you.', 'Compare those notes with a copied “All the best.” Decide which details tell the recipient what was remembered.', 'Leave one slot empty intentionally and verify the card still looks readable. An optional contribution should not block delivery.'],
+    twoMinuteExercise: { title: 'One memory, two lines', instruction: 'Write a two-line note for an imaginary classmate who taught you something. Keep the particular act; remove words that do not change the meaning.' },
+    challenges: { daily: 'Redraw the six-slot layout without viewing the diagram.', weekly: 'Test a two-column layout for eight notes and check whether someone can find a named note without searching the whole page.' },
+    commonMistakes: ['Giving the first contributor most of the space.', 'Rewriting everyone’s notes into the same voice.', 'Posting a photo of a private group card without permission.'],
+    limitations: 'The layout and consent steps are practical adaptations, not claims about a historical Japanese format. The practice does not require asking or contacting anyone.',
+    reflectionQuestions: ['What specific detail makes a note sound like its writer?', 'What would you change if only three people choose to contribute?'],
+    memoryTechnique: 'One card, many voices, room for each.',
+    recommendedResources: [{ type: 'Article', title: 'Irodori Elementary 1, Lesson 18: Yosegaki', creator: 'The Japan Foundation' }],
+    citations: [{ title: 'Irodori Elementary 1, Lesson 18', author: 'The Japan Foundation', year: 'n.d.', note: 'Describes group message collections, occasions and the shikishi board.', url: 'https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L18.pdf#page=26' }, { title: 'Learning about Myself while Learning about East Asian History', author: 'The University of Tokyo', year: 'n.d.', note: 'Documents a student’s actual card with handwritten messages from classmates.', url: 'https://www.u-tokyo.ac.jp/en/whyutokyo/people006.html' }],
     tamilAudio: { quickScript: [], deepScript: [] }
   }
 ];
