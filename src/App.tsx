@@ -3103,6 +3103,120 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "tadoku-keep-the-story",
+    "category": "learning",
+    "priority": "Useful",
+    "durationMin": 8,
+    "jpName": "Tadoku",
+    "kanji": "多読",
+    "pronunciation": "tah-doh-koo",
+    "title": {
+      "en": "Tadoku — Keep the story moving",
+      "ta": "ததொகு — கதையின் ஓட்டத்தைத் தொடருங்கள்",
+      "tanglish": "Tadoku — Story flow-a vidaadha"
+    },
+    "summary": {
+      "en": "Use an easy story to practise reading for the main idea without pausing at each unfamiliar word.",
+      "ta": "அறிமுகமில்லாத ஒவ்வொரு சொல்லிலும் நிற்காமல், எளிய கதையின் முக்கியக் கருத்தைப் பிடிக்கப் பயிற்சி செய்யுங்கள்.",
+      "tanglish": "Easy story-la ovvoru pudhu word-kum nikkaama main idea-a pudikka practice pannu."
+    },
+    "englishExplanation": "Tadoku is an extensive reading approach used by the Japanese nonprofit Tadoku Supporters. Pick something easy and interesting. During this reading pass, use pictures or nearby sentences instead of pausing to consult a dictionary. Pass over small details you can safely leave unknown. If the overall story still does not make sense, switch to an easier text rather than guessing the whole page.",
+    "tamilExplanation": "ததொகு முறையில், சுலபமாகப் புரியும் கதையைத் தேர்ந்தெடுப்பார்கள். ஒரு சொல் தெரியாவிட்டால், படம் அல்லது பக்கத்தில் உள்ள வாக்கியத்தைப் பாருங்கள். முக்கியக் கருத்து புரிந்தால் தொடர்ந்து படியுங்கள். கதையே புரியவில்லை என்றால், இன்னும் எளிய கதைக்கு மாறுங்கள்.",
+    "tanglishExplanation": "First pass-ku easy story eduthuko. Oru word puriyala-na picture-um pakkathula irukkura sentence-um paaru. Story enna panrathunu purinja continue pannu. Full story-ye puriyala-na guess pannaama oru easier story-ku maaru.",
+    "historicalBackground": "Tadoku Supporters documents this way of using easy Japanese graded readers in its own language-learning programme. This is guidance from a particular teaching organisation, not a claim that everyone in Japan reads this way.",
+    "whyItExists": "An easy text lets you follow a story without turning every line into a translation task. This lesson practises deciding whether an unknown detail actually matters to the main idea.",
+    "realLifePractice": "Try one short optional story in a language you are learning. Decide whether to continue by asking if you can say what happened, not by counting familiar words.",
+    "scienceAndPsychology": "A one-line retell is a check of what you understood in this reading pass. It does not establish faster vocabulary learning or prove that a dictionary is harmful.",
+    "mythVsReality": {
+      "myth": "Never look up an unfamiliar word, even in instructions or when it changes the main meaning.",
+      "reality": "Skipping is for an easy, low-stakes practice pass. Use careful reading and verification when accuracy matters."
+    },
+    "practicalBenefits": [
+      "Choose a story at a usable difficulty.",
+      "Keep an unknown detail separate from the plot you actually understood.",
+      "Notice when easier material would make the next pass more useful."
+    ],
+    "realLifeStory": "Original miniature: “Mina waits by the gate. She spots a bag with a tassel. She picks it up and gives it to her friend.” If “tassel” is unfamiliar, Mina’s main action is still clear: she picked up a bag and gave it to her friend. The bag decoration remains unknown.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Easy story → context → continue or switch → retell",
+      "nodes": [
+        "Choose a short easy reader",
+        "Look at pictures or nearby words",
+        "Continue if the story makes sense",
+        "Retell the main action in one line"
+      ],
+      "caption": "Leaving a detail unknown is different from claiming you know it."
+    },
+    "indianAdaptation": "Try a short, easy story in English or Japanese. Use the learner’s own words for the retell, whether that is Tamil, English or a mix.",
+    "stepByStep": [
+      "Read the Mina example once without looking up “tassel”.",
+      "State what Mina does, and mark what you still do not know.",
+      "Pick a short graded reader or a simpler text. Try one page the same way; use pictures if present.",
+      "If you cannot follow who did what, switch to an easier text. For optional close study later, check the word separately."
+    ],
+    "twoMinuteExercise": {
+      "title": "Can you retell the action without the detail?",
+      "instruction": "What did Mina do with the bag? Say one thing you can tell from the story and one detail you still cannot explain."
+    },
+    "challenges": {
+      "daily": "Read one easy short passage and retell its main action in one line.",
+      "weekly": "Compare two easy passages and keep the difficulty level at which you can follow the story without constant stops."
+    },
+    "commonMistakes": [
+      "Picking a difficult text just to challenge yourself.",
+      "Pretending to know a detail you skipped.",
+      "Using this practice instead of checking important instructions."
+    ],
+    "limitations": "This is short, low-stakes reading practice. Use translation, a glossary or a teacher when a detail is essential. Third-party readers are linked only, not copied.",
+    "reflectionQuestions": [
+      "Which unfamiliar word could you skip without losing the main action?",
+      "How would you know the next text should be easier?"
+    ],
+    "memoryTechnique": "Follow the story, leave a detail blank, and retell one action.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "How to start Tadoku",
+        "creator": "Tadoku Supporters"
+      },
+      {
+        "type": "Article",
+        "title": "Guide to free Tadoku readers",
+        "creator": "Tadoku Supporters"
+      }
+    ],
+    "citations": [
+      {
+        "title": "How to start Tadoku",
+        "author": "NPO Tadoku Supporters",
+        "year": "Undated web copy",
+        "note": "Outlines the initial easy-book, no-dictionary, skip and switch routine for extensive reading.",
+        "url": "https://tadoku.org/japanese/en/what-is-tadoku-en/"
+      },
+      {
+        "title": "Guide to Using Our Free Tadoku Books",
+        "author": "NPO Tadoku Supporters",
+        "year": "Undated web copy",
+        "note": "Explains how to choose its readers and describes their sharing terms.",
+        "url": "https://tadoku.org/japanese/en/free-books-en/note-en/"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "ததொகு பயிற்சிக்கு சுலபமான சின்ன கதையை எடுத்துக்கோங்க.",
+        "ஒரு வார்த்தை தெரியலன்னா, கதையே புரியலன்னு அர்த்தம் இல்ல.",
+        "கதையில நடந்த முக்கியமான விஷயத்தை ஒரு வரியில சொல்லிப் பாருங்க."
+      ],
+      "deepScript": [
+        "மீனா ஒரு பையை எடுத்து தோழிக்குக் கொடுத்தாங்க. பையில இருக்கிற ஒரு அலங்காரத்தோட பெயர் தெரியல.",
+        "அந்தப் பெயர் தெரியாமயும் மீனா என்ன செஞ்சாங்கன்னு உங்களால சொல்ல முடியும். தெரியாத விவரத்தை மட்டும் தெரியலன்னு விட்டுடுங்க.",
+        "ஒரு பக்கம் முழுக்க யார் என்ன பண்ணாங்கன்னே புரியலன்னா, இன்னும் சுலபமான கதைக்கு மாறுங்க.",
+        "இது கதையைப் படிக்கிற பயிற்சி. முக்கியமான அறிவுறுத்தல் புரியலன்னா, கண்டிப்பா அர்த்தத்தைச் சரிபாருங்க."
+      ]
+    }
+  },
 ];
 
 // ============================================================================
@@ -4077,7 +4191,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail'].includes(lesson.id)} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail','tadoku-keep-the-story'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
