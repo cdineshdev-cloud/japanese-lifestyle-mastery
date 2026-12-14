@@ -3333,6 +3333,107 @@ const LESSONS: Lesson[] = [
         "வாஷி இல்லன்னாலும் உங்ககிட்ட இருக்குற காகிதத்துல இந்தப் பயிற்சியைச் செய்யலாம். அது வாஷியை அப்படியே பிரதிபலிக்கும்னு அர்த்தம் இல்ல."
       ]
     }
+  },
+  {
+    "id": "genchi-genbutsu-observe-first",
+    "category": "skills",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Genchi Genbutsu",
+    "kanji": "現地現物",
+    "pronunciation": "gehn-chee gehn-boo-tsoo",
+    "title": {
+      "en": "Genchi Genbutsu: Observe before explaining",
+      "ta": "ஊகிப்பதற்கு முன் நேரில் கவனியுங்கள்",
+      "tanglish": "Genchi Genbutsu: Guess panna munnaadi paaru"
+    },
+    "summary": {
+      "en": "Keep what you observed separate from why you think it happened.",
+      "ta": "நீங்கள் பார்த்ததையும், அதற்கான காரணம் என்று நினைப்பதையும் தனித்தனியாக எழுதுங்கள்.",
+      "tanglish": "Paathadhu enna, adhukku reason enna-nu ninaikkira, rendaiyum separate-aa ezhudhu."
+    },
+    "englishExplanation": "Genchi Genbutsu is a Toyota management principle: go to the source to check the facts before settling on an explanation. If your study book keeps turning up on a chair, start with the next time you put it down. Note where and when. A direct observation can narrow the possibilities without proving the cause.",
+    "tamilExplanation": "ஒரு பிரச்சினைக்கு காரணம் சொல்வதற்கு முன், அது நடக்கும் இடத்திலேயே என்ன நடந்தது என்று பாருங்கள். புத்தகம் நாற்காலியில் இருப்பது ஒரு கவனிப்பு. அலமாரியில் இடமில்லை என்பதற்கு தனியாக ஆதாரம் தேவை.",
+    "tanglishExplanation": "Book chair-la irukku-ngaradhu nee paathadhu. Shelf full-aa irundhadhaala inga vechennu solradhu vera claim. Adha confirm panna, book-a vaikkira nerathula shelf-um enna nadakkudhunu paaru.",
+    "historicalBackground": "Toyota lists Genchi Genbutsu as one of five concepts in its Toyota Way 2001. The study-room example here is our adaptation of that management principle, not a claim about everyone in Japan.",
+    "whyItExists": "A direct check helps you notice evidence a second-hand summary leaves out.",
+    "realLifePractice": "Watch yourself put down a study book once. Note time and place. Write a possible reason in a separate sentence marked hypothesis.",
+    "scienceAndPsychology": "This exercise practises separating observations and explanations. Toyota’s account establishes the principle’s context, not a measured learning or productivity effect.",
+    "mythVsReality": {
+      "myth": "One visit always proves the cause.",
+      "reality": "One observation verifies what happened on that occasion, not why it happens every time."
+    },
+    "practicalBenefits": [
+      "Write down a specific observation.",
+      "Label one explanation as a hypothesis.",
+      "Choose a follow-up check that could change your mind."
+    ],
+    "realLifeStory": "Meena guesses that her shelf is full because she keeps leaving her book on the chair. She sees an empty space on the shelf one evening. That does not prove why yesterday’s book stayed on the chair. Tomorrow she watches where she puts it when she is carrying other things.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Observe → separate → check",
+      "nodes": [
+        "Observe the actual event",
+        "Label one possible explanation",
+        "Choose the next check"
+      ],
+      "caption": "Do not promote a guess into a cause without evidence."
+    },
+    "indianAdaptation": "Use a notebook, a chair and a shelf you already have. No equipment or access to anyone else’s space is needed.",
+    "stepByStep": [
+      "Choose one small habit you can safely observe yourself doing.",
+      "Write one fact with time or place: I put the book on the chair at 7 pm.",
+      "On a new line write one hypothesis: Maybe the shelf was full.",
+      "On the next occasion check whether shelf space and book placement match that prediction."
+    ],
+    "twoMinuteExercise": {
+      "title": "Fact or guess?",
+      "instruction": "Write one observation about where you put an object today, then one possible reason. Underline the fact and circle the hypothesis. Name one observation that might change your mind."
+    },
+    "challenges": {
+      "daily": "Write one observation and one separately labelled guess.",
+      "weekly": "Compare three occasions. Note exceptions rather than discarding them."
+    },
+    "commonMistakes": [
+      "Explaining the pattern before you have described it.",
+      "Treating one quiet visit as evidence for every time of day.",
+      "Observing other people or private areas without permission."
+    ],
+    "limitations": "Direct observation can still miss earlier events or change what happens. Keep other plausible explanations open; do not treat a single observation or the Toyota example as scientific proof.",
+    "reflectionQuestions": [
+      "Does an empty shelf tonight rule out a full shelf yesterday? Why not?",
+      "If keys are by the door again, what did you observe, and what is one unverified explanation?"
+    ],
+    "memoryTechnique": "See it, label it, check again.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "75 Years of Toyota: Human Resources Development",
+        "creator": "Toyota Motor Corporation"
+      }
+    ],
+    "citations": [
+      {
+        "title": "75 Years of Toyota: Human Resources Development",
+        "author": "Toyota Motor Corporation",
+        "year": "Undated",
+        "note": "Lists Genchi Genbutsu under Toyota Way 2001; not a study of home productivity.",
+        "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/leaping_forward_as_a_global_corporation/chapter4/section7/item4.html"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "புத்தகம் நாற்காலியில் இருக்குன்னு நீங்க பார்த்தீங்க. அது ஒரு observation.",
+        "அலமாரியில் இடம் இல்லாததால அங்க வச்சீங்கன்னு சொல்றது ஒரு guess.",
+        "அடுத்த முறை புத்தகத்தை வைக்கும்போது, அலமாரியில் இடம் இருந்ததான்னு பாருங்க."
+      ],
+      "deepScript": [
+        "டொயோட்டா சொல்லும் கென்சி கென்புட்சு என்னன்னா, ஒரு முடிவுக்கு வர்றதுக்கு முன்னாடி அது நடக்குற இடத்திலேயே போய்ப் பாருங்க.",
+        "மீனா தன்னோட புத்தகத்தை ஏழு மணிக்கு நாற்காலியில் வச்சாங்க. அந்த நேரமும் இடமும் அவங்க கவனிச்சது.",
+        "அலமாரி நிறைஞ்சிருந்ததாலதான் அங்க வச்சாங்கன்னு இன்னும் சொல்ல முடியாது. அடுத்த முறை, புத்தகத்தை வைக்கிற நேரத்திலேயே அலமாரியைப் பாருங்க.",
+        "நாளைக்கு நினைச்சுப் பாருங்க. இன்னைக்கு அலமாரியில் இடம் இருந்ததுனால, நேத்தும் இருந்ததுன்னு சொல்ல முடியுமா? முடியாது. அந்த நேரத்துக்கு ஆதாரம் வேணும்."
+      ]
+    }
   }
 ];
 
@@ -4299,7 +4400,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail','tadoku-keep-the-story','chigirie-torn-edge'].includes(lesson.id)} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail','tadoku-keep-the-story','chigirie-torn-edge','genchi-genbutsu-observe-first'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
