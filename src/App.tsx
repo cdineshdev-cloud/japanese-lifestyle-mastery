@@ -2386,6 +2386,7 @@ export default function App() {
   const [dark, setDark] = useState<boolean>(false);
   const [activeNav, setActiveNav] = useState<NavId>('home');
   const [selectedLessonId, setSelectedLessonId] = useState<string | null>(null);
+  const lessonTitleRef = useRef<HTMLHeadingElement>(null);
   const [focusMode, setFocusMode] = useState<boolean>(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -2500,6 +2501,7 @@ export default function App() {
   useEffect(() => {
     setTimerRunning(false);
     setTimerSec(120);
+    if (selectedLessonId) lessonTitleRef.current?.focus({ preventScroll: true });
   }, [selectedLessonId]);
 
   // ============================================================================
@@ -2988,7 +2990,7 @@ export default function App() {
             <span className={`text-xs ${mutedText}`}>· {lesson.durationMin} min study</span>
           </div>
           <div className="flex flex-wrap items-baseline gap-3 mb-2">
-            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">{lesson.title[lang]}</h1>
+            <h1 ref={lessonTitleRef} tabIndex={-1} className="text-2xl sm:text-3xl font-bold tracking-tight">{lesson.title[lang]}</h1>
           </div>
           <div className={`flex flex-wrap items-center gap-3 text-sm mb-5 ${mutedText}`}>
             <span className="text-xl font-serif font-semibold text-emerald-700 dark:text-emerald-400">{lesson.kanji}</span>
