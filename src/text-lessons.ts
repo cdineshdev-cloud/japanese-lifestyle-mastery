@@ -1,0 +1,398 @@
+import type { Lesson } from './App';
+
+export const TEXT_ONLY_LESSONS: Lesson[] = [
+  {
+    "id": "kento-print-registration",
+    "category": "art",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Kentō",
+    "kanji": "見当",
+    "pronunciation": "ken-tō",
+    "title": {
+      "en": "Kentō: Line up two colour passes",
+      "ta": "கென்தோ: இரண்டு வண்ண அடுக்குகளைச் சீரமைப்பது",
+      "tanglish": "Kentō: Rendu colour pass-ai align pannunga"
+    },
+    "summary": {
+      "en": "Predict what happens when a sheet pivots around a corner, then test how a second guide stops the pivot.",
+      "ta": "ஒரு மூலையில் வைத்த தாள் திரும்பினால் என்ன ஆகும் என்று கணித்து, இரண்டாவது வழிகாட்டியால் அதை நிறுத்திப் பாருங்க.",
+      "tanglish": "Corner mattum pidichaa sheet thirumbumaa nu predict panni, second guide vechu test pannunga."
+    },
+    "englishExplanation": "With two colour passes, putting the paper back in the same position is called registration. A corner guide (kagi kentō) locates the sheet, and an edge guide (hikitsuke kentō) prevents the paper from pivoting around that corner. Picture this: the right corner is fixed but the left end moves up 3 mm. The second colour then misses its target near the left edge. The extra guide is not a second corner; it sets the direction of the same edge.",
+    "tamilExplanation": "இரண்டு வண்ண அடுக்குகளை அச்சிடும்போது தாளை ஒவ்வொரு முறையும் ஒரே இடத்தில் வைப்பதுதான் registration. காகி கென்தோ மூலையின் இடத்தை நிர்ணயிக்கும்; ஹிகித்சுகே கென்தோ ஓரத்தை நேராக வைத்து தாள் சுழல்வதைத் தடுக்கும். வலது மூலை மாறாமல் இடது முனை 3 மி.மீ. மேலே போனால், இரண்டாவது வண்ணம் இடது ஓரத்தில் விலகும். இரண்டாவது வழிகாட்டி இன்னொரு மூலை இல்லை; அது அதே ஓரத்தின் திசையைக் கட்டுப்படுத்தும்.",
+    "tanglishExplanation": "Two colour passes-la paper ovvoru muraiyum adhe position-la irukkaradhu registration. Kagi kentō corner-a locate pannum; hikitsuke kentō same edge thirumbaama guide pannum. Right corner fixed-a irundhaalum left end 3 mm mela ponaal, left side-la second colour miss aagum. Second guide innoru corner illa; adhu same edge-oda direction-ai fix pannum.",
+    "historicalBackground": "In multicolour Japanese woodblock printing, printers used registration marks to place a sheet consistently across impressions. Musashino Art University describes the corner and straight guides and also distinguishes guides cut into the block from guides on a separate support.",
+    "whyItExists": "Matching one point does not necessarily match the direction of an edge. Repeatable placement requires both.",
+    "realLifePractice": "Align two paper passes on a desk before trying to align several colours.",
+    "scienceAndPsychology": "Hold the point, paper and marks constant. Vary just the second stop, then compare the gap between coloured dots. This demonstration isolates pivot, not pressure, moisture or shrinkage.",
+    "mythVsReality": {
+      "myth": "A sheet touching its corner guide is fully aligned.",
+      "reality": "The sheet can still rotate about that corner. Check the edge guide too."
+    },
+    "practicalBenefits": [
+      "Diagnose coloured outlines that look doubled.",
+      "Explain exactly what the second guide controls."
+    ],
+    "realLifeStory": "Fictional scene: Nila matches the lower-right corner twice, but the green mark leaves a crescent at the left. She stops blaming her pencil and checks which paper edge moved.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Kentō — Trace what changes",
+      "nodes": [
+        "Seat one corner",
+        "Settle the same edge against its guide",
+        "Mark the second pass",
+        "Compare the two marks"
+      ],
+      "caption": "Corner locates the paper; the edge guide controls the angle."
+    },
+    "indianAdaptation": "Use a paper offcut, a pencil and removable tape. This flat-paper model is not a claim that the exercise reproduces historical Japanese printing.",
+    "stepByStep": [
+      "Place a small paper on reusable scrap card. Make an L-shaped corner stop at the lower-right and a separate tape stop farther along the bottom edge.",
+      "Put a registration target dot near the paper's left edge. Hold a ruler fixed on the backing as a pointer to the dot. Keep it in place between trials.",
+      "Move the sheet out and back. Hold only the corner point under a finger, leaving the two stop arms disengaged; turn the far end about 3 mm upward. Mark where the pointer lands.",
+      "Repeat using both guides. The new mark should lie nearer the first target; if not, check that the same edge contacts both guides."
+    ],
+    "twoMinuteExercise": {
+      "title": "Find the pivot",
+      "instruction": "Hold one corner point with a finger, without pressing the sheet against either stop. Rotate gently. Name the point that stayed put and the edge that moved."
+    },
+    "challenges": {
+      "daily": "Repeat with the corner on the other side. Predict which end drifts before moving the paper.",
+      "weekly": "Try a new paper size. Sketch the guides and explain what they do without looking at the lesson."
+    },
+    "commonMistakes": [
+      "Adding a stop on an unrelated edge without testing the angle.",
+      "Moving the target pointer between passes."
+    ],
+    "limitations": "This is a dry, desk-based alignment exercise, not an authentic printmaking demonstration. No cutting tools or inks are needed.",
+    "reflectionQuestions": [
+      "Why can right-side alignment coexist with a left-side misprint?",
+      "With a wider sheet and the same visible rotation, which end makes the error easier to see?"
+    ],
+    "memoryTechnique": "Corner says where; edge says which way.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Kagi Kento and Hikitsuke Kento",
+        "creator": "Musashino Art University"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Kagi Kento and Hikitsuke Kento",
+        "author": "Musashino Art University",
+        "year": "n.d.",
+        "note": "Explains the function and usual placement of the corner and edge guides.",
+        "url": "https://art-design-glossary.musabi.ac.jp/kagi-kento-and-hikitsuke-kento/"
+      },
+      {
+        "title": "Uchi Kento and Soto Kento",
+        "author": "Musashino Art University",
+        "year": "n.d.",
+        "note": "Distinguishes in-block marks from guides on a separate support.",
+        "url": "https://art-design-glossary.musabi.ac.jp/uchi-kento-soto-kento/"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
+  },
+  {
+    "id": "temaedori-buy-for-soon",
+    "category": "lifestyle",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Temaedori",
+    "kanji": "てまえどり",
+    "pronunciation": "te-ma-e-do-ri",
+    "title": {
+      "en": "Temaedori: Choose for when you’ll use it",
+      "ta": "தெமாஎதொரி: எப்போது பயன்படுத்துவோம் என்று பார்த்து வாங்குவது",
+      "tanglish": "Temaedori: Eppo use pannuvomo adha paathu choose pannunga"
+    },
+    "summary": {
+      "en": "Use the planned day and label together, instead of picking the closest pack blindly.",
+      "ta": "முன்னால் இருக்கும் பொதியை அப்படியே எடுக்காமல், பயன்படுத்தும் நாளையும் லேபிளையும் சேர்த்துப் பாருங்க.",
+      "tanglish": "Front pack-a blind-a edukkaama, use panra day-um label-um serthu paarunga."
+    },
+    "englishExplanation": "Temaedori is a Japanese food-loss initiative: when you will eat the food soon, consider a suitable package nearer the front. Shelf position gives you a candidate, not permission to ignore the label. Suppose two otherwise equivalent sample packs have use-by dates Wednesday and Saturday. For Tuesday, the intact Wednesday pack fits if you can follow storage directions. For Friday, it does not. If you don't need a pack, don't buy one just to take it from the front.",
+    "tamilExplanation": "தெமாஎதொரி என்பது உணவு வீணாவதைக் குறைக்க ஜப்பானில் ஊக்குவிக்கப்படும் முயற்சி. சீக்கிரம் பயன்படுத்துவீர்கள் என்றால், முன்னால் உள்ள பொருத்தமான பொதியைக் கவனியுங்கள். இடம் ஒரு குறிப்பு மட்டுமே; லேபிளைப் புறக்கணிக்கக் கூடாது. ஒரே மாதிரியான பொதிகளில் use-by நாள் புதன், சனி என வைத்துக்கொள்வோம். செவ்வாய்க்கு, பொதி சேதமில்லாமல் சரியாகச் சேமிக்க முடிந்தால் புதன் பொதி பொருந்தலாம்; வெள்ளிக்குப் பொருந்தாது. தேவையில்லையென்றால் வாங்கவே வேண்டாம்.",
+    "tanglishExplanation": "Temaedori-na food waste kuraikka Japan-la promote panra practice. Seekiram use pannuveenga-na front-la irukkura suitable pack-a consider pannunga. Shelf spot oru clue; label check skip panna permission illa. Same type pack-la use-by Wednesday, Saturday nu irundhaa Tuesday-ku intact Wednesday pack storage correct-na fit; Friday-ku adhu fit illa. Thevaiye illainaa vaanga vendaam.",
+    "historicalBackground": "Japan’s Ministry of Agriculture, Forestry and Fisheries describes a joint awareness campaign with other government bodies and the retail industry. Its English policy material frames the choice around food that will be eaten soon.",
+    "whyItExists": "A pack nearer its sales deadline has less time to sell. Selecting it when it fits your existing plans can give that specific pack a chance to be used.",
+    "realLifePractice": "Before leaving home, note one item you already need and the day you expect to use it. At the shelf, check whether any candidate fits.",
+    "scienceAndPsychology": "Compare two scenarios by changing only the planned use day. An observed choice is not evidence that one purchase reduced store-wide waste.",
+    "mythVsReality": {
+      "myth": "The front pack is always the most suitable, or the campaign tells shoppers to ignore dates.",
+      "reality": "Position is a clue. The planned day, package condition, storage and the actual label determine whether to choose it."
+    },
+    "practicalBenefits": [
+      "Avoid automatically reaching to the back.",
+      "Screen a choice against a use plan before purchasing."
+    ],
+    "realLifeStory": "Fictional scene: Arun is buying an item for Friday, not tonight. He sees an earlier date at the front, checks his plan, and chooses a suitable date instead of applying the rule blindly.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Temaedori — Trace what changes",
+      "nodes": [
+        "Do I need it?",
+        "When will I use it?",
+        "Does the label and condition fit?",
+        "Choose only a suitable pack"
+      ],
+      "caption": "A ‘no’ at any check means keep looking or skip the purchase."
+    },
+    "indianAdaptation": "Practice with written sample labels first. On a real trip, follow the local label and storage directions rather than assuming Japanese and Indian date labels have identical meanings.",
+    "stepByStep": [
+      "Draw two mock product labels: front uses Wednesday and back uses Saturday; mark both intact and following the same storage instructions.",
+      "For Tuesday, choose the first suitable pack and explain the date relationship.",
+      "Change only the intended day to Friday and restart the line of reasoning.",
+      "Now say you already have enough at home. A correct response is not to buy either mock pack."
+    ],
+    "twoMinuteExercise": {
+      "title": "Change the planned day",
+      "instruction": "Write Tuesday and Friday next to the mock packs. Circle the front Wednesday pack only where it fits, and explain the exception."
+    },
+    "challenges": {
+      "daily": "Before one normal shopping decision, state the planned use day out loud.",
+      "weekly": "Try a new date pair in a paper scenario. Explain what changes if the front pack is damaged."
+    },
+    "commonMistakes": [
+      "Mistaking shelf order for date order.",
+      "Buying extra because products at the front might otherwise go unsold."
+    ],
+    "limitations": "This is a shopping decision exercise, not a food safety determination. Never buy a product past a use-by date for this practice. Follow date, packaging and storage instructions; if unclear, skip that product.",
+    "reflectionQuestions": [
+      "Does the front pack still fit if your meal moves from Tuesday to Friday?",
+      "When do both choices become unnecessary?"
+    ],
+    "memoryTechnique": "Need, day, label, condition. Front is only a clue.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Temaedori campaign materials",
+        "creator": "Japan Ministry of Agriculture, Forestry and Fisheries"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Temaedori campaign materials",
+        "author": "Japan Ministry of Agriculture, Forestry and Fisheries",
+        "year": "n.d.",
+        "note": "Official joint campaign about choosing a suitable product toward the front.",
+        "url": "https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/temaedori.html"
+      },
+      {
+        "title": "Promoting Temaedori, p. 27",
+        "author": "Japan Ministry of Agriculture, Forestry and Fisheries",
+        "year": "n.d.",
+        "note": "Frames the recommendation for items to be consumed soon; does not quantify our example.",
+        "url": "https://www.maff.go.jp/e/policies/env/attach/pdf/frecycle-6.pdf#page=27"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
+  },
+  {
+    "id": "kanban-pull-replenishment",
+    "category": "skills",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Kanban",
+    "kanji": "かんばん",
+    "pronunciation": "kan-ban",
+    "title": {
+      "en": "Kanban: Let use trigger replenishment",
+      "ta": "கன்பான்: பயன்படுத்திய அளவுக்கே மீண்டும் நிரப்புவது",
+      "tanglish": "Kanban: Use aanadhum mattum replenish pannunga"
+    },
+    "summary": {
+      "en": "Use an empty batch to signal one replacement, then see why a card does not guarantee physical stock.",
+      "ta": "ஒரு தொகுப்பு காலியானதும் அதற்கான மாற்றுத் தொகுப்பை மட்டும் கேட்டு, அட்டை இருப்பதால் மட்டும் சரக்கு இருப்பதில்லை என்று பார்க்கலாம்.",
+      "tanglish": "Oru batch kaali aanaa one replacement request anuppunga; card irukkaradhu stock irukkaradhukku proof illa."
+    },
+    "englishExplanation": "A replenishment kanban is a signal to replace used supplies. In Toyota’s pull example, the later process requests parts from the earlier one, rather than receiving more on an unrelated timer. At home, start with two bundles of three paper slips. When the first bundle is empty, send one card to replace three and draw from the spare. If the card is already outstanding, do not send a duplicate because another slip was used. The hidden prerequisite is enough spare stock to cover the wait for ordinary replenishment.",
+    "tamilExplanation": "பயன்படுத்திய பொருளுக்கு மாற்றுப் பொருள் கேட்கும் குறிப்பு replenishment kanban. Toyota-வின் pull முறையில் அடுத்த கட்டமே முந்தைய கட்டத்திடம் தேவையான பொருளைக் கேட்கும். வீட்டுப் பயிற்சியில் தலா மூன்று காகிதச் சீட்டுகள் உள்ள இரண்டு தொகுப்புகளை வையுங்கள். முதல் தொகுப்பு காலியானதும், மூன்றை நிரப்ப ஒரு அட்டை அனுப்பி, இரண்டாவது தொகுப்பைப் பயன்படுத்துங்கள். ஏற்கெனவே கோரிக்கை நிலுவையில் இருந்தால், அடுத்த சீட்டைப் பயன்படுத்தியதற்காக மீண்டும் கோர வேண்டாம். வரும் வரை தாங்கப் போதுமான இருப்பு தேவை.",
+    "tanglishExplanation": "Used supply-a replace panna request card dhaan replenishment kanban. Toyota pull-la next process thevaiyana parts-a previous process-kitta kekkum. Veetla two bundles, bundle-ku 3 paper slips. First bundle kaali aana 3 refill-kku one card anuppittu spare use pannunga. Card already pending-na innoru slip use pannadhukkaaga duplicate card vendaam. Refill vara varaikkum spare podhumaanu first check pannunga.",
+    "historicalBackground": "Toyota’s explanation places kanban cards in its Just-in-Time pull system. This desk exercise abstracts one signal and a spare bundle; it does not describe every Toyota card, batch rule or digital system.",
+    "whyItExists": "An agreed signal connects observed usage to one replenishment quantity instead of relying on a guess or unlimited top-ups.",
+    "realLifePractice": "Model one low-stakes stationery item with two labelled pockets before considering any real restocking routine.",
+    "scienceAndPsychology": "The test measures logic, not cost savings. Compare the same usage sequence with and without an outstanding-card check, and count duplicate requests.",
+    "mythVsReality": {
+      "myth": "Any list of tasks or coloured sticky notes is the replenishment mechanism explained here.",
+      "reality": "This mechanism has a trigger, an amount and closure. The card alone is not the parts, an error-proofing guarantee, or evidence that the spare exists."
+    },
+    "practicalBenefits": [
+      "Trace who requests what, when and why.",
+      "Recognize a duplicate request or absent spare."
+    ],
+    "realLifeStory": "Fictional scene: Ravi adds a second refill card because the first card hasn’t returned. His sister points to the first card in the pending slot; they count the spare slips before deciding what to do.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Kanban — Trace what changes",
+      "nodes": [
+        "Use first bundle",
+        "First bundle empty: send one card",
+        "Use spare while card is pending",
+        "Receive one batch and close the card"
+      ],
+      "caption": "Information moves upstream; the replacement stock moves back to the point of use."
+    },
+    "indianAdaptation": "Use used-envelope pockets and six paper slips at a Tamil Nadu study desk. Avoid items where running out could have serious consequences.",
+    "stepByStep": [
+      "Mark two pockets A and B; fill each with three slips. Write one card: ‘Replace three; target pocket A’.",
+      "Remove all three from A, pass the card from the user side to a marked Pending space once, and then take one slip from B.",
+      "Count the evidence: two slips remain in B, A is empty and one card is outstanding. Do not send a duplicate request for A.",
+      "Return three slips to A and close the card. Repeat with a changed case: if B is empty before the return, report shortage rather than treating the card as stock."
+    ],
+    "twoMinuteExercise": {
+      "title": "When does the signal fire?",
+      "instruction": "Draw 3 → 2 → 1 → 0 for pocket A. Point to the trigger, say the replacement quantity, and show what proves a request is already pending."
+    },
+    "challenges": {
+      "daily": "Repeat with a five-slip bundle and state which number changed and which rule stayed.",
+      "weekly": "Draw the flow from memory and explain what to check when stock runs out before the refill arrives."
+    },
+    "commonMistakes": [
+      "Sending a replacement ahead of the agreed trigger.",
+      "Sending the same request twice while its card is pending.",
+      "Assuming delivery is automatic because the card moved."
+    ],
+    "limitations": "This is a toy model for replaceable stationery, not a recommendation to run down essential supplies. Real inventory needs lead-time, variability and supplier checks.",
+    "reflectionQuestions": [
+      "What evidence separates a pending request from available stock?",
+      "How would a longer delivery time change what you check before choosing a spare size?"
+    ],
+    "memoryTechnique": "Use → signal → spare → refill. Track the card and the stock separately.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Toyota Virtual Plant Tour: Toyota Production System",
+        "creator": "Toyota Motor Corporation"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Toyota Virtual Plant Tour: Toyota Production System",
+        "author": "Toyota Motor Corporation",
+        "year": "n.d.",
+        "note": "Primary explanation of downstream pull and kanban coordination.",
+        "url": "https://global.toyota/en/company/plant-tours/production-system/"
+      },
+      {
+        "title": "Toyota Production System",
+        "author": "Toyota Motor Corporation",
+        "year": "n.d.",
+        "note": "Defines Just-in-Time as a system goal; does not imply that a generic board is equivalent.",
+        "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
+  },
+  {
+    "id": "engawa-threshold-zones",
+    "category": "art",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Engawa",
+    "kanji": "縁側",
+    "pronunciation": "en-ga-wa",
+    "title": {
+      "en": "Engawa: Read the edge between room and outside",
+      "ta": "எங்காவா: அறைக்கும் வெளிக்கும் இடையிலான பகுதியைப் புரிந்துகொள்வது",
+      "tanglish": "Engawa: Room-ukkum outside-ukkum naduvula irukkura edge"
+    },
+    "summary": {
+      "en": "Draw the room edge and trace how a covered passage changes the route to the outside.",
+      "ta": "அறையின் ஓரத்தை வரைந்து, மூடப்பட்ட ஓரநடை வெளிக்குச் செல்லும் பாதையை எப்படி மாற்றுகிறது என்று பாருங்க.",
+      "tanglish": "Room edge-a draw panni, covered passage outside pora route-a eppadi maathudhunu trace pannunga."
+    },
+    "englishExplanation": "An engawa can be a veranda or passage running beside a traditional Japanese room. The key is its relationship to the room and outside; timber alone doesn't identify it. In an example with a sliding screen and eaves, trace the route in order: room, screen opening, covered edge strip, then open yard. Close the screen and the edge strip can still exist, even though access from the room changes. Ma is a broader idea about intervals or spaces; here, engawa names a physical element of the layout.",
+    "tamilExplanation": "எங்காவா என்பது சில பாரம்பரிய ஜப்பானிய அறைகளின் ஓரத்தில் செல்லும் வராண்டா அல்லது நடைப்பகுதி. மரம் இருப்பதை மட்டும் பார்த்து அடையாளம் காண முடியாது; அது அறைக்கும் வெளிக்கும் எப்படி இணைகிறது என்று பாருங்க. உதாரணத்தில் அறை, நகரும் திரையின் திறப்பு, கூரை நீட்சியின் கீழுள்ள ஓரநடை, திறந்த முற்றம் என்ற வரிசையில் பாதையைப் பின்தொடருங்கள். திரையை மூடினால் அறையிலிருந்து செல்லும் வழி மாறும்; ஓரநடை மறையாது. Ma என்பது இடைவெளியைப் பற்றிய பரந்த கருத்து; எங்காவா இங்கே ஒரு கட்டிடப் பகுதி.",
+    "tanglishExplanation": "Engawa-na sila traditional Japanese rooms oda edge-la odra veranda illa passage. Wood irundhaa mattum prove aagala; room-um outside-um eppadi connect aagudhunu paarunga. Sample plan-la room → sliding screen opening → eaves keezha covered edge strip → open yard. Screen close panninaa room-lendhu access maarum; strip appadiye irukkum. Ma broader interval idea; engawa inga oru physical layout part.",
+    "historicalBackground": "JapanGov describes engawa along traditional houses and the projecting eaves that shelter examples of it. Osaka’s cultural-property guide documents a real board-lined corridor alongside three rooms in the Masaki Memorial House.",
+    "whyItExists": "The interval gives a building edge its own uses, such as passage or a pause near the outside, instead of treating the room and yard as the only two places.",
+    "realLifePractice": "Look at a plan, not only a material sample. Check what the passage runs alongside and whether it mediates the route to the outside.",
+    "scienceAndPsychology": "Keep the drawn plan fixed and change only whether a screen is open. Access changes; the position of the passage and roof do not.",
+    "mythVsReality": {
+      "myth": "Any wooden deck, or any gap called ma, is an engawa.",
+      "reality": "Study its placement and function. A freestanding deck is not a room-edge passage just because its boards look similar."
+    },
+    "practicalBenefits": [
+      "Read a Japanese house example from both plan and side view.",
+      "Explain what changes when a moveable boundary closes."
+    ],
+    "realLifeStory": "Fictional scene: Janani sees a wooden deck in a photo and calls it an engawa. On the simple plan she discovers the deck stands across the yard, while the narrow room-side strip is the candidate.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Engawa — Trace what changes",
+      "nodes": [
+        "Room",
+        "Opening or screen",
+        "Covered room-edge passage",
+        "Outside"
+      ],
+      "caption": "This diagram depicts one configuration. Draw the eave above the strip in a side view, not as another floor zone."
+    },
+    "indianAdaptation": "Compare a veranda you know with the diagram. The two may share a transition function without sharing the same building history or name.",
+    "stepByStep": [
+      "In plan view, draw a large room rectangle with a screen opening at one edge. Add a narrow strip along that edge and label the open space beyond it Yard.",
+      "Draw a separate side view and mark the eave above the narrow strip. Trace where a person pauses between the room and the yard.",
+      "Close only the screen in your drawing. Mark which arrow from the room is blocked, and check which physical zones remain.",
+      "Add a freestanding deck across the yard. Explain in one sentence why its material is not enough to make it the same feature."
+    ],
+    "twoMinuteExercise": {
+      "title": "Three zones, one route",
+      "instruction": "Label room, edge passage and outside on a blank strip of paper. Point to the passage and describe what changes if the screen closes."
+    },
+    "challenges": {
+      "daily": "Sketch the three zones from memory and identify the position of the eave.",
+      "weekly": "Try one new plan or building photo. State one detail you can verify and one you can’t infer without a plan."
+    },
+    "commonMistakes": [
+      "Classifying a deck from timber rather than location.",
+      "Confusing the overhead eave with the floor strip.",
+      "Assuming every Japanese home has this layout."
+    ],
+    "limitations": "Examples vary by building, period and region. This is a drawing and observation exercise, not structural, accessibility or construction guidance.",
+    "reflectionQuestions": [
+      "What remains when the screen closes?",
+      "If you can’t tell whether the passage adjoins the room, what further view would you ask to see?"
+    ],
+    "memoryTechnique": "Room → edge → outside. Name the edge, not just the wood.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Traditional Wisdom and Technology Thriving in Modern Life",
+        "creator": "Government of Japan"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Traditional Wisdom and Technology Thriving in Modern Life",
+        "author": "Government of Japan",
+        "year": "2020",
+        "note": "Explains the relationship of engawa and eaves in examples of traditional houses.",
+        "url": "https://www.japan.go.jp/tomodachi/2020/summer2020/traditional_wisdom_and_technology.html"
+      },
+      {
+        "title": "Masaki Memorial House, main building",
+        "author": "Osaka Bunkazai Navi",
+        "year": "n.d.",
+        "note": "A documented example in which three rooms are arranged along a board-lined engawa.",
+        "url": "https://osaka-bunkazainavi.org/en/bunkazai/%E6%AD%A3%E6%9C%A8%E8%A8%98%E5%BF%B5%E9%82%B8%E3%80%80%E4%B8%BB%E5%B1%8B%E3%80%80%E4%B8%AD%E9%96%80%E3%80%80%E8%85%B0%E6%8E%9B%E5%BE%85%E5%90%88"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
+  }
+];

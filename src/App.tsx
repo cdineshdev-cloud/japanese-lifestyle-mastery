@@ -1,4 +1,5 @@
 import { searchLessons } from './lesson-search';
+import { TEXT_ONLY_LESSONS } from './text-lessons';
 import { practiceTimerLabel, practiceTimerSeconds, resetPracticeTimer, togglePracticeTimer, updatePracticeTimer } from './practice-timer';
 import RecordedNarration from './RecordedNarration';
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
@@ -68,7 +69,7 @@ interface Citation {
   url?: string;
 }
 
-interface Lesson {
+export interface Lesson {
   id: string;
   category: CategoryId;
   priority: PriorityTag;
@@ -3546,6 +3547,14 @@ const LESSONS: Lesson[] = [
   }
 ];
 
+LESSONS.push(...TEXT_ONLY_LESSONS);
+
+const AUDIO_LESSONS = LESSONS.filter(lessonHasAudio);
+
+function lessonHasAudio(lesson: Lesson) {
+  return lesson.tamilAudio.quickScript.length > 0 && lesson.tamilAudio.deepScript.length > 0;
+}
+
 // ============================================================================
 // 8 STRUCTURED GUIDED TRANSFORMATION PROGRAMS
 // ============================================================================
@@ -4023,7 +4032,7 @@ export default function App() {
   // TAMIL AUDIO ENGINE (Web Speech API Fallback with Seeking, Speed, Persistent Bar)
   // ============================================================================
   const audioLesson = useMemo(
-    () => LESSONS.find(l => l.id === audioLessonId) || LESSONS[0],
+    () => AUDIO_LESSONS.find(l => l.id === audioLessonId) || AUDIO_LESSONS[0],
     [audioLessonId]
   );
 
@@ -4092,7 +4101,8 @@ export default function App() {
   }, [speechSupported, showToast, stopAudio]);
 
   const playLessonAudio = useCallback((lessonId: string, mode: AudioMode, startIdx = 0) => {
-    const target = LESSONS.find(l => l.id === lessonId) || LESSONS[0];
+    const target = AUDIO_LESSONS.find(l => l.id === lessonId);
+    if (!target) return;
     const scriptArr = mode === 'quick' ? target.tamilAudio.quickScript : target.tamilAudio.deepScript;
     setAudioLessonId(lessonId);
     setAudioMode(mode);
@@ -4422,7 +4432,8 @@ export default function App() {
             >
               {t.startLesson} <ChevronRight className="w-3.5 h-3.5" />
             </button>
-            <button
+            {lessonHasAudio(lesson) && (
+<button
               onClick={() => playLessonAudio(lesson.id, 'quick', 0)}
               className={`px-2.5 py-1.5 rounded-xl text-xs font-medium flex items-center gap-1 border transition ${
                 dark ? 'border-[#334139] hover:bg-[#25302A]' : 'border-[#DDD6C7] hover:bg-[#F3EFE6]'
@@ -4431,6 +4442,7 @@ export default function App() {
             >
               <Volume2 className="w-3.5 h-3.5 text-rose-500" /> தமிழ்
             </button>
+)}
           </div>
           <span className={`text-xs flex items-center gap-1 ${isDone ? 'text-emerald-600 dark:text-emerald-400 font-medium' : mutedText}`}>
             {isDone ? <CheckCircle2 className="w-4 h-4" /> : <Clock className="w-3.5 h-3.5" />}
@@ -4507,7 +4519,7 @@ export default function App() {
             <span>· Pronunciation: <strong>{lesson.pronunciation}</strong></span>
           </div>
 
-          {/* 21. Mandatory Tamil Audio Teacher Card */}
+          {lessonHasAudio(lesson) && (
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
             <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail','tadoku-keep-the-story','chigirie-torn-edge','genchi-genbutsu-observe-first','shisa-kanko-check-observed-label'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -4550,6 +4562,7 @@ export default function App() {
               </button>
             </div>
           </div>
+          )}
         </div>
 
         {/* 2 & 3. English, Natural Tamil & Tanglish Explanations */}
@@ -4819,12 +4832,14 @@ export default function App() {
                   >
                     {t.continueLearning}: {continueLesson.jpName} <ArrowRight className="w-4 h-4" />
                   </button>
-                  <button
+                  {lessonHasAudio(continueLesson) && (
+<button
                     onClick={() => playLessonAudio(continueLesson.id, 'quick', 0)}
                     className="px-4 py-2.5 rounded-xl bg-white/90 hover:bg-white text-stone-900 text-sm font-medium flex items-center gap-2 transition"
                   >
                     <Volume2 className="w-4 h-4 text-rose-600" /> Listen in Tamil
                   </button>
+)}
                 </div>
               </div>
             </div>
@@ -5039,7 +5054,7 @@ export default function App() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {LESSONS.map(lesson => {
+              {AUDIO_LESSONS.map(lesson => {
                 const isActiveAudio = audioLessonId === lesson.id && isPlaying;
                 const isCached = appState.cachedAudioIds.includes(lesson.id);
                 return (
@@ -5263,12 +5278,14 @@ export default function App() {
                         >
                           Lesson
                         </button>
-                        <button
+                        {lessonHasAudio(lesson) && (
+<button
                           onClick={() => playLessonAudio(lesson.id, 'quick', 0)}
                           className="px-3 py-1.5 rounded-xl bg-[#3F624D] text-white text-xs font-medium flex items-center gap-1"
                         >
                           <Volume2 className="w-3.5 h-3.5" /> தமிழ் Audio
                         </button>
+)}
                       </div>
                     </div>
                   );
