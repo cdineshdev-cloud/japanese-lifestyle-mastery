@@ -117,9 +117,9 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "ta": "முன்னால் இருக்கும் பொதியை அப்படியே எடுக்காமல், பயன்படுத்தும் நாளையும் லேபிளையும் சேர்த்துப் பாருங்க.",
       "tanglish": "Front pack-a blind-a edukkaama, use panra day-um label-um serthu paarunga."
     },
-    "englishExplanation": "Temaedori is a Japanese food-loss initiative: when you will eat the food soon, consider a suitable package nearer the front. Shelf position gives you a candidate, not permission to ignore the label. Suppose two otherwise equivalent sample packs have use-by dates Wednesday and Saturday. For Tuesday, the intact Wednesday pack fits if you can follow storage directions. For Friday, it does not. If you don't need a pack, don't buy one just to take it from the front.",
-    "tamilExplanation": "தெமாஎதொரி என்பது உணவு வீணாவதைக் குறைக்க ஜப்பானில் ஊக்குவிக்கப்படும் முயற்சி. சீக்கிரம் பயன்படுத்துவீர்கள் என்றால், முன்னால் உள்ள பொருத்தமான பொதியைக் கவனியுங்கள். இடம் ஒரு குறிப்பு மட்டுமே; லேபிளைப் புறக்கணிக்கக் கூடாது. ஒரே மாதிரியான பொதிகளில் use-by நாள் புதன், சனி என வைத்துக்கொள்வோம். செவ்வாய்க்கு, பொதி சேதமில்லாமல் சரியாகச் சேமிக்க முடிந்தால் புதன் பொதி பொருந்தலாம்; வெள்ளிக்குப் பொருந்தாது. தேவையில்லையென்றால் வாங்கவே வேண்டாம்.",
-    "tanglishExplanation": "Temaedori-na food waste kuraikka Japan-la promote panra practice. Seekiram use pannuveenga-na front-la irukkura suitable pack-a consider pannunga. Shelf spot oru clue; label check skip panna permission illa. Same type pack-la use-by Wednesday, Saturday nu irundhaa Tuesday-ku intact Wednesday pack storage correct-na fit; Friday-ku adhu fit illa. Thevaiye illainaa vaanga vendaam.",
+    "englishExplanation": "Consider a suitable front-shelf pack when you’ll use it soon. Read the words beside the date. Japan’s 消費期限 means use-by: do not use it after that date. 賞味期限 means best-before: it describes expected quality, not the same safety cutoff. Both assume an unopened pack stored as directed. A Wednesday use-by pack can fit a Tuesday meal, not a Friday meal.",
+    "tamilExplanation": "சீக்கிரம் பயன்படுத்தும் உணவுக்கு முன்புறத்திலுள்ள பொருத்தமான பொதியைப் பாருங்கள். 消費期限 என்பது use-by; அந்தத் தேதிக்குப் பிறகு பயன்படுத்தாதீர்கள். 賞味期限 என்பது best-before; அது எதிர்பார்க்கப்படும் தரத்தைக் குறிக்கிறது, அதே பாதுகாப்பு வரம்பை அல்ல. இரண்டு தேதிகளும் திறக்கப்படாத, லேபிளில் சொன்னபடி சேமித்த பொதிக்குப் பொருந்தும். புதன் use-by என்றால் செவ்வாய்க்குப் பொருந்தலாம், வெள்ளிக்குப் பொருந்தாது.",
+    "tanglishExplanation": "Seekiram use panra food-ku front-la irukkura suitable pack-a paarunga. 消費期限 na use-by; andha date-kku appuram use pannaadheenga. 賞味期限 na best-before; adhu expected quality pathi, adhe safety cutoff illa. Rendu dates-um pack open pannaama, sonna maari store panninaa dhaan apply aagum. Wednesday use-by na Tuesday-ku fit aagalaam, Friday-ku fit aagaadhu.",
     "historicalBackground": "Japan’s Ministry of Agriculture, Forestry and Fisheries describes a joint awareness campaign with other government bodies and the retail industry. Its English policy material frames the choice around food that will be eaten soon.",
     "whyItExists": "A pack nearer its sales deadline has less time to sell. Selecting it when it fits your existing plans can give that specific pack a chance to be used.",
     "realLifePractice": "Before leaving home, note one item you already need and the day you expect to use it. At the shelf, check whether any candidate fits.",
@@ -152,8 +152,8 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "Now say you already have enough at home. A correct response is not to buy either mock pack."
     ],
     "twoMinuteExercise": {
-      "title": "Change the planned day",
-      "instruction": "Write Tuesday and Friday next to the mock packs. Circle the front Wednesday pack only where it fits, and explain the exception."
+      "title": "Same date, different label",
+      "instruction": "On two mock cards write Wednesday. Label one use-by and one best-before. For a Friday meal cross out the use-by card. On the other write ‘quality date, not proof of safety.’ Explain why neither printed date settles the question once a pack is opened."
     },
     "challenges": {
       "daily": "Before one normal shopping decision, state the planned use day out loud.",
@@ -190,6 +190,13 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
         "year": "n.d.",
         "note": "Frames the recommendation for items to be consumed soon; does not quantify our example.",
         "url": "https://www.maff.go.jp/e/policies/env/attach/pdf/frecycle-6.pdf#page=27"
+      },
+      {
+        "title": "Expiration date labelling (Best-Before, Use-By)",
+        "author": "Japan Consumer Affairs Agency",
+        "year": "n.d.",
+        "note": "Japanese date-label distinctions and storage assumptions.",
+        "url": "https://www.caa.go.jp/en/policy/food_labeling/pdf/food_labeling_cms201_200109_01.pdf"
       }
     ],
     "tamilAudio": {
