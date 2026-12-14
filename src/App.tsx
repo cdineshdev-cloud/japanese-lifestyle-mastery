@@ -4566,23 +4566,20 @@ export default function App() {
         </div>
 
         {/* 2 & 3. English, Natural Tamil & Tanglish Explanations */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className={`rounded-2xl border p-5 ${bgCard}`}>
-            <h3 className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 mb-2">
-              Simple English Explanation
-            </h3>
-            <p className="text-sm leading-relaxed">{lesson.englishExplanation}</p>
+        <section aria-label="Lesson explanations" className="grid gap-4">
+          <div className={`min-w-0 rounded-2xl border p-4 sm:p-6 ${bgCard}`}>
+            <h2 className="mb-2 text-lg font-semibold">Simple English explanation</h2>
+            <p lang="en" className="max-w-[68ch] break-words text-base leading-7">{lesson.englishExplanation}</p>
           </div>
-          <div className={`rounded-2xl border p-5 ${bgCard}`}>
-            <h3 className="text-xs font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400 mb-2">
-              இயல்பான தமிழ் விளக்கம் (Natural Tamil)
-            </h3>
-            <p className="text-sm leading-relaxed">{lesson.tamilExplanation}</p>
-            <div className={`mt-3 pt-3 border-t text-xs ${dark ? 'border-stone-800' : 'border-stone-200'} ${mutedText}`}>
-              <strong>Tanglish:</strong> {lesson.tanglishExplanation}
-            </div>
+          <div className={`min-w-0 rounded-2xl border p-4 sm:p-6 ${bgCard}`}>
+            <h2 className="mb-2 text-lg font-semibold"><span lang="ta">இயல்பான தமிழ் விளக்கம்</span> (Natural Tamil)</h2>
+            <p lang="ta" className="max-w-[68ch] break-words text-base leading-7">{lesson.tamilExplanation}</p>
           </div>
-        </div>
+          <div className={`min-w-0 rounded-2xl border p-4 sm:p-6 ${bgCard}`}>
+            <h2 className="mb-2 text-lg font-semibold">Tanglish explanation</h2>
+            <p lang="ta-Latn" className="max-w-[68ch] break-words text-base leading-7">{lesson.tanglishExplanation}</p>
+          </div>
+        </section>
 
         {/* 10. Diagram */}
         <ConceptDiagram lesson={lesson} dark={dark} />
@@ -4672,7 +4669,7 @@ export default function App() {
               <h3 className="font-semibold text-base mt-1 mb-2">{lesson.twoMinuteExercise.title}</h3>
               <p className="text-sm leading-relaxed mb-4">{lesson.twoMinuteExercise.instruction}</p>
             </div>
-            <div className={`rounded-xl p-4 flex items-center justify-between ${bgCard} border`}>
+            <div className={`flex flex-wrap items-center justify-between gap-3 rounded-xl border p-4 ${bgCard}`}>
               <div>
                 <div role="timer" aria-label="Practice time remaining" aria-live="off" className="text-2xl font-mono font-bold text-emerald-700 dark:text-emerald-400">
                   {mins}:{secs}
