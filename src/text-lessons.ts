@@ -536,5 +536,104 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     recommendedResources: [{ type: 'Article', title: 'History of the Soroban', creator: 'League of Japan Abacus Associations' }],
     citations: [{ title: 'History of the Soroban', author: 'League of Japan Abacus Associations', year: 'n.d.', note: 'Documents the five-unit and one-unit counters and modern versus earlier layouts.', url: 'https://www.shuzan.jp/english/history/' }, { title: 'Soroban Japanese abacus, 2001', author: 'Science Museum Group', year: 'n.d.', note: 'Physical example with one bead worth five and four worth one on a rod.', url: 'https://collection.sciencemuseumgroup.org.uk/objects/co8001107' }, { title: 'Abacus Glossary: A. Basic Terms Regarding the Abacus', author: 'Japan Soroban Museum', year: 'n.d.', note: 'Defines the one-bead, five-bead and beam terminology.', url: 'https://soroban-museum.note.jp/n/nea7be2c9e44d?hl=en' }],
     tamilAudio: { quickScript: [], deepScript: [] }
+  },
+  {
+    "id": "eki-stamp-place-clues",
+    "category": "art",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Eki no sutampu",
+    "kanji": "駅のスタンプ",
+    "pronunciation": "e-ki no su-tam-pu",
+    "title": {
+      "en": "Japanese station stamps: Read a place through one image",
+      "ta": "ஜப்பானிய ரயில் நிலைய முத்திரை: ஓர் ஓவியம் சொல்லும் இடம்",
+      "tanglish": "Japanese station stamp: Oru picture-la ooroda clue"
+    },
+    "summary": {
+      "en": "Read a station stamp as a designed clue to a place, then sketch one from an observation of your own.",
+      "ta": "நிலைய முத்திரையில் ஓர் இடத்துக்கான குறிப்பைக் கண்டுபிடித்து, நீங்களே கவனித்த ஒன்றை வைத்து ஒரு முத்திரையை வரையுங்கள்.",
+      "tanglish": "Station stamp-la ooroda clue-a kandupidichu, neenga notice panna oru detail-la unga stamp-a sketch pannunga."
+    },
+    "englishExplanation": "Some Japanese railway stations offer commemorative stamps. JR East has documented designs that use motifs associated with local areas. A stamp picks one detail; it cannot tell you everything about a place. Imagine a fictional station stamp with a low bridge and three arches: ‘three arches’ is what you see; ‘this depicts the old river bridge’ is a guess until a sign or reliable source confirms it. Draw a small stamp for a familiar place using just its name and one feature you have actually noticed.",
+    "tamilExplanation": "ஜப்பானின் சில ரயில் நிலையங்களில் பயண நினைவுக்காக முத்திரைகள் உள்ளன. உள்ளூர் இடங்களுடன் தொடர்புள்ள உருவங்களைத் தங்கள் முத்திரைகளில் பயன்படுத்துவதாக JR East ஆவணப்படுத்தியுள்ளது. ஒரு முத்திரை ஓர் அம்சத்தைக் காட்டும்; அந்த இடத்தின் முழுக் கதையையும் சொல்லாது. ஒரு கற்பனை முத்திரையில் மூன்று வளைவுகளுடன் ஒரு பாலம் இருப்பதாக வைத்துக்கொள்ளுங்கள். ‘மூன்று வளைவுகள்’ என்பது நீங்கள் பார்ப்பது; ‘இது பழைய ஆற்றுப் பாலம்’ என்பது பெயர்ப்பலகையோ நம்பகமான ஆதாரமோ உறுதிப்படுத்தும் வரை ஊகம். உங்கள் ஊரில் நேரில் கவனித்த ஓர் அம்சத்தையும் இடத்தின் பெயரையும் மட்டும் வைத்து ஒரு சிறிய முத்திரை வரையுங்கள்.",
+    "tanglishExplanation": "Japan-la sila railway stations-la trip nyabagathukku stamps irukkum. Local area-oda sambandhappatta designs use panradha JR East document pannirukku. Oru stamp oru detail-a kaattum; ooroda full story illa. Oru fictional stamp-la moonu arch irukkura bridge irukku-nu vechukonga. ‘Moonu arch’ neenga paakkaradhu; ‘idhu pazhaya river bridge’ nu solradhu sign illa reliable source confirm panra varaikkum guess. Unga oorla nerla notice panna oru detail-um place name-um vechu chinna stamp sketch pannunga.",
+    "historicalBackground": "JR East's 2020 Tokyo-area renewal announcement documents local motifs and names stations included in that renewal. JNTO separately describes a commemorative stamp offered aboard a Kyushu sightseeing train.",
+    "whyItExists": "A portable memento connects part of a journey to a visual detail. Different operators and locations may have different arrangements.",
+    "realLifePractice": "Keep a small reminder of a place by pairing one observed feature with the date and place name.",
+    "scienceAndPsychology": "Practice separating direct observation from interpretation. This activity does not measure recall or establish that collecting stamps improves memory.",
+    "mythVsReality": {
+      "myth": "A station-stamp picture proves it depicts a particular landmark, and every station has a stamp.",
+      "reality": "A picture can suggest a link. Verify the landmark independently and check availability for the specific station."
+    },
+    "practicalBenefits": [
+      "Tell a visible detail apart from a guess.",
+      "Create one legible travel memento without special materials."
+    ],
+    "realLifeStory": "Fictional scene: Nila sketches a bridge with three arches. Her friend guesses a famous landmark. Nila writes ‘unconfirmed’ next to the guess and keeps the visible arches in the sketch.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "From visual clue to paper stamp",
+      "nodes": [
+        "Observe a detail",
+        "Name what you see",
+        "Check what it represents",
+        "Sketch one clear shape"
+      ],
+      "caption": "Leave a guess marked as a guess if you cannot verify it."
+    },
+    "indianAdaptation": "Draw something seen near a bus stop or railway station you know. Use an old notebook; no travel or official stamp is needed.",
+    "stepByStep": [
+      "Draw a small square and label it with a place you know.",
+      "Write one observation and one possible interpretation separately.",
+      "Check a sign or official description before identifying a landmark. If none is available, mark the identification uncertain.",
+      "Draw just one recognizable silhouette. Shrink it to thumbnail size: can someone name what shape they see?"
+    ],
+    "twoMinuteExercise": {
+      "title": "Evidence or guess?",
+      "instruction": "Write ‘three arches’ and ‘the old river bridge.’ Label the visible detail Observation and the proposed identity Guess. Sketch one small shape from your own surroundings."
+    },
+    "challenges": {
+      "daily": "Record one detail at a familiar place without filling in facts you did not check.",
+      "weekly": "Show two stamp sketches to a friend. Ask which is clearer at thumbnail size and revise the less legible one."
+    },
+    "commonMistakes": [
+      "Adding so many details that the image becomes hard to read.",
+      "Presenting a landmark guess as fact.",
+      "Assuming availability or access from an older event notice."
+    ],
+    "limitations": "This is a paper design exercise, not a current station directory or a guide to collecting railway stamps. Check official instructions when visiting.",
+    "reflectionQuestions": [
+      "What can you actually see in your sketch?",
+      "What would you need to verify before naming a specific landmark?"
+    ],
+    "memoryTechnique": "See it. Check it. Sketch it.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Station stamp renewal announcement",
+        "creator": "JR East"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Station stamp renewal announcement",
+        "author": "JR East",
+        "year": "2020",
+        "note": "Describes local motifs and the Tokyo-area renewal.",
+        "url": "https://www.jreast.co.jp/press/2020/tokyo/20200616_to03.pdf"
+      },
+      {
+        "title": "Discover the Sights and Tastes of Kyushu Through Unforgettable Rail Journeys",
+        "author": "Japan National Tourism Organization",
+        "year": "2021",
+        "note": "Documents a specific sightseeing train's commemorative stamp as a travel memento.",
+        "url": "https://www.japan.travel/en/japan-magazine/2101_discover-the-sights-and-tastes-of-kyushu-through-unforgettable-rail-journeys/"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
   }
 ];
