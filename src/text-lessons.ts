@@ -635,5 +635,104 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "quickScript": [],
       "deepScript": []
     }
+  },
+  {
+    "id": "hazard-map-plan-versus-now",
+    "category": "skills",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Hazādo mappu",
+    "kanji": "ハザードマップ",
+    "pronunciation": "ha-zaa-do map-pu",
+    "title": {
+      "en": "Japanese hazard maps: A planning map is not a live warning",
+      "ta": "ஜப்பானின் அபாய வரைபடம்: திட்டமிடும் வரைபடம் நேரடி எச்சரிக்கை அல்ல",
+      "tanglish": "Japan hazard map: Plan panna map vera, live warning vera"
+    },
+    "summary": {
+      "en": "Tell a mapped flood scenario from current warnings and practise with a fictional neighborhood.",
+      "ta": "வெள்ளம் ஏற்படக்கூடிய பகுதியைக் காட்டும் வரைபடத்தையும் தற்போதைய எச்சரிக்கையையும் வேறுபடுத்திப் பாருங்கள்.",
+      "tanglish": "Flood scenario map-um innaikku warning-um epdi vera nu oru fictional area-la practice pannunga."
+    },
+    "englishExplanation": "Japan’s Hazard Map Portal lets people overlay layers such as flood, landslide, storm surge and tsunami risk, and find municipal hazard maps. Read the layer name and legend before interpreting a colored area. In a fictional example, a library lies inside a shaded flood scenario. That means the modeled flood could affect it under the map’s assumptions, not that the library is flooded now. Japan’s disaster prevention portal separately points to JMA maps of current hazard levels. For a real event, follow official local warnings and instructions instead of treating a static map as live guidance.",
+    "tamilExplanation": "ஜப்பானின் அபாய வரைபடத் தளத்தில் வெள்ளம், நிலச்சரிவு, புயலால் கடல் நீர்மட்டம் உயர்வது, சுனாமி போன்ற அபாயங்களைத் தனித்தனியாகப் பார்க்கலாம். உள்ளாட்சி அமைப்புகளின் வரைபடங்களையும் அங்கு தேடலாம். வண்ணப் பகுதியைப் புரிந்துகொள்ளும் முன், அது எந்த அபாயத்தைக் குறிக்கிறது என்றும் வண்ணத்தின் பொருள் என்ன என்றும் பாருங்கள். கற்பனை உதாரணத்தில், நூலகம் வெள்ள அபாயம் குறிக்கப்பட்ட பகுதியில் இருக்கிறது. வரைபடம் கருதும் சூழலில் அங்கு வெள்ளம் வரலாம்; இப்போதே அங்கு வெள்ளம் என்று அர்த்தமல்ல. உண்மையான அவசரத்தில் உள்ளூர் அதிகாரிகளின் தற்போதைய எச்சரிக்கையையும் வழிமுறைகளையும் பின்பற்றுங்கள்.",
+    "tanglishExplanation": "Japan Hazard Map Portal-la flood, landslide, storm surge, tsunami risk layers-a thaniya paakkalaam. Municipal map links-um irukku. Colour paathadhum mudivu pannaama, layer name-um legend-um check pannunga. Oru fictional map-la library flood shade-kulla irukku-na, andha map scenario-la library affect aagalaam; ippo flood aayiduchu-nu artham illa. Real emergency-na static map-a mattum nambaama current official local warning-um instructions-um follow pannunga.",
+    "historicalBackground": "Japan’s national portal provides two complementary routes: overlay selected hazard data and find published municipal hazard maps. This lesson uses present-day agency documentation, not a claim about the origin of local practices.",
+    "whyItExists": "Maps help people prepare before an event by identifying which hazard a place is exposed to under the conditions described in the legend.",
+    "realLifePractice": "During calm weather, look up the legend with a family member and note where to check official live information later.",
+    "scienceAndPsychology": "Read a map's conditions and the time of a live message as separate bits of evidence. This exercise tests interpretation, not resilience or real emergency outcomes.",
+    "mythVsReality": {
+      "myth": "A colored flood zone means flooding is happening there now; a blank area guarantees safety.",
+      "reality": "A planning map represents its selected scenario and coverage. Check the legend, and consult current official instructions during actual events."
+    },
+    "practicalBenefits": [
+      "Explain what a flood layer can and cannot show.",
+      "Keep planning information distinct from time-sensitive notices."
+    ],
+    "realLifeStory": "Fictional scene: Kavi reads a rain message and opens a planning map. His sister points out the flood shading was printed months ago. They label the two items ‘scenario’ and ‘current notice’; they do not use either as proof of a particular street’s current condition.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Planning evidence versus current information",
+      "nodes": [
+        "Select a hazard",
+        "Read the legend",
+        "Label the scenario",
+        "Check current official instructions when needed"
+      ],
+      "caption": "One pin and one color do not settle what is happening right now."
+    },
+    "indianAdaptation": "Use a fictional Tamil Nadu neighborhood or an official local planning map for a calm-day practice exercise. Save links to official local alerts separately; Japanese maps are not local guidance for India.",
+    "stepByStep": [
+      "Sketch a library and two nearby streets, labeling the whole sketch Fictional.",
+      "Shade part of the sketch. Write a legend: ‘Flooding modeled for this scenario’.",
+      "Write a second card with a fictional current rain notice; label its issue time.",
+      "Tell a partner one fact from each card and one thing neither card confirms."
+    ],
+    "twoMinuteExercise": {
+      "title": "Scenario or current condition?",
+      "instruction": "Circle which claim the planning map supports: (A) the library could flood under the mapped scenario; (B) the library is flooded now. Answer: A. Add one detail you would need to check before claiming B."
+    },
+    "challenges": {
+      "daily": "When reading any risk graphic, find its date and legend before summarizing it.",
+      "weekly": "Teach someone the difference between a static planning map and a live official alert; ask for a fresh example."
+    },
+    "commonMistakes": [
+      "Assuming the same colors mean the same thing across different layers.",
+      "Confusing absence of shading with a safety guarantee.",
+      "Treating an old screenshot as instructions for an active incident."
+    ],
+    "limitations": "This is a reading exercise, not evacuation, routing, or emergency advice. Check official local instructions for a real event; never use the fictional map to make a real decision.",
+    "reflectionQuestions": [
+      "What assumption does the legend attach to the shaded area?",
+      "What fact would you still need before telling someone a named street is flooded?"
+    ],
+    "memoryTechnique": "Legend for the scenario. Time for the notice.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Japan Hazard Map Portal",
+        "creator": "MLIT / Geospatial Information Authority of Japan"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Hazard Map Portal",
+        "author": "MLIT / Geospatial Information Authority of Japan",
+        "year": "n.d.",
+        "note": "Shows the overlay layers and links to municipal maps.",
+        "url": "https://disaportal.gsi.go.jp/index.html"
+      },
+      {
+        "title": "MLIT Disaster Prevention Portal: Damage Status",
+        "author": "Ministry of Land, Infrastructure, Transport and Tourism",
+        "year": "n.d.",
+        "note": "Describes separate Japan Meteorological Agency current hazard-level risk maps.",
+        "url": "https://www.mlit.go.jp/river/bousai/bousai-portal/en/helpful01/index.html"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
   }
 ];
