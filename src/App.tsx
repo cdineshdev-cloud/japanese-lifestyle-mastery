@@ -2114,7 +2114,85 @@ const LESSONS: Lesson[] = [
         'இதை மேசை மேலேயே check பண்ணிட்டு, support கொடுத்து லேசா lift பண்ணலாம். பிறகு அவிழ்த்து மடித்து வையுங்க. மீண்டும் பயன்படுத்துற வழியை நாம practice பண்ணினோம்; எவ்வளவு waste குறைந்தது என்று இங்க அளக்கலை.'
       ]
     }
-  }
+  },
+  {
+    id: 'sashiko-running-stitch',
+    category: 'skills',
+    priority: 'Optional',
+    durationMin: 8,
+    jpName: 'Sashiko',
+    kanji: '刺し子',
+    pronunciation: 'sa-shi-ko',
+    title: {
+      en: 'Sashiko — Did the stitch join both layers?',
+      ta: 'சஷிகோ — தையல் இரண்டு துணிகளையும் இணைத்ததா?',
+      tanglish: 'Sashiko — Stitch rendu layer-aiyum connect pannuchaa?'
+    },
+    summary: {
+      en: 'Make a short running-stitch row on two scrap cotton pieces and inspect both sides.',
+      ta: 'இரண்டு பருத்தித் துணித் துண்டுகளில் ஒரு சிறிய தையல் வரி போட்டு, இரண்டு பக்கங்களையும் பாருங்க.',
+      tanglish: 'Rendu cotton scrap-la short running stitch pottu, front-um backside-um check pannunga.'
+    },
+    englishExplanation: 'A running stitch alternates between the front and back of cloth. When the needle passes through both pieces at each crossing, the thread connects the layers. Sashiko uses running stitches for reinforcement, joining and visible design. The word boro describes patched or reworked textiles; sashiko is a stitching technique that may be used on them. They are not interchangeable.',
+    tamilExplanation: 'ஊசி துணியின் முன்புறத்துக்கும் பின்புறத்துக்கும் மாறி மாறிப் போவதுதான் running stitch. ஒவ்வொரு முறையும் ஊசி இரண்டு துணிகளிலும் ஊடுருவினால், நூல் இரண்டையும் இணைக்கும். சஷிகோவில் இந்தத் தையலைத் துணியை வலுப்படுத்தவும், இணைக்கவும், அலங்கரிக்கவும் பயன்படுத்தலாம். Boro என்பது ஒட்டுத் துணிகள் போட்டு மறுபயன்பாடு செய்த துணியைக் குறிக்கும்; சஷிகோ ஒரு தையல் முறை.',
+    tanglishExplanation: 'Running stitch-na needle front-lendhu back, appuram back-lendhu front. Ovvoru crossing-layum rendu layer vazhiya ponnaa thread rendu pieces-aiyum connect pannum. Boro-na patch senju marubadiyum use panna cloth; Sashiko-na andha cloth-la use pannakoodiya stitching technique. Rendum onnu illa.',
+    historicalBackground: 'The Metropolitan Museum of Art documents a Japanese sashiko jacket dating to the second half of the 19th century, during the Meiji period. Its collection record explains the practical and decorative uses of running stitches. The V&A shows a related boro-inspired patchwork activity. A museum object is an example, not a claim about the earliest sashiko or every regional style.',
+    whyItExists: 'Joining layers can reinforce thin cloth and keep patches in place. Visible stitches can also form patterns.',
+    realLifePractice: 'Use two clean cotton scraps to practise. Move to an ordinary household textile only after checking that you can join the two scraps without puckering.',
+    scienceAndPsychology: 'A neat line is not a test of the path taken by the thread. Hold the materials constant and compare two paper traces: through the top layer only, or through both layers. Use the underside as a second observation, not as a measurement of durability.',
+    mythVsReality: {
+      myth: 'A straight dotted line means that both layers have been joined.',
+      reality: 'The line may be entirely on the top scrap. Inspect the underside and see whether both cloths are held without pulling hard.'
+    },
+    practicalBenefits: ['Check both sides instead of judging a stitch by appearance.', 'Distinguish a patchwork result from a stitching method.', 'Reuse clean practice scraps before putting a needle through a garment.'],
+    realLifeStory: 'Fictional example: Meena makes a straight row on two cotton scraps. When she turns them over, the lower scrap has no thread. She uses a paper trace to find the missed layer, then tries a shorter row.',
+    diagramType: 'stages',
+    diagramData: {
+      title: 'Layer → pierce both → turn → check',
+      nodes: ['Overlap two scraps', 'Pass through both at each crossing', 'Flip the sample', 'Check thread path and put the needle away'],
+      caption: 'The top line shows placement; the underside supplies a second view of which layers were stitched.'
+    },
+    indianAdaptation: 'Use two clean cotton offcuts from a tailor or old cloth from home. It is a material substitution for practice, not a claim that the traditions are identical.',
+    stepByStep: [
+      'Choose two clean scrap-cotton squares, suitable thread, a hand-sewing needle and optionally a thimble. Work seated in good light, with the fabric off the body.',
+      'Overlap the squares, mark a short guide line, and sew a short running-stitch row through both layers. Keep the thread gently tensioned.',
+      'After five visible stitches, secure the thread, set the needle down safely and turn over the sample. Check for thread on both sides and whether the scraps remain joined without pulling hard.',
+      'If a layer was missed, trace the two possible paths on paper before you try again. Do not use this sample for load-bearing work.'
+    ],
+    twoMinuteExercise: {
+      title: 'Which layer did the thread catch?',
+      instruction: 'Needle-free option: draw two parallel lines for the layers. Draw one thread path that crosses only one layer and a second path that crosses both. Label which one can join the scraps.'
+    },
+    challenges: {
+      daily: 'Trace from front to back and point to one sign that both layers were stitched.',
+      weekly: 'Make a second scrap sample and compare whether it lies flat. Change the thread tension, not the fabric.'
+    },
+    commonMistakes: ['Checking the top surface only.', 'Pulling too hard and puckering the cloth.', 'Calling every visible patch boro.'],
+    limitations: 'This is a beginner adaptation, not a full regional sashiko method, a durability test or a repair certification. Children should use the paper option unless supervised by an adult. Never sew fabric being worn or use the sample for protective or load-bearing equipment.',
+    reflectionQuestions: ['What evidence tells you the needle passed through both layers?', 'How is a stitching technique different from a patched textile?'],
+    memoryTechnique: 'Front, back, both. Neat on the front is a clue, not the whole check.',
+    recommendedResources: [
+      { type: 'Article', title: 'Sashiko Jacket', creator: 'The Metropolitan Museum of Art' },
+      { type: 'Article', title: 'Make your own: Japanese Boro bag', creator: 'Victoria and Albert Museum' }
+    ],
+    citations: [
+      { title: 'Sashiko Jacket', author: 'The Metropolitan Museum of Art', year: 'Second half of the 19th century (object date)', note: 'Collection object and curatorial description of reinforcement and decoration.', url: 'https://www.metmuseum.org/art/collection/search/50805' },
+      { title: 'Make your own: Japanese Boro bag', author: 'Victoria and Albert Museum', year: 'Updated 2024', note: 'Background on patched cloth and a separate museum activity; our scrap exercise is an original adaptation.', url: 'https://www.vam.ac.uk/articles/make-your-own-japanese-boro-bag' }
+    ],
+    tamilAudio: {
+      quickScript: [
+        'இன்னைக்கு ஒரு சின்ன cloth repair practice. இரண்டு சுத்தமான cotton scrap pieces-ஐ ஒன்றின் மேலே ஒன்று வைங்க.',
+        'Running stitch போட்ட பிறகு துணியைத் திருப்பிப் பாருங்க. நூல் இரண்டு துணிகளையும் சேர்த்திருக்கா? முன்பக்கம் neat-aa இருந்தது மட்டும் போதாது.',
+        'ஊசி வேண்டாம்னா இரண்டு layer-ஐ காகிதத்தில் வரைஞ்சு, thread எந்த வழியில் போகணும் என்று குறிச்சுப் பாருங்க.'
+      ],
+      deepScript: [
+        'சஷிகோவில் running stitch-ஐ துணியை இணைக்கவும் வலுப்படுத்தவும் அலங்கரிக்கவும் பயன்படுத்துவாங்க. Boro என்றால் ஒட்டுத் துணி போட்டு மறுபடியும் பயன்படுத்திய துணி. அது ஒரு தையல் முறையின் பெயர் இல்லை.',
+        'நல்ல வெளிச்சம் இருக்கிற இடத்தில் உட்கார்ந்து, இரண்டு சுத்தமான cotton scrap-ஐ overlap பண்ணுங்க. ஒரு குட்டி guide line வரைஞ்சு, ஊசியை ஒவ்வொரு முறையும் இரண்டு துணி வழியாகவும் செலுத்துங்க.',
+        'ஐந்து stitch முடிஞ்சதும் நூலைப் பாதுகாப்பாக முடித்து, ஊசியை ஓரமா வைங்க. துணியைத் திருப்பிப் பாருங்க. கீழ் துணியிலும் நூல் தெரிகிறதா? அதிகமா இழுத்துச் சோதிக்க வேண்டாம்.',
+        'மேல்துணி மட்டுமே சேர்ந்திருந்தா, காகிதத்தில் இரண்டு layer வரைஞ்சு பாதையைத் திரும்பப் பாருங்க. இது stitch எங்க போச்சு என்று பார்க்கிற பயிற்சி; துணியின் strength-ஐ அளக்கும் test இல்லை.'
+      ]
+    }
+  },
 ];
 
 // ============================================================================
