@@ -3219,6 +3219,121 @@ const LESSONS: Lesson[] = [
       ]
     }
   },
+  {
+    "id": "chigirie-torn-edge",
+    "category": "art",
+    "priority": "Useful",
+    "durationMin": 8,
+    "jpName": "Chigiri-e",
+    "kanji": "ちぎり絵",
+    "pronunciation": "chee-gee-ree-eh",
+    "title": {
+      "en": "Chigiri-e — Draw with torn edges",
+      "ta": "சிகிரி-ஏ — கிழித்த காகிதத்தால் படம் செய்யுங்கள்",
+      "tanglish": "Chigiri-e — Paper-a kizhichu oru padam sei"
+    },
+    "summary": {
+      "en": "Compare two edges, then layer a tiny torn-paper picture.",
+      "ta": "இரண்டு காகித ஓரங்களை ஒப்பிட்டு, ஒரு சிறிய படத்தை உருவாக்குங்கள்.",
+      "tanglish": "Rendu edge-a compare panni chinna paper collage sei."
+    },
+    "englishExplanation": "Chigiri-e makes pictures with torn pieces of paper. Use a few pieces like broad strokes in a painting. Try two edges on the same scrap: one slow tear and one shorter, irregular tear. Compare the boundaries before deciding which fits your picture. Some washi shows fibres at the edge; ordinary paper may behave differently.",
+    "tamilExplanation": "காகிதத்தை கையால் கிழித்து, துண்டுகளை அடுக்கிப் படம் செய்வது சிகிரி-ஏ. ஒரே காகிதத்தில் இரண்டு விதமாகக் கிழித்துப் பாருங்கள். எந்த ஓரம் மேகத்துக்கு பொருத்தமாக இருக்கிறது என்று பார்த்த பிறகு ஒட்டுங்கள்.",
+    "tanglishExplanation": "Paper-a kaiyaala kizhichu, pieces-a layer panni padam seiyalaam. Ore scrap-la rendu tears senju paaru. Edhu cloud edge maari theriyudhu? First arrange pannu; appuram paste pannu.",
+    "historicalBackground": "Traditional Crafts Aoyama Square documents torn-paper art as one contemporary use of Ōzu washi. The Japanese Embassy’s 2026 washi exhibition shows how artists use Japanese paper in varied ways. These examples do not establish a single origin date for chigiri-e.",
+    "whyItExists": "A torn edge can become part of the picture instead of a flaw to hide.",
+    "realLifePractice": "Make a sky and a hill with three small paper scraps. Turn the same piece before tearing a replacement.",
+    "scienceAndPsychology": "Compare how two edges look on the same background. This is an observation exercise, not a claim that collage improves concentration or treats stress.",
+    "mythVsReality": {
+      "myth": "Only imported paper will work for this first exercise.",
+      "reality": "Washi can behave differently, but available scrap paper is enough to practise choosing and layering edges."
+    },
+    "practicalBenefits": [
+      "Notice contrast and edge shape.",
+      "Test placement before committing with glue.",
+      "Use one sentence to explain a visual choice."
+    ],
+    "realLifeStory": "Ravi wants to show clouds above a hill. He lays the same torn piece down twice, turning it over between tries. He chooses the position where its irregular edge stands out against the darker hill.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Tear → compare → layer → explain",
+      "nodes": [
+        "Tear two edges",
+        "Compare on one background",
+        "Place three pieces before gluing",
+        "Explain one edge choice"
+      ],
+      "caption": "Choose by how the edge looks on the background, not by how neatly it tore."
+    },
+    "indianAdaptation": "Use clean old notebook paper and an envelope in different colours. No special paper purchase is needed for this adaptation.",
+    "stepByStep": [
+      "Set aside one dark and one light paper scrap.",
+      "Tear two different edges using the same light paper.",
+      "Place the pieces on the dark paper and compare the edges.",
+      "Choose one boundary for a cloud or hill. Glue only after choosing the arrangement."
+    ],
+    "twoMinuteExercise": {
+      "title": "Which edge looks like the cloud?",
+      "instruction": "Make two tears in one piece of paper. Place them next to the same dark background and explain which edge fits a cloud better and why."
+    },
+    "challenges": {
+      "daily": "Keep two small samples and label the edge difference.",
+      "weekly": "Make a three-colour scene and explain one change you made before gluing."
+    },
+    "commonMistakes": [
+      "Gluing before comparing placement.",
+      "Assuming every paper will show the same fibres.",
+      "Using tiny details before the main shapes are readable."
+    ],
+    "limitations": "Local paper is a practice substitute, not a replica of a particular washi. The exercise does not establish historical origins or health benefits.",
+    "reflectionQuestions": [
+      "What did the unglued comparison let you change?",
+      "How would the same edge look on a lighter background?"
+    ],
+    "memoryTechnique": "Tear two, place first, explain one.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Ōzu Washi",
+        "creator": "Traditional Crafts Aoyama Square"
+      },
+      {
+        "type": "Article",
+        "title": "The Artistic Spirit of Japanese Paper",
+        "creator": "Embassy of Japan in the UK"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Ōzu Washi (Papers)",
+        "author": "Traditional Crafts Aoyama Square",
+        "year": "Undated",
+        "note": "Documents torn-paper art as a use of Ōzu washi.",
+        "url": "https://kougeihin.jp/en/craft/0908/"
+      },
+      {
+        "title": "WASHI: The Artistic Spirit of Japanese Paper",
+        "author": "Embassy of Japan in the UK",
+        "year": "2026",
+        "note": "Exhibition documenting artistic uses of Japanese paper.",
+        "url": "https://www.uk.emb-japan.go.jp/itpr_en/260514exhibit.html"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [
+        "ஒரே காகிதத்தில் இரண்டு விதமான ஓரங்களைக் கையால் கிழிச்சுப் பாருங்க.",
+        "இரண்டு ஓரத்தையும் ஒரே நிறப் பின்னணியில் வச்சுப் பாருங்க.",
+        "எந்த ஓரம் மேகத்துக்கு பொருத்தம்னு சொல்லிட்டு, அப்புறம் ஒட்டுங்க."
+      ],
+      "deepScript": [
+        "சிகிரி ஏன்னா கிழித்த காகிதத் துண்டுகளை அடுக்கிப் படம் செய்யறது.",
+        "முதல்ல வெளிர் நிறக் காகிதத்துல இரண்டு விதமாகக் கிழியுங்க. கிழிச்ச ஓரங்களை ஒப்பிட்டுப் பாருங்க.",
+        "ரவி மலை மேல மேகம் காட்டணும்னு நினைக்கிறான். ஒரே துண்டைத் திருப்பித் திருப்பி வச்சுப் பார்க்கிறான்.",
+        "பின்னணி மாறினா அதே ஓரம் வேற மாதிரி தெரியலாம். ஒட்டுறதுக்கு முன்னாடி இதைச் சோதிக்கலாம்.",
+        "வாஷி இல்லன்னாலும் உங்ககிட்ட இருக்குற காகிதத்துல இந்தப் பயிற்சியைச் செய்யலாம். அது வாஷியை அப்படியே பிரதிபலிக்கும்னு அர்த்தம் இல்ல."
+      ]
+    }
+  }
 ];
 
 // ============================================================================
@@ -4184,7 +4299,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
-            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail','tadoku-keep-the-story'].includes(lesson.id)} />
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} showRecordingPending={['nengajo-thank-you-card','kamishibai-sequence-cards','bento-compartment-plan','origami-mountain-valley','tenugui-use-and-air','kumiko-check-one-cell','etegami-one-noticed-detail','tadoku-keep-the-story','chigirie-torn-edge'].includes(lesson.id)} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
