@@ -1,3 +1,4 @@
+import RecordedNarration from './RecordedNarration';
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import {
   Home, BookOpen, Compass, Sparkles, Brain, Palette, Volume2, Calendar,
@@ -2845,6 +2846,7 @@ export default function App() {
         setIsPlaying(false);
         setIsPaused(false);
       };
+      window.dispatchEvent(new Event('jlm-browser-narration'));
       window.speechSynthesis.speak(utter);
     } catch {
       setIsPlaying(false);
@@ -3280,6 +3282,7 @@ export default function App() {
 
           {/* 21. Mandatory Tamil Audio Teacher Card */}
           <div className={`rounded-2xl p-4 sm:p-5 border ${dark ? 'bg-[#17211C] border-emerald-900/60' : 'bg-[#F4F8F5] border-emerald-200'}`}>
+            <RecordedNarration key={lesson.id} lessonId={lesson.id} scripts={lesson.tamilAudio} onPlay={stopAudio} />
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Volume2 className="w-5 h-5 text-emerald-700 dark:text-emerald-400" />
