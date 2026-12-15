@@ -321,13 +321,13 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "ta": "அறையின் ஓரத்தை வரைந்து, மூடப்பட்ட ஓரநடை வெளிக்குச் செல்லும் பாதையை எப்படி மாற்றுகிறது என்று பாருங்க.",
       "tanglish": "Room edge-a draw panni, covered passage outside pora route-a eppadi maathudhunu trace pannunga."
     },
-    "englishExplanation": "An engawa is a passage or veranda along the edge of a room. Read the layout before naming it: follow the room, sliding screen, narrow passage and open yard in that order. Now close the screen in the drawing. The direct route from the room is blocked, but the passage does not disappear. A close-up of wooden boards is not enough: ask for a wider view that shows whether the strip adjoins the room.",
-    "tamilExplanation": "எங்காவா என்பது அறையின் ஓரத்தில் செல்லும் வராண்டா அல்லது நடைப்பகுதி. முதலில் அமைப்பைப் பாருங்க: அறை → நகரும் திரை → குறுகிய நடைப்பகுதி → திறந்த முற்றம். இப்போது படத்தில் திரையை மூடுங்க. அறையிலிருந்து நேராகச் செல்ல முடியாது; ஆனால் நடைப்பகுதி அங்கேயே இருக்கும். மரப்பலகைகளை மட்டும் காட்டும் படம் போதாது. நடைப்பகுதி அறையை ஒட்டியுள்ளதா என்று பார்க்க அகலமான படத்தைக் கேளுங்க.",
-    "tanglishExplanation": "Engawa-na room edge-la odra veranda illa passage. Layout-la room → sliding screen → narrow passage → open yard-nu trace pannunga. Ippo drawing-la screen-ai moodunga. Room-lendhu direct route block aagum; passage anga dhaan irukkum. Wood board close-up mattum podhaadhu. Passage room-ai ottiyirukkaa-nu paakka wide view kelunga.",
+    "englishExplanation": "An engawa is a passage or veranda along the edge of a room. Read the layout before naming it: follow the room, sliding screen, narrow passage and open yard in that order. Now close the screen in the drawing. The direct route from the room is blocked, but the passage does not disappear. A close-up of wooden boards is not enough: ask for a wider view that shows whether the strip adjoins the room. A blocked direct route is not proof that the passage is unreachable. If the plan shows a separate opening onto it, trace that route separately. If the drawing cuts off both ends, mark other access unknown.",
+    "tamilExplanation": "எங்காவா என்பது அறையின் ஓரத்தில் செல்லும் வராண்டா அல்லது நடைப்பகுதி. முதலில் அமைப்பைப் பாருங்க: அறை → நகரும் திரை → குறுகிய நடைப்பகுதி → திறந்த முற்றம். இப்போது படத்தில் திரையை மூடுங்க. அறையிலிருந்து நேராகச் செல்ல முடியாது; ஆனால் நடைப்பகுதி அங்கேயே இருக்கும். மரப்பலகைகளை மட்டும் காட்டும் படம் போதாது. நடைப்பகுதி அறையை ஒட்டியுள்ளதா என்று பார்க்க அகலமான படத்தைக் கேளுங்க. நேர்வழி மூடியதால் நடைப்பகுதிக்குச் செல்லவே முடியாது என்று சொல்ல முடியாது. வரைபடத்தில் வேறு திறப்பு தெரிந்தால் அந்த வழியைத் தனியாகக் குறியுங்கள். இரு முனைகளும் படத்தில் தெரியாவிட்டால், மாற்றுவழி இருக்கிறதா என்று தெரியாது.",
+    "tanglishExplanation": "Engawa-na room edge-la odra veranda illa passage. Layout-la room → sliding screen → narrow passage → open yard-nu trace pannunga. Ippo drawing-la screen-ai moodunga. Room-lendhu direct route block aagum; passage anga dhaan irukkum. Wood board close-up mattum podhaadhu. Passage room-ai ottiyirukkaa-nu paakka wide view kelunga. Direct route moodiyirundhaa passage-ku poga mudiyavenu artham illa. Plan-la vera opening therinja, andha route-a thaniyaa trace pannunga. Rendu ends-um theriyalainaa, vera vazhi irukkaanu theriyadhu.",
     "historicalBackground": "JapanGov describes engawa along traditional houses and the projecting eaves that shelter examples of it. Osaka’s cultural-property guide documents a real board-lined corridor alongside three rooms in the Masaki Memorial House.",
     "whyItExists": "The interval gives a building edge its own uses, such as passage or a pause near the outside, instead of treating the room and yard as the only two places.",
     "realLifePractice": "Use three evidence labels: visible, inferred, and unknown. In a close-up, the boards are visible, a passage is possible, and its relationship to the room is unknown until you see the wider layout.",
-    "scienceAndPsychology": "Keep the drawn plan fixed and change only whether a screen is open. Access changes; the position of the passage and roof do not.",
+    "scienceAndPsychology": "Treat each opening as a route between two places. Closing one opening removes that route in the sketch; it does not remove other routes or establish what is beyond the frame.",
     "mythVsReality": {
       "myth": "Any wooden deck, or any gap called ma, is an engawa.",
       "reality": "Study its placement and function. A freestanding deck is not a room-edge passage just because its boards look similar."
@@ -356,8 +356,8 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "Add a freestanding deck across the yard. Explain in one sentence why its material is not enough to make it the same feature."
     ],
     "twoMinuteExercise": {
-      "title": "Can you identify it from one photo?",
-      "instruction": "Photo A shows only boards under a roof. Photo B shows a narrow strip adjoining the room and opening toward a yard. Which is stronger evidence for a room-edge passage? Answer: B. A does not show the relationship to the room. Now imagine the room's screen closed in B: the direct route changes, but the passage remains."
+      "title": "One closed screen, two possible routes",
+      "instruction": "Compare two fictional drawings. A shows a closed room screen and an open side gate from the yard onto the strip. B shows the same closed screen but crops out both ends of the strip. In A, can someone already in the yard reach the strip? Yes, by the marked gate. In B, can we say there is no other way in? No; the ends are outside the drawing. In both, can they cross directly from the room through the closed screen? No."
     },
     "challenges": {
       "daily": "Sketch the three zones from memory and identify the position of the eave.",
@@ -371,9 +371,10 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     "limitations": "Examples vary by building, period and region. This is a drawing and observation exercise, not structural, accessibility or construction guidance.",
     "reflectionQuestions": [
       "What can you honestly label unknown in Photo A?",
-      "What changes in Photo B when the sliding screen closes? What stays in place?"
+      "What changes in Photo B when the sliding screen closes? What stays in place?",
+      "Which visible line proves an alternate route in A? Which missing evidence keeps B uncertain?"
     ],
-    "memoryTechnique": "Room → edge → outside. Name the edge, not just the wood.",
+    "memoryTechnique": "A closed way is not every way. Trace, then label unknown.",
     "recommendedResources": [
       {
         "type": "Article",
