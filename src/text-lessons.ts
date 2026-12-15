@@ -753,9 +753,9 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "ta": "ஒரு துணி மேடைப் பொருளாக எப்படிப் பயன்படுகிறது என்பதைப் பாருங்கள். எந்தச் செய்கை கற்பனைப் பொருளைப் புரிய வைக்கிறது என்று சோதியுங்கள்.",
       "tanglish": "Oru thuni stage prop-aa epdi use aagudhu-nu paarunga. Endha gesture paathaa pretend object puriyudhu-nu test pannunga."
     },
-    "englishExplanation": "A tenugui is a flat-woven cotton cloth commonly sold in Japan as a towel. In a government feature, rakugo performer Katsura Fukuryu describes using it as a stage prop. In this independent exercise, fold the same cloth into a narrow strip for both scenes. Lift it to your ear for a pretend phone, or hold it below your eyes and scan from side to side for a pretend note. These are classroom examples, not claims about traditional routines. The cloth is unchanged; the position and movement help the audience infer the object.",
-    "tamilExplanation": "தெனுகுய் என்பது ஜப்பானில் துண்டாக விற்கப்படும் தட்டையான பருத்தித் துணி. ஜப்பான் அரசின் கட்டுரையில் ரகுகோ கலைஞர் கட்சுரா ஃபுகுர்யூ இதை மேடைப் பொருளாகப் பயன்படுத்துவதாகச் சொல்கிறார். இந்தப் பயிற்சியில் ஒரே துணியை இரு காட்சிகளிலும் ஒரே அளவில் மடிக்கவும். காதருகே வைத்தால் தொலைபேசி போலவும், கண்களுக்குக் கீழே வைத்துப் பார்வையை இடமிருந்து வலமாக நகர்த்தினால் குறிப்பைப் படிப்பது போலவும் காட்டலாம். இவை பயிற்சிக்கான உதாரணங்கள். துணி மாறவில்லை; அதை எங்கு வைக்கிறோம், எப்படி அசைக்கிறோம் என்பதுதான் பார்ப்பவருக்குத் துப்பு.",
-    "tanglishExplanation": "Tenugui-na Japan-la towel-aa vikkira flat-woven cotton thuni. Japan government article-la rakugo performer Katsura Fukuryu idha stage prop-aa use pannradha solraar. Nam practice-la ore thuniya rendu scene-kum ore maari fold pannunga. Kaadhu pakkam vechaa pretend phone; kannukku keezha vechu paarvaiya pakkathula nagarthinaa note padikkira maari. Idhu practice example, traditional routine-nu sollala. Thuni maarala; position-um movement-um audience-ku clue kudukkudhu.",
+    "englishExplanation": "A tenugui is a flat-woven cotton cloth. In a Japanese government interview, rakugo performer Katsura Fukuryu describes using the cloth as a prop. Try a different question from ‘Can I show two objects?’: does one extra action help a viewer distinguish between two plausible guesses? Hold a folded cloth against your ear. It could suggest listening to a phone or checking an earache. Keep the fold and position the same, then silently mouth a short reply. The reply is the added cue. Ask your viewer what they saw before asking what object they inferred. This is a classroom test, not a traditional rakugo routine.",
+    "tamilExplanation": "தெனுகுய் என்பது தட்டையாக நெய்த பருத்தித் துணி. ஜப்பான் அரசின் நேர்காணலில் ரகுகோ கலைஞர் கட்சுரா ஃபுகுர்யூ இதை மேடைப் பொருளாகப் பயன்படுத்துவதாகக் கூறுகிறார். ஒரு கூடுதல் செய்கை இரண்டு ஊகங்களைப் பிரிக்க உதவுகிறதா என்று பாருங்கள். மடித்த துணியைக் காதில் வையுங்கள். அது தொலைபேசியில் கேட்பது போலவும் காதுவலியைச் சோதிப்பது போலவும் தெரியலாம். மடிப்பும் இடமும் மாறாமல், ஒரு சிறிய பதிலை ஒலியின்றி வாயசைத்துக் காட்டுங்கள். அந்தப் பதில்தான் கூடுதல் துப்பு. என்ன செய்கையைப் பார்த்தார்கள் என்று முதலில் கேளுங்கள்; என்ன பொருளாக ஊகித்தார்கள் என்று பிறகு கேளுங்கள். இது பயிற்சி; பாரம்பரிய ரகுகோ காட்சி அல்ல.",
+    "tanglishExplanation": "Tenugui-na flat-aa neinja cotton thuni. Japan government interview-la rakugo performer Katsura Fukuryu idha stage prop-aa use pannradha solraar. Oru extra action rendu guess-a pirikka help pannumaa nu paarunga. Madicha thuniya kaadhula vechaa phone-la kekkura maariyum kaadhu vali check panra maariyum theriyalaam. Fold-um position-um maathaama, satham illaama oru chinna reply solra maari vaaya asainga. Andha reply dhaan extra clue. Enna action paathaanga nu modhalla kelunga; enna object-nu guess pannaanga nu appuram kelunga. Idhu practice; traditional rakugo scene illa.",
     "historicalBackground": "Japan’s government feature documents contemporary rakugo performance using a tenugui. The Nikkei National Museum exhibition also shows the cloth as a designed object; these sources describe different uses of the same kind of cloth.",
     "whyItExists": "This exercise shows how a simple prop can suggest more than one object without changing costumes or equipment.",
     "realLifePractice": "Before explaining either scene, ask a partner to name the object and point to the clue they noticed.",
@@ -787,8 +787,8 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "Ask what each gesture suggested. If the viewer did not guess, change one cue and try again."
     ],
     "twoMinuteExercise": {
-      "title": "What changed?",
-      "instruction": "Show the two poses silently. Which changed: (A) the actual material, (B) the way you held and looked at it? Answer: B. Ask a partner which visible cue supported their guess."
+      "title": "Same pose, one extra clue",
+      "instruction": "Use two willing viewers separately if possible. Show only the ear pose to A; show the same pose plus a silently mouthed reply to B. Ask each: ‘What action did you see?’ then ‘What object did it suggest?’ Example: A says ‘cloth at ear, maybe earache’; B says ‘cloth at ear and a reply, maybe phone.’ The reply may have helped, but two viewers can differ for other reasons. With one viewer, record the first guess before adding the cue; the first scene may influence the second. Don’t reveal either answer before both guesses are recorded."
     },
     "challenges": {
       "daily": "Show a familiar action silently using one harmless household object.",
@@ -804,7 +804,7 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "What did your partner actually see, and what did they infer?",
       "What single cue would you change if the note was mistaken for a mirror?"
     ],
-    "memoryTechnique": "Same cloth, new cue, new guess.",
+    "memoryTechnique": "Same prop. Add one cue. Separate what they saw from what they guessed.",
     "recommendedResources": [
       {
         "type": "Article",
@@ -814,11 +814,11 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     ],
     "citations": [
       {
-        "title": "Highlighting Japan, June 2024 issue",
+        "title": "What the Kimono and Japanese Accessories Mean to Me",
         "author": "Government of Japan",
         "year": "2024",
-        "note": "Page 30 describes Katsura Fukuryu and the cloth as a rakugo prop.",
-        "url": "https://www.gov-online.go.jp/en/assets/HIGHLIGHTING%20Japan%20June%202024%20PDF.pdf#page=30"
+        "note": "First-person account by Katsura Fukuryu of the cotton cloth as a rakugo prop; the ear and reply comparison is a separate designed exercise.",
+        "url": "https://www.gov-online.go.jp/hlj/en/june_2024/june_2024-11.html"
       },
       {
         "title": "Tenugui hand towels",
