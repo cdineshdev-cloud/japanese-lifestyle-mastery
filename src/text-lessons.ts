@@ -839,5 +839,103 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "quickScript": [],
       "deepScript": []
     }
+  },
+  {
+    "id": "mizuhiki-read-a-gift-cord",
+    "category": "art",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Mizuhiki",
+    "kanji": "水引",
+    "pronunciation": "mi-zu-hi-ki",
+    "title": {
+      "en": "Mizuhiki: Read a gift cord without guessing the occasion",
+      "ta": "மிசுஹிகி: பரிசுக் கயிற்றைப் பார்த்து நிகழ்ச்சியை ஊகிக்காதீர்கள்",
+      "tanglish": "Mizuhiki: Gift cord-a paarthu occasion-a guess pannaadha"
+    },
+    "summary": {
+      "en": "Separate a visible knot or motif from what the occasion and sender’s note can tell you.",
+      "ta": "கண்ணுக்குத் தெரியும் முடிச்சையும், நிகழ்ச்சி அல்லது அனுப்பியவரின் குறிப்பு சொல்லும் தகவலையும் பிரித்துப் பாருங்கள்.",
+      "tanglish": "Mudichula theriyura clue-um, occasion illa sender note sollura detail-um thaniya paarunga."
+    },
+    "englishExplanation": "Mizuhiki are decorative cords made from twisted paper. On gift envelopes, a cord design can do more than hold things together: it can mark the presentation as special. A Japanese government interview with a craft practitioner describes crane designs associated with good fortune. If you see a crane-shaped cord on an unlabelled envelope, you can describe the design and mention that association. You cannot tell from the bird alone whether it was a wedding gift, a sample, or something else.",
+    "tamilExplanation": "மிசுஹிகி என்பது காகிதத்தைத் திரித்துச் செய்யும் அலங்காரக் கயிறு. பரிசு உறையில் இருக்கும் முடிச்சு வெறும் கட்டு மட்டுமல்ல; பரிசைச் சிறப்பாக வழங்கவும் உதவும். ஜப்பான் அரசின் கைவினைஞர் பேட்டியில் கொக்கு வடிவம் நல்வாழ்த்துடன் தொடர்புடையதாகக் கூறப்படுகிறது. பெயரில்லாத உறையில் கொக்கு வடிவத்தைப் பார்த்தால், அந்த வடிவத்தையும் அதன் தொடர்பையும் சொல்லலாம். அதைப் பார்த்து மட்டும் அது திருமணப் பரிசா, காட்சிக்கான மாதிரியா என்று சொல்ல முடியாது.",
+    "tanglishExplanation": "Mizuhiki-na paper-a twist panni senja decorative cord. Gift cover-la mudichu verum katta mattum illa; gift-a special-aa present pannavum use aagum. Japan government craft interview-la crane design-a good fortune-oda connect panraanga. Label illaadha cover-la crane therinjaa, shape-um andha association-um sollalaam. Aana idhu wedding gift-aa, display sample-aa nu shape mattum vechu mudivu panna mudiyaadhu.",
+    "historicalBackground": "Highlighting Japan documents paper-cord craft in Iida and interviews practitioners on ceremonial and decorative uses. The sources describe multiple accounts of early origins, not a settled origin date.",
+    "whyItExists": "A design can convey a conventional wish while a note or other context identifies the actual occasion.",
+    "realLifePractice": "Compare a sketched motif with and without an occasion label.",
+    "scienceAndPsychology": "Keep the design the same and change only the accompanying note. This exercise checks what the added context lets you conclude; it does not measure how everyone interprets a design.",
+    "mythVsReality": {
+      "myth": "Seeing the bird tells you what occasion the gift was for.",
+      "reality": "A documented motif can suggest an association. A label, reliable record, or sender confirms the occasion."
+    },
+    "practicalBenefits": [
+      "Describe visible features before interpreting them.",
+      "Avoid passing a convention off as certainty."
+    ],
+    "realLifeStory": "Fictional: Kavya sees two cards with the same crane sketch. One says ‘display sample’; the other names a celebration. The note, not the crane alone, changes her account.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Read the gift design",
+      "nodes": [
+        "Describe the visible design",
+        "Check a documented association",
+        "Verify the actual occasion"
+      ],
+      "caption": "Each step answers a different question."
+    },
+    "indianAdaptation": "Use pencil and scrap paper. Choose a familiar greeting-card design for a second round, without treating it as a Japanese custom.",
+    "stepByStep": [
+      "Draw a crane-like shape on two cards. Keep both sketches alike.",
+      "Show one unlabelled card and ask what a viewer can see or infer.",
+      "Add ‘display sample’ to one card and ‘wedding gift’ to the other, as fictional labels.",
+      "Ask which sentence changed because of the labels and which sentence stayed the same."
+    ],
+    "twoMinuteExercise": {
+      "title": "What does the crane prove?",
+      "instruction": "An unlabelled card shows a crane-shaped cord. Which is direct observation: A. the design resembles a crane; B. the gift was given at a wedding? Answer: A. To establish B, ask for a sender’s note or another reliable record."
+    },
+    "challenges": {
+      "daily": "Label one statement observation and another interpretation.",
+      "weekly": "Try the comparison with a second greeting design and a new viewer."
+    },
+    "commonMistakes": [
+      "Reading a specific ceremony from a motif alone.",
+      "Calling the classroom sketch authentic mizuhiki.",
+      "Presenting one origin account as settled."
+    ],
+    "limitations": "The materials activity is a drawing, not craft training or a guide to ceremonial etiquette.",
+    "reflectionQuestions": [
+      "What remained the same after adding the note?",
+      "What evidence would distinguish a shop sample from a gift?"
+    ],
+    "memoryTechnique": "See the shape. Check the meaning. Confirm the occasion.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Crane-Shaped Mizuhiki Add Feeling to Gifts",
+        "creator": "Highlighting Japan"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Crane-Shaped Mizuhiki Add Feeling to Gifts",
+        "author": "Government of Japan, Highlighting Japan",
+        "year": "2023",
+        "note": "Practitioner interview on materials and crane motifs.",
+        "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202312/202312_05_en.html"
+      },
+      {
+        "title": "Showing Thoughtfulness with Paper Cords",
+        "author": "Government of Japan, Highlighting Japan",
+        "year": "2020",
+        "note": "Interview and images from the Iida Mizuhiki Association.",
+        "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202003/202003_03_en.html"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
   }
 ];
