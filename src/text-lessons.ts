@@ -858,9 +858,9 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "ta": "கண்ணுக்குத் தெரியும் முடிச்சையும், நிகழ்ச்சி அல்லது அனுப்பியவரின் குறிப்பு சொல்லும் தகவலையும் பிரித்துப் பாருங்கள்.",
       "tanglish": "Mudichula theriyura clue-um, occasion illa sender note sollura detail-um thaniya paarunga."
     },
-    "englishExplanation": "Mizuhiki are decorative cords made from twisted paper. On gift envelopes, a cord design can do more than hold things together: it can mark the presentation as special. A Japanese government interview with a craft practitioner describes crane designs associated with good fortune. If you see a crane-shaped cord on an unlabelled envelope, you can describe the design and mention that association. You cannot tell from the bird alone whether it was a wedding gift, a sample, or something else.",
-    "tamilExplanation": "மிசுஹிகி என்பது காகிதத்தைத் திரித்துச் செய்யும் அலங்காரக் கயிறு. பரிசு உறையில் இருக்கும் முடிச்சு வெறும் கட்டு மட்டுமல்ல; பரிசைச் சிறப்பாக வழங்கவும் உதவும். ஜப்பான் அரசின் கைவினைஞர் பேட்டியில் கொக்கு வடிவம் நல்வாழ்த்துடன் தொடர்புடையதாகக் கூறப்படுகிறது. பெயரில்லாத உறையில் கொக்கு வடிவத்தைப் பார்த்தால், அந்த வடிவத்தையும் அதன் தொடர்பையும் சொல்லலாம். அதைப் பார்த்து மட்டும் அது திருமணப் பரிசா, காட்சிக்கான மாதிரியா என்று சொல்ல முடியாது.",
-    "tanglishExplanation": "Mizuhiki-na paper-a twist panni senja decorative cord. Gift cover-la mudichu verum katta mattum illa; gift-a special-aa present pannavum use aagum. Japan government craft interview-la crane design-a good fortune-oda connect panraanga. Label illaadha cover-la crane therinjaa, shape-um andha association-um sollalaam. Aana idhu wedding gift-aa, display sample-aa nu shape mattum vechu mudivu panna mudiyaadhu.",
+    "englishExplanation": "Mizuhiki are decorative paper cords. Read a gift in three passes: motif, knot and context. A crane can suggest good fortune; it does not tell you how the cord is tied. Web Japan describes the easy-to-undo bow as suitable for occasions one would welcome again, such as a birth celebration. The paper-goods maker Haibara gives wedding gifts as one use of the firm musubikiri knot, which expresses a wish not to repeat an occasion. These are documented conventions, not a way to identify the event from a photo. If the knot is hidden or the decoration is only printed, do not pretend you tested how it opens.",
+    "tamilExplanation": "மிசுஹிகி என்பது காகிதத்தால் செய்யப்பட்ட அலங்காரக் கயிறு. பரிசைப் பார்க்கும்போது மூன்றைப் பிரித்துக் கவனியுங்கள்: உருவம், முடிச்சு, நிகழ்வின் சூழல். கொக்கு நல்லதிர்ஷ்டத்தைக் குறிக்கலாம்; ஆனால் கயிறு எப்படி முடிச்சிடப்பட்டது என்பதை அது சொல்லாது. எளிதாக அவிழும் வில் வடிவ முடிச்சு, குழந்தைப் பிறப்பு போன்ற மீண்டும் வரவேற்கக்கூடிய நிகழ்வுகளுக்குப் பயன்படுத்தப்படுவதாக Web Japan விளக்குகிறது. அவ்வாறு மீண்டும் நிகழ வேண்டாம் என்ற விருப்பத்தைக் காட்டும் உறுதியான முசுபிகிரி முடிச்சுக்கு, திருமணப் பரிசை ஓர் எடுத்துக்காட்டாக Haibara குறிப்பிடுகிறது. இவை பதிவுசெய்யப்பட்ட வழக்கங்கள் மட்டுமே. முடிச்சு மறைந்திருந்தாலோ அலங்காரம் அச்சாக மட்டுமே இருந்தாலோ, படத்தை வைத்து அது எப்படி அவிழும் என்று சொல்ல முடியாது.",
+    "tanglishExplanation": "Mizuhiki-na paper-la senja decorative cord. Gift-a paakkumbodhu moonu vishayam thaniya paarunga: design, mudichu, occasion. Crane design good luck-a kurikkalaam; adhula irundhu mudichu eppadi pottanga-nu theriyadhu. Easy-aa avizhkkara bow knot-a, kuzhandhai pirappu maadhiri marubadiyum sandhoshamaa varaverkkara occasion-ku use pannuvaanga-nu Web Japan solradhu. Firm musubikiri knot-ku wedding gift oru example-nu paper-goods maker Haibara solraanga. Adhu andha event thirumba nadakka vendaam-ngara wish-a kaattum. Idhellaam documented custom; photo mattum paathu exact occasion-a solla mudiyaadhu. Mudichu marainjirundhaa illa design print mattum-na, eppadi avizhum-nu guess pannaadheenga.",
     "historicalBackground": "Highlighting Japan documents paper-cord craft in Iida and interviews practitioners on ceremonial and decorative uses. The sources describe multiple accounts of early origins, not a settled origin date.",
     "whyItExists": "A design can convey a conventional wish while a note or other context identifies the actual occasion.",
     "realLifePractice": "Compare a sketched motif with and without an occasion label.",
@@ -892,8 +892,8 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "Ask which sentence changed because of the labels and which sentence stayed the same."
     ],
     "twoMinuteExercise": {
-      "title": "What does the crane prove?",
-      "instruction": "An unlabelled card shows a crane-shaped cord. Which is direct observation: A. the design resembles a crane; B. the gift was given at a wedding? Answer: A. To establish B, ask for a sender’s note or another reliable record."
+      "title": "Same crane, two different envelopes",
+      "instruction": "Fictional cards: A has a crane, an easy-to-undo bow and a note saying ‘For your new baby.’ B shows a printed crane and no knot or note. For each, say what you see, what custom fits, and what is unknown. Worked answer: A’s bow fits the documented repeatable-celebration convention; its note names the actual occasion. B only shows a printed crane; neither a physical knot nor a wedding is established. Now remove A’s note: the convention still fits, but the exact event is unknown. குறிப்பு இல்லையெனில் நிகழ்வு உறுதியாகத் தெரியாது. Note illa-na exact occasion confirm aagaadhu."
     },
     "challenges": {
       "daily": "Label one statement observation and another interpretation.",
@@ -909,7 +909,7 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "What remained the same after adding the note?",
       "What evidence would distinguish a shop sample from a gift?"
     ],
-    "memoryTechnique": "See the shape. Check the meaning. Confirm the occasion.",
+    "memoryTechnique": "Motif tells you what you see. Knot suggests a convention. Context can identify the event.",
     "recommendedResources": [
       {
         "type": "Article",
@@ -931,6 +931,20 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
         "year": "2020",
         "note": "Interview and images from the Iida Mizuhiki Association.",
         "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202003/202003_03_en.html"
+      },
+      {
+        "title": "Mizuhiki: A Beautiful Craft that Includes a Wish with Your Gift",
+        "author": "Web Japan",
+        "year": "n.d.",
+        "note": "The gift photo caption and tying section distinguish a bow used for repeatable celebrations and a firm ceremonial knot.",
+        "url": "https://web-japan.org/trends/11_fashion/fas180104.html"
+      },
+      {
+        "title": "Kinpu: Yuihodoke and Hanamusubi",
+        "author": "Haibara Online Museum",
+        "year": "n.d.",
+        "note": "Paper-goods maker’s account gives documented uses of the two knot forms; not evidence of universal observance.",
+        "url": "https://museum.haibara.co.jp/en/products/kinpu/kinpu-kinpu/kinpu"
       }
     ],
     "tamilAudio": {
