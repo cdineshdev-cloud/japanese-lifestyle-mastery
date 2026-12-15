@@ -1061,5 +1061,109 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "quickScript": [],
       "deepScript": []
     }
+  },
+  {
+    "id": "toriniwa-route-and-work",
+    "category": "art",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Tōriniwa",
+    "kanji": "通り庭",
+    "pronunciation": "toh-ri-ni-wa",
+    "title": {
+      "en": "Tōriniwa: A passage that also does work",
+      "ta": "தோரினிவா: நடப்பதற்கும் வேலை செய்வதற்குமான பாதை",
+      "tanglish": "Tōriniwa: Nadakkavum velai seiyavum oru passage"
+    },
+    "summary": {
+      "en": "Use a floor plan to tell what connects the front to the back and where work happens along the way.",
+      "ta": "முன்பகுதியையும் பின்பகுதியையும் இணைக்கும் பாதையையும், அதன் வழியில் வேலை நடக்கும் இடத்தையும் வரைபடத்தில் கண்டுபிடியுங்கள்.",
+      "tanglish": "Front-um back-um edhu connect pannudhu, vazhiyila endha idathula velai nadakkudhu-nu plan-la paarunga."
+    },
+    "englishExplanation": "Start at the street entrance of a traditional Kyoto townhouse. In the layout described by Kyoto City, a long earthen-floor strip runs toward the back. That strip is the tōriniwa. The city describes work or meeting visitors at the front and cooking farther along. So read two things separately: the route people take and the work that happens alongside it. The city guide describes a small courtyard between rooms under a separate entry. A photo of a garden alone cannot tell you where the passage runs.",
+    "tamilExplanation": "கியோட்டோவின் பாரம்பரிய நகர வீட்டைத் தெரு வாசலிலிருந்து பாருங்கள். கியோட்டோ நகரம் விளக்கும் அமைப்பில், நீளமான மண் தரைப் பாதை வீட்டின் பின்பகுதி வரை செல்கிறது. அதுதான் தோரினிவா. முன்பகுதியில் வேலை செய்வதும் விருந்தினரைச் சந்திப்பதும், உள்ளே தள்ளிச் சமையல் செய்வதும் அந்த விளக்கத்தில் இடம்பெறுகின்றன. மக்கள் செல்லும் பாதையையும் பாதையின் ஓரத்தில் நடக்கும் வேலையையும் தனித்தனியாகக் குறியுங்கள். அறைகளுக்கு இடையிலுள்ள சிறிய முற்றத்தை நகர வழிகாட்டி தனியாக விளக்குகிறது. தோட்டத்தின் படம் மட்டும் பாதை எங்கு செல்கிறது என்று சொல்லாது.",
+    "tanglishExplanation": "Kyoto townhouse-a street entrance-lendhu paarunga. Kyoto City kaattura layout-la, mann tharai irukkura neelamaana passage veettoda pin pakkam varaikkum pogudhu. Adhudhaan tōriniwa. Front-la velai seiradhu illa visitors-a meet panradhu; konjam ulle cooking area. Rendu vishayatha thanithaniya paarunga: makkal pora vazhi, andha vazhi pakkathula nadakkura velai. Rooms naduvula irukkura small courtyard-a city guide thaniya kaattudhu. Garden photo mattum paathu passage enga pogudhunu solla mudiyadhu.",
+    "historicalBackground": "Kyoto City’s heritage guide describes several varieties of townhouse; it does not claim one universal plan. The Saga Toriimoto Town Preservation Center occupies a restored Meiji-period townhouse. Its museum listing documents a front-to-rear passage and a kitchen area with a hearth and well.",
+    "whyItExists": "A strip running into a deep house connects areas that serve different purposes. The documented Kyoto example shows how the same passage can support both movement and work.",
+    "realLifePractice": "On paper, label where you walk and where you stop to do a task. Use different symbols so a work point is not mistaken for the route itself.",
+    "scienceAndPsychology": "Floor plans describe possible movement, not people’s observed behavior. A blocked route on a sketch illustrates a layout constraint; it does not measure how people actually moved or worked in historic houses.",
+    "mythVsReality": {
+      "myth": "If the name contains niwa, it must mean a planted garden.",
+      "reality": "Here the documented feature is a ground-level passage. Check the plan and function, not just one part of the name."
+    },
+    "practicalBenefits": [
+      "Distinguish a continuous route from a nearby room or courtyard.",
+      "Explain how a passage can support work without calling the whole strip a kitchen."
+    ],
+    "realLifeStory": "Fictional: Kavya has a picture of a stove and labels the whole area Kitchen. A wider plan shows a line from entrance to rear. She keeps the stove marker but adds a movement arrow. The stove still tells her where cooking happened; the arrow answers a different question.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Trace the passage before naming it",
+      "nodes": [
+        "Street entrance",
+        "Front work area",
+        "Cooking point along the passage",
+        "Rear of house"
+      ],
+      "caption": "One schematic route based on the Kyoto guide, not a measured floor plan."
+    },
+    "indianAdaptation": "Sketch your home from the front door to the back of the main room. Mark one activity point next to that route. Keep existing exits and walking paths clear; do not move items into the passage.",
+    "stepByStep": [
+      "Draw Front and Rear. Join them with an unbroken line.",
+      "Place a dot for cooking beside the line and a separate box for a courtyard.",
+      "Erase the cooking dot only. Explain why the movement line still exists.",
+      "Now cut the line on the drawing. Say which evidence changed: the route, not the location of the former cooking point."
+    ],
+    "twoMinuteExercise": {
+      "title": "The stove is gone. Is the route gone too?",
+      "instruction": "The plan still shows a continuous ground-floor strip from the entrance to the rear after the stove marker is removed. Can you still identify the passage? Answer: yes, its endpoints and continuity are still marked. What changed is the evidence for a cooking activity, not the route itself."
+    },
+    "challenges": {
+      "daily": "Mark one walk-through point and one stop-and-work point in a familiar room sketch.",
+      "weekly": "Return to the two official sources. Identify one feature of the preserved house and one statement about the broader townhouse pattern. Explain why the two are not interchangeable."
+    },
+    "commonMistakes": [
+      "Calling a planted courtyard the tōriniwa without checking the route.",
+      "Calling the entire passage a kitchen because a hearth sits nearby.",
+      "Assuming the preserved house represents every Japanese home."
+    ],
+    "limitations": "The lesson interprets two public Kyoto heritage records. The sketches do not establish exact historic dimensions, traffic, ventilation, or modern building requirements.",
+    "reflectionQuestions": [
+      "Which evidence shows the route, and which evidence shows cooking?",
+      "Could a photo show a hearth but leave the route unknown? Why?"
+    ],
+    "memoryTechnique": "Line for travel. Dot for work.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Kyoto Machiya and Living Culture",
+        "creator": "Kyoto City"
+      },
+      {
+        "type": "Article",
+        "title": "Kyoto City Saga Toriimoto Town Preservation Center",
+        "creator": "Kyoto Museums Association"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Kyo-machiya and Its Living Culture (Japanese)",
+        "author": "Kyoto City",
+        "year": "Undated",
+        "note": "The 通り庭 and 坪庭・奥庭 sections distinguish passage, front work and cooking from the courtyards.",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/kyotoisan/nintei-theme/kyoumachiya.html"
+      },
+      {
+        "title": "Kyoto City Saga Toriimoto Town Preservation Center",
+        "author": "Kyoto Museums Association",
+        "year": "Undated",
+        "note": "Documents a restored Meiji house with a front-to-rear passage, hearth and well.",
+        "url": "https://kyoto-museums.city.kyoto.lg.jp/en/museum/608/"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
   }
 ];
