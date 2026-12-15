@@ -734,5 +734,110 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "quickScript": [],
       "deepScript": []
     }
+  },
+  {
+    "id": "tenugui-one-cloth-two-scenes",
+    "category": "art",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Tenugui",
+    "kanji": "手拭い",
+    "pronunciation": "te-nu-gu-i",
+    "title": {
+      "en": "Tenugui: Make one cloth read as two objects",
+      "ta": "தெனுகுய்: ஒரே துணியை இரண்டு பொருளாகக் காட்டுங்கள்",
+      "tanglish": "Tenugui: Ore thuniya rendu porula kaattunga"
+    },
+    "summary": {
+      "en": "See how a cloth works as a stage prop, then test which gesture makes a pretend object recognizable.",
+      "ta": "ஒரு துணி மேடைப் பொருளாக எப்படிப் பயன்படுகிறது என்பதைப் பாருங்கள். எந்தச் செய்கை கற்பனைப் பொருளைப் புரிய வைக்கிறது என்று சோதியுங்கள்.",
+      "tanglish": "Oru thuni stage prop-aa epdi use aagudhu-nu paarunga. Endha gesture paathaa pretend object puriyudhu-nu test pannunga."
+    },
+    "englishExplanation": "A tenugui is a flat-woven cotton cloth commonly sold in Japan as a towel. In a government feature, rakugo performer Katsura Fukuryu describes using it as a stage prop. In this independent exercise, fold the same cloth into a narrow strip for both scenes. Lift it to your ear for a pretend phone, or hold it below your eyes and scan from side to side for a pretend note. These are classroom examples, not claims about traditional routines. The cloth is unchanged; the position and movement help the audience infer the object.",
+    "tamilExplanation": "தெனுகுய் என்பது ஜப்பானில் துண்டாக விற்கப்படும் தட்டையான பருத்தித் துணி. ஜப்பான் அரசின் கட்டுரையில் ரகுகோ கலைஞர் கட்சுரா ஃபுகுர்யூ இதை மேடைப் பொருளாகப் பயன்படுத்துவதாகச் சொல்கிறார். இந்தப் பயிற்சியில் ஒரே துணியை இரு காட்சிகளிலும் ஒரே அளவில் மடிக்கவும். காதருகே வைத்தால் தொலைபேசி போலவும், கண்களுக்குக் கீழே வைத்துப் பார்வையை இடமிருந்து வலமாக நகர்த்தினால் குறிப்பைப் படிப்பது போலவும் காட்டலாம். இவை பயிற்சிக்கான உதாரணங்கள். துணி மாறவில்லை; அதை எங்கு வைக்கிறோம், எப்படி அசைக்கிறோம் என்பதுதான் பார்ப்பவருக்குத் துப்பு.",
+    "tanglishExplanation": "Tenugui-na Japan-la towel-aa vikkira flat-woven cotton thuni. Japan government article-la rakugo performer Katsura Fukuryu idha stage prop-aa use pannradha solraar. Nam practice-la ore thuniya rendu scene-kum ore maari fold pannunga. Kaadhu pakkam vechaa pretend phone; kannukku keezha vechu paarvaiya pakkathula nagarthinaa note padikkira maari. Idhu practice example, traditional routine-nu sollala. Thuni maarala; position-um movement-um audience-ku clue kudukkudhu.",
+    "historicalBackground": "Japan’s government feature documents contemporary rakugo performance using a tenugui. The Nikkei National Museum exhibition also shows the cloth as a designed object; these sources describe different uses of the same kind of cloth.",
+    "whyItExists": "This exercise shows how a simple prop can suggest more than one object without changing costumes or equipment.",
+    "realLifePractice": "Before explaining either scene, ask a partner to name the object and point to the clue they noticed.",
+    "scienceAndPsychology": "This small observation checks whether a particular partner recognized your gesture. It does not establish a universal gesture or measure learning gains.",
+    "mythVsReality": {
+      "myth": "The prop must look exactly like the object for the audience to understand.",
+      "reality": "A recognizable action can suggest an object, but a viewer can misread the gesture. Ask what clue they used."
+    },
+    "practicalBenefits": [
+      "Distinguish a prop from the object it represents.",
+      "Use audience feedback to clarify a silent demonstration."
+    ],
+    "realLifeStory": "Fictional scene: Mira holds a folded cloth still. Her friend sees only a cloth. Mira lifts it to her ear; her friend guesses phone and identifies the pose as the clue.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "One cloth, two interpretations",
+      "nodes": [
+        "Keep the cloth and fold the same",
+        "Change the gesture",
+        "Ask the viewer what they inferred"
+      ],
+      "caption": "The audience observes the cloth and movement; the pretend object is an inference."
+    },
+    "indianAdaptation": "Use a clean handkerchief or cotton towel you already own. Try the activity with Tamil or English explanations after the silent round.",
+    "stepByStep": [
+      "Fold a clean cloth into a narrow strip. Keep the fold the same throughout.",
+      "Silently hold it beside your ear and wait for a guess.",
+      "Without refolding, hold it below your eyes and move your gaze as if reading.",
+      "Ask what each gesture suggested. If the viewer did not guess, change one cue and try again."
+    ],
+    "twoMinuteExercise": {
+      "title": "What changed?",
+      "instruction": "Show the two poses silently. Which changed: (A) the actual material, (B) the way you held and looked at it? Answer: B. Ask a partner which visible cue supported their guess."
+    },
+    "challenges": {
+      "daily": "Show a familiar action silently using one harmless household object.",
+      "weekly": "Try one scene with a new viewer and update the gesture rather than telling them the answer first."
+    },
+    "commonMistakes": [
+      "Changing both cloth and gesture before comparing scenes.",
+      "Counting a guess made after you told the answer.",
+      "Presenting classroom examples as traditional rakugo routines."
+    ],
+    "limitations": "The activity is not a lesson in traditional rakugo repertoire. Gesture interpretation varies by viewer and context.",
+    "reflectionQuestions": [
+      "What did your partner actually see, and what did they infer?",
+      "What single cue would you change if the note was mistaken for a mirror?"
+    ],
+    "memoryTechnique": "Same cloth, new cue, new guess.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Tenugui in rakugo",
+        "creator": "Highlighting Japan, Government of Japan"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Highlighting Japan, June 2024 issue",
+        "author": "Government of Japan",
+        "year": "2024",
+        "note": "Page 30 describes Katsura Fukuryu and the cloth as a rakugo prop.",
+        "url": "https://www.gov-online.go.jp/en/assets/HIGHLIGHTING%20Japan%20June%202024%20PDF.pdf#page=30"
+      },
+      {
+        "title": "Tenugui hand towels",
+        "author": "Japan National Tourism Organization",
+        "year": "n.d.",
+        "note": "Describes the flat-woven cotton cloth.",
+        "url": "https://www.japan.travel/en/japan-magazine/2007_tenugui/"
+      },
+      {
+        "title": "Tenugui exhibition",
+        "author": "Nikkei National Museum & Cultural Centre",
+        "year": "n.d.",
+        "note": "Documents cloth designs and the exhibition, co-presented by The Japan Foundation.",
+        "url": "https://centre.nikkeiplace.org/exhibits/tenugui/"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
   }
 ];
