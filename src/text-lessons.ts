@@ -1270,5 +1270,109 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "quickScript": [],
       "deepScript": []
     }
+  },
+  {
+    "id": "jichikai-read-a-neighborhood-notice",
+    "category": "skills",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Jichikai",
+    "kanji": "自治会",
+    "pronunciation": "jee-chee-kai",
+    "title": {
+      "en": "Jichikai: Read a neighborhood notice",
+      "ta": "ஜிச்சிகை: குடியிருப்புப் பகுதி அறிவிப்பைப் படிப்பது",
+      "tanglish": "Jichikai: Area notice-a padikka kathukkonga"
+    },
+    "summary": {
+      "en": "Separate who organizes a local activity, who can take part, and what the notice leaves unstated.",
+      "ta": "ஒரு உள்ளூர் நிகழ்வை நடத்துவது யார், யார் பங்கேற்கலாம், அறிவிப்பில் எது குறிப்பிடப்படவில்லை என்று பிரித்துப் பாருங்கள்.",
+      "tanglish": "Activity-a yaar nadathuraanga, yaar kalandhukkalaam, notice-la enna sollala-nu thaniya paarunga."
+    },
+    "englishExplanation": "Jichikai is a term used for a neighborhood association. Kobe’s Nada Ward gives examples of local groups maintaining shared spaces, holding disaster drills and organizing social events. A notice can show who is organizing one activity without telling you who may join the association or whether residents must attend. Read the organizer, audience and requested action as separate clues. If the audience is missing, mark it as unknown.",
+    "tamilExplanation": "ஜிச்சிகை என்பது குடியிருப்புப் பகுதி சங்கத்தைக் குறிக்கும் ஒரு சொல். கோபே நகரின் நாடா வார்டு, பொதுப் பகுதிகளைப் பராமரித்தல், பேரிடர் ஒத்திகை, சமூக நிகழ்ச்சிகள் ஆகியவற்றை உதாரணமாகத் தருகிறது. ஒரு நிகழ்ச்சியை யார் நடத்துகிறார்கள் என்று அறிவிப்பில் இருந்தாலும், சங்கத்தில் யார் சேரலாம் அல்லது நிகழ்ச்சியில் பங்கேற்பது கட்டாயமா என்று அதிலிருந்து மட்டும் தெரியாது. நடத்துபவர், அழைக்கப்படுபவர், செய்ய வேண்டிய செயல் ஆகியவற்றைத் தனித்தனியாகக் குறியுங்கள்.",
+    "tanglishExplanation": "Jichikai-na oru neighborhood association. Kobe-oda Nada Ward, shared space maintenance, disaster drill, social event maadhiri examples kudukkudhu. Oru event-a yaar nadathuraangannu notice-la irundhaalum, association-la yaar seralaam illa event compulsory-aa-nu adhai mattum vechu solla mudiyaadhu. Organizer, audience, requested action moonaiyum thanithaniya paarunga.",
+    "historicalBackground": "This lesson uses present-day local guidance from Kobe. It does not establish a national timeline or a single origin.",
+    "whyItExists": "Kobe’s handbook describes neighborhood associations as one way for residents to discuss local concerns and coordinate practical responses.",
+    "realLifePractice": "On a sample notice, underline the organizer, circle the stated audience and box the requested action. Use a question mark for missing information.",
+    "scienceAndPsychology": "The worksheet separates literal notice wording from inference. It does not claim that association membership improves well-being.",
+    "mythVsReality": {
+      "myth": "If an association runs an event, everyone in the area must participate.",
+      "reality": "The organizer’s name alone does not tell you who is invited or what is required."
+    },
+    "practicalBenefits": [
+      "Avoid mistaking an organizer for a rule-maker.",
+      "Identify one concrete question to ask before acting."
+    ],
+    "realLifeStory": "Fictional: Meena sees a cleaning notice with the association name. She checks the recipient line before deciding whether it is an open invitation. It names members only; she does not infer a rule for other residents.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Read three lines",
+      "nodes": [
+        "Organizer: who is running it?",
+        "Audience: whom does this notice address?",
+        "Action: what does it ask them to do?",
+        "Gap: what needs confirmation?"
+      ],
+      "caption": "One clue cannot stand in for another."
+    },
+    "indianAdaptation": "Try the same worksheet on an apartment meeting notice or street clean-up flyer in Tamil Nadu. Compare the wording, not the legal status of the groups.",
+    "stepByStep": [
+      "Underline the organizer.",
+      "Circle any stated audience.",
+      "Box the exact requested action.",
+      "Write one question the text cannot answer."
+    ],
+    "twoMinuteExercise": {
+      "title": "Same organizer, different audience",
+      "instruction": "Fictional notices both name the Pine Lane Association. A says “All neighbors welcome to help with the cleanup.” B says “Members: please bring gloves to the cleanup.” A explicitly welcomes neighbors; B addresses members. B alone does not say whether non-members are barred. Ask the organizer if you want to join B."
+    },
+    "challenges": {
+      "daily": "Read one public notice and mark one unstated detail.",
+      "weekly": "Compare two sample activity notices with the same organizer. Explain one difference using their actual audience wording."
+    },
+    "commonMistakes": [
+      "Treating the group name as proof of mandatory attendance.",
+      "Reading a message addressed to members as a ban on everyone else.",
+      "Applying one Kobe example to every area in Japan."
+    ],
+    "limitations": "Rules, organizations and invitations vary by area and event. This is a notice-reading exercise, not legal advice or a report on any real invitation.",
+    "reflectionQuestions": [
+      "Which words directly identify the audience?",
+      "What would you need to know before assuming attendance is required?"
+    ],
+    "memoryTechnique": "Who runs it? Who is addressed? What is asked?",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Neighborhood associations and management groups",
+        "creator": "Kobe City, Nada Ward"
+      },
+      {
+        "type": "Article",
+        "title": "Neighborhood association handbook",
+        "creator": "Kobe City"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Neighborhood associations and management groups (Japanese)",
+        "author": "Kobe City, Nada Ward",
+        "year": "2026",
+        "note": "Lists examples of activities in the ward.",
+        "url": "https://www.city.kobe.lg.jp/c63604/kuyakusho/nadaku/chiiki/jichikai.html"
+      },
+      {
+        "title": "Neighborhood association handbook, p. 5 (Japanese)",
+        "author": "Kobe City",
+        "year": "2024",
+        "note": "Describes associations and the local concerns they can address.",
+        "url": "https://www.city.kobe.lg.jp/documents/1408/jichikaihandbook-main202403.pdf#page=5"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
   }
 ];
