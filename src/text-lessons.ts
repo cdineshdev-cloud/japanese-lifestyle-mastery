@@ -971,13 +971,13 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "ta": "காட்சிக்கான மாடத்தையும் பொருள் வைக்கும் இடத்தையும் வேறுபடுத்துங்கள். இடத்தை மாற்றினால் பார்ப்பவர் எதைக் கவனிக்கிறார் என்று சோதியுங்கள்.",
       "tanglish": "Display alcove-um storage space-um eppadi vera nu paarunga. Idatha maathinaa viewer edha gavanikkiraanga nu test pannunga."
     },
-    "englishExplanation": "A tokonoma is a display alcove: a recessed part of the room set aside for things to look at, not simply a place to put things away. The Met’s reconstructed shōin room has a large tokonoma for displaying art. MoMA’s 1954 exhibition plan labels the alcove and adjoining shelves separately. The shape is a clue, but the documented purpose is what distinguishes the display from storage. At home, you can try the idea without building an alcove: choose one meaningful object and give it a clear spot while keeping everyday supplies elsewhere.",
-    "tamilExplanation": "தொகொனொமா என்பது அறைச் சுவருக்குள் சற்றே உள்ளடங்கிய காட்சி மாடம். பொருள்களைச் சேமிப்பதற்காக அல்ல; பார்த்து ரசிப்பதற்காக ஒதுக்கப்பட்ட இடம். மெட்ரோபாலிட்டன் அருங்காட்சியகத்தின் ஷோயின் அறை மறுவடிவத்தில் கலைப்பொருட்களுக்குப் பெரிய காட்சி மாடம் உள்ளது. நவீனக் கலை அருங்காட்சியகத்தின் 1954 வரைபடத்தில் மாடமும் அருகிலுள்ள அலமாரியும் தனித்தனியாகக் குறிக்கப்பட்டுள்ளன. வடிவம் ஒரு குறிப்பு; எதற்குப் பயன்படுத்துகிறார்கள் என்பதே முக்கிய வேறுபாடு. வீட்டில் கட்டுமானம் எதுவும் வேண்டாம். உங்களுக்கு அர்த்தமுள்ள ஒரு பொருளுக்குத் தனி இடம் கொடுத்து, அன்றாடப் பொருள்களை வேறு இடத்தில் வைக்கலாம்.",
-    "tanglishExplanation": "Tokonoma-na room wall-kulla konjam ulle irukkura display alcove. Saamaana store panra idam mattum illa; paarthu rasikka othukkuna idam. The Met oda recreated shōin room-la art kaatta periya tokonoma irukku. MoMA oda 1954 plan-la alcove-um pakkathula irukkura shelves-um separate-aa label pannirukkaanga. Shape oru clue; edhukku use panraanga-ngaradhudhaan main difference. Veetla alcove katta vendaam. Unakku meaning irukkura oru porulukku clear-aa oru idam koduthu, daily-use items-a vera idathula vechu paaru.",
+    "englishExplanation": "A tokonoma is a display alcove: a recessed part of the room set aside for things to look at, not simply a place to put things away. The Met’s reconstructed shōin room has a large tokonoma for displaying art. MoMA’s 1954 exhibition plan labels the alcove and adjoining shelves separately. The shape is a clue, but the documented purpose is what distinguishes the display from storage. At home, you can try the idea without building an alcove: choose one meaningful object and give it a clear spot while keeping everyday supplies elsewhere. To see whether spacing changes the first thing someone notices, keep the postcard in the same spot in two drawings. Move only the keys and receipts farther away in the second drawing. The museum explains why the alcove was used to display art; your test asks a smaller question about these two layouts.",
+    "tamilExplanation": "தொகொனொமா என்பது அறைச் சுவருக்குள் சற்றே உள்ளடங்கிய காட்சி மாடம். பொருள்களைச் சேமிப்பதற்காக அல்ல; பார்த்து ரசிப்பதற்காக ஒதுக்கப்பட்ட இடம். மெட்ரோபாலிட்டன் அருங்காட்சியகத்தின் ஷோயின் அறை மறுவடிவத்தில் கலைப்பொருட்களுக்குப் பெரிய காட்சி மாடம் உள்ளது. நவீனக் கலை அருங்காட்சியகத்தின் 1954 வரைபடத்தில் மாடமும் அருகிலுள்ள அலமாரியும் தனித்தனியாகக் குறிக்கப்பட்டுள்ளன. வடிவம் ஒரு குறிப்பு; எதற்குப் பயன்படுத்துகிறார்கள் என்பதே முக்கிய வேறுபாடு. வீட்டில் கட்டுமானம் எதுவும் வேண்டாம். உங்களுக்கு அர்த்தமுள்ள ஒரு பொருளுக்குத் தனி இடம் கொடுத்து, அன்றாடப் பொருள்களை வேறு இடத்தில் வைக்கலாம். இடைவெளி கவனத்தை மாற்றுகிறதா என்று பார்க்க, இரு படங்களிலும் அஞ்சல் அட்டையை அதே இடத்தில் வையுங்க. இரண்டாவது படத்தில் சாவிகளையும் ரசீதுகளையும் மட்டும் தள்ளி வையுங்க. அருங்காட்சியகம் அந்த இடத்தின் பயன்பாட்டை விளக்குகிறது; நம் பயிற்சி இந்த இரண்டு அமைப்புகளை மட்டும் ஒப்பிடுகிறது.",
+    "tanglishExplanation": "Tokonoma-na room wall-kulla konjam ulle irukkura display alcove. Saamaana store panra idam mattum illa; paarthu rasikka othukkuna idam. The Met oda recreated shōin room-la art kaatta periya tokonoma irukku. MoMA oda 1954 plan-la alcove-um pakkathula irukkura shelves-um separate-aa label pannirukkaanga. Shape oru clue; edhukku use panraanga-ngaradhudhaan main difference. Veetla alcove katta vendaam. Unakku meaning irukkura oru porulukku clear-aa oru idam koduthu, daily-use items-a vera idathula vechu paaru. Gap first notice panra item-ai maathudha nu paakka, rendu drawings-layum postcard-ai adhe spot-la vaiyunga. Second drawing-la keys-um receipts-um mattum thalli vaiyunga. Museum andha alcove edhukkunu solludhu; namma test indha rendu layouts-ai mattum compare pannudhu.",
     "historicalBackground": "The Met’s room was built in 1989, modeled on the main room of a guest residence built in 1600 near Lake Biwa. The museum describes the display alcove becoming an important feature of formal rooms. This is evidence about a building tradition, not a survey of present-day homes.",
     "whyItExists": "A dedicated display zone makes the selected objects part of how the room is presented, not just how it is furnished.",
     "realLifePractice": "Use two quick room sketches with the same objects to compare a mixed shelf with a separately placed display item.",
-    "scienceAndPsychology": "Ask what one viewer noticed first, then ask for a reason. A single observation does not show that spacing improves everyone’s attention. Showing the drawings in reverse order to a second viewer can reveal an order effect, not rule it out.",
+    "scienceAndPsychology": "This is an informal comparison. Keep the postcard position, the drawing size, and the question the same. Reverse the drawing order with a second viewer if possible. A different first answer is a clue to investigate, not proof that spacing alone caused it.",
     "mythVsReality": {
       "myth": "Any recessed shelf is a tokonoma.",
       "reality": "A recess is a shape. The tokonoma in the documented examples is a display alcove with a specific role in the room."
@@ -999,14 +999,14 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     },
     "indianAdaptation": "Clear a safe corner of a shelf and display a postcard or paper drawing. Keep it reversible and call it a display spot, not a tokonoma. A sketch works if shelf space is scarce.",
     "stepByStep": [
-      "Draw two identical shelving areas. In each drawing include one postcard, two keys and two receipts.",
-      "In A, group all five objects. In B, keep the keys and receipts together but give the postcard a separate spot. Keep the objects the same.",
-      "Predict what a viewer will describe first and ask them, without telling them your prediction.",
-      "Record what they actually said. If their first object differs from your prediction, note an alternate explanation instead of changing the result."
+      "Draw one postcard at the same location and size on two identical shelf sketches.",
+      "In A, put two keys and two receipts close to the postcard. In B, move those same four items farther away without adding or removing anything.",
+      "Show one drawing at a time and ask the same question: What did you notice first? With another viewer, reverse the presentation order.",
+      "Write down the first answers. Separate what you observed from why you think it happened."
     ],
     "twoMinuteExercise": {
-      "title": "Display or storage?",
-      "instruction": "A museum plan labels a recess as an alcove for displaying art and a nearby shelf as storage. Which feature is the display alcove, and what evidence supports that? Answer: the recess identified for displaying art; the plan gives its purpose. A photo of a recess with no label would be only a clue."
+      "title": "Same postcard, different neighbors",
+      "instruction": "Draw the same postcard at the same spot twice. Place keys and receipts close in A and farther away in B. Ask what someone noticed first in each. Worked example: if they name the postcard both times, this comparison shows no change in their first answer; it does not prove spacing never matters."
     },
     "challenges": {
       "daily": "Choose one place in your room and label its intended purpose: display, storage or both.",
@@ -1017,7 +1017,7 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "Assuming all Japanese homes have one.",
       "Claiming your two sketches prove a general law of attention."
     ],
-    "limitations": "The activity applies a spatial idea. It is not an instruction in Japanese architecture, tea ceremony etiquette, or a claim about a universal Japanese preference.",
+    "limitations": "This is an informal paper comparison, not a test of Japanese preferences or a reconstruction. Moving objects also changes their position in the drawing, so do not assign a result to empty space alone.",
     "reflectionQuestions": [
       "What did you change between the drawings, and what stayed the same?",
       "If the recess is empty, what other evidence could tell you what it was designed for?"
