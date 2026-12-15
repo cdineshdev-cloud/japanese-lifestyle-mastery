@@ -321,12 +321,12 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "ta": "அறையின் ஓரத்தை வரைந்து, மூடப்பட்ட ஓரநடை வெளிக்குச் செல்லும் பாதையை எப்படி மாற்றுகிறது என்று பாருங்க.",
       "tanglish": "Room edge-a draw panni, covered passage outside pora route-a eppadi maathudhunu trace pannunga."
     },
-    "englishExplanation": "An engawa can be a veranda or passage running beside a traditional Japanese room. The key is its relationship to the room and outside; timber alone doesn't identify it. In an example with a sliding screen and eaves, trace the route in order: room, screen opening, covered edge strip, then open yard. Close the screen and the edge strip can still exist, even though access from the room changes. Ma is a broader idea about intervals or spaces; here, engawa names a physical element of the layout.",
-    "tamilExplanation": "எங்காவா என்பது சில பாரம்பரிய ஜப்பானிய அறைகளின் ஓரத்தில் செல்லும் வராண்டா அல்லது நடைப்பகுதி. மரம் இருப்பதை மட்டும் பார்த்து அடையாளம் காண முடியாது; அது அறைக்கும் வெளிக்கும் எப்படி இணைகிறது என்று பாருங்க. உதாரணத்தில் அறை, நகரும் திரையின் திறப்பு, கூரை நீட்சியின் கீழுள்ள ஓரநடை, திறந்த முற்றம் என்ற வரிசையில் பாதையைப் பின்தொடருங்கள். திரையை மூடினால் அறையிலிருந்து செல்லும் வழி மாறும்; ஓரநடை மறையாது. Ma என்பது இடைவெளியைப் பற்றிய பரந்த கருத்து; எங்காவா இங்கே ஒரு கட்டிடப் பகுதி.",
-    "tanglishExplanation": "Engawa-na sila traditional Japanese rooms oda edge-la odra veranda illa passage. Wood irundhaa mattum prove aagala; room-um outside-um eppadi connect aagudhunu paarunga. Sample plan-la room → sliding screen opening → eaves keezha covered edge strip → open yard. Screen close panninaa room-lendhu access maarum; strip appadiye irukkum. Ma broader interval idea; engawa inga oru physical layout part.",
+    "englishExplanation": "An engawa is a passage or veranda along the edge of a room. Read the layout before naming it: follow the room, sliding screen, narrow passage and open yard in that order. Now close the screen in the drawing. The direct route from the room is blocked, but the passage does not disappear. A close-up of wooden boards is not enough: ask for a wider view that shows whether the strip adjoins the room.",
+    "tamilExplanation": "எங்காவா என்பது அறையின் ஓரத்தில் செல்லும் வராண்டா அல்லது நடைப்பகுதி. முதலில் அமைப்பைப் பாருங்க: அறை → நகரும் திரை → குறுகிய நடைப்பகுதி → திறந்த முற்றம். இப்போது படத்தில் திரையை மூடுங்க. அறையிலிருந்து நேராகச் செல்ல முடியாது; ஆனால் நடைப்பகுதி அங்கேயே இருக்கும். மரப்பலகைகளை மட்டும் காட்டும் படம் போதாது. நடைப்பகுதி அறையை ஒட்டியுள்ளதா என்று பார்க்க அகலமான படத்தைக் கேளுங்க.",
+    "tanglishExplanation": "Engawa-na room edge-la odra veranda illa passage. Layout-la room → sliding screen → narrow passage → open yard-nu trace pannunga. Ippo drawing-la screen-ai moodunga. Room-lendhu direct route block aagum; passage anga dhaan irukkum. Wood board close-up mattum podhaadhu. Passage room-ai ottiyirukkaa-nu paakka wide view kelunga.",
     "historicalBackground": "JapanGov describes engawa along traditional houses and the projecting eaves that shelter examples of it. Osaka’s cultural-property guide documents a real board-lined corridor alongside three rooms in the Masaki Memorial House.",
     "whyItExists": "The interval gives a building edge its own uses, such as passage or a pause near the outside, instead of treating the room and yard as the only two places.",
-    "realLifePractice": "Look at a plan, not only a material sample. Check what the passage runs alongside and whether it mediates the route to the outside.",
+    "realLifePractice": "Use three evidence labels: visible, inferred, and unknown. In a close-up, the boards are visible, a passage is possible, and its relationship to the room is unknown until you see the wider layout.",
     "scienceAndPsychology": "Keep the drawn plan fixed and change only whether a screen is open. Access changes; the position of the passage and roof do not.",
     "mythVsReality": {
       "myth": "Any wooden deck, or any gap called ma, is an engawa.",
@@ -356,8 +356,8 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "Add a freestanding deck across the yard. Explain in one sentence why its material is not enough to make it the same feature."
     ],
     "twoMinuteExercise": {
-      "title": "Three zones, one route",
-      "instruction": "Label room, edge passage and outside on a blank strip of paper. Point to the passage and describe what changes if the screen closes."
+      "title": "Can you identify it from one photo?",
+      "instruction": "Photo A shows only boards under a roof. Photo B shows a narrow strip adjoining the room and opening toward a yard. Which is stronger evidence for a room-edge passage? Answer: B. A does not show the relationship to the room. Now imagine the room's screen closed in B: the direct route changes, but the passage remains."
     },
     "challenges": {
       "daily": "Sketch the three zones from memory and identify the position of the eave.",
@@ -370,8 +370,8 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
     ],
     "limitations": "Examples vary by building, period and region. This is a drawing and observation exercise, not structural, accessibility or construction guidance.",
     "reflectionQuestions": [
-      "What remains when the screen closes?",
-      "If you can’t tell whether the passage adjoins the room, what further view would you ask to see?"
+      "What can you honestly label unknown in Photo A?",
+      "What changes in Photo B when the sliding screen closes? What stays in place?"
     ],
     "memoryTechnique": "Room → edge → outside. Name the edge, not just the wood.",
     "recommendedResources": [
