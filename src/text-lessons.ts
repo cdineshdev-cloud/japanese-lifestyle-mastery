@@ -1165,5 +1165,109 @@ export const TEXT_ONLY_LESSONS: Lesson[] = [
       "quickScript": [],
       "deepScript": []
     }
+  },
+  {
+    "id": "kumiodori-three-story-cues",
+    "category": "art",
+    "priority": "Useful",
+    "durationMin": 7,
+    "jpName": "Kumiodori",
+    "kanji": "組踊",
+    "pronunciation": "koo-mee-oh-doh-ree",
+    "title": {
+      "en": "Kumiodori: Follow three story cues",
+      "ta": "குமியொடோரி: கதையின் மூன்று குறிப்புகள்",
+      "tanglish": "Kumiodori: Kadhaiya moonu cues-la follow pannunga"
+    },
+    "summary": {
+      "en": "Separate what words, music and movement tell you in Okinawan musical theatre.",
+      "ta": "ஒகினாவா இசை நாடகத்தில் சொல், இசை, அசைவு தரும் தகவலைத் தனித்தனியாகப் பாருங்கள்.",
+      "tanglish": "Okinawa musical theatre-la vaarthai, music, movement enna solludhunu thanithaniya paarunga."
+    },
+    "englishExplanation": "Kumiodori is a musical theatre tradition from Okinawa. National Theatre Okinawa describes words, music and dance working together to carry a story. UNESCO describes a distinctive rhythm in the words and accompaniment on a traditional three-stringed instrument. Try recording three kinds of evidence: what a line states, what changes in the music, and what the performer does. A pause can tell you that an action stopped; it does not, on its own, prove why.",
+    "tamilExplanation": "குமியொடோரி ஒகினாவாவின் இசை நாடக மரபு. சொல், இசை, நடனம் மூன்றும் சேர்ந்து கதையை நகர்த்துவதாக ஒகினாவா தேசிய அரங்கம் விளக்குகிறது. வசனத்தின் தனித்த ஓசையையும் மூன்று நரம்புகள் கொண்ட மரபுக் கருவியின் துணையையும் யுனெஸ்கோ குறிப்பிடுகிறது. வசனம் என்ன சொல்கிறது, இசையில் என்ன மாறுகிறது, நடிகர் என்ன செய்கிறார் என்று தனித்தனியாகக் குறியுங்கள். நடிகர் நின்றது தெரிந்தாலும், ஏன் நின்றார் என்பது அதிலிருந்து மட்டும் தெரியாது.",
+    "tanglishExplanation": "Kumiodori oru Okinawa musical theatre tradition. Vaarthai, music, dance moonum serndhu kadhaiya kondu pogudhunu National Theatre Okinawa solludhu. UNESCO, dialogue-oda thani rhythm-aiyum moonu string irukkura instrument-aiyum kurippidudhu. Enna sonnaanga, music-la enna maaruchu, performer enna senjaanga-nu moonu column-la ezhudhunga. Oruvar ninnadhai paarkkalaam; edhukkaaga ninnaangannu adhai mattum vechu solla mudiyadhu.",
+    "historicalBackground": "National Theatre Okinawa dates the first performance to 1719 and credits Tamagusuku Chokun. It describes a Ryukyuan foundation and influences from mainland Japanese performing arts and Chinese theatre.",
+    "whyItExists": "The tradition originated at the Ryukyu court in a setting that included welcoming visiting Chinese envoys. Its form conveys a story through several coordinated kinds of cues.",
+    "realLifePractice": "Take any short scene. Write three observations before interpreting the character’s motivation.",
+    "scienceAndPsychology": "The columns separate observations from inferences. This is a reading exercise, not a claim about brain mechanisms or audience psychology.",
+    "mythVsReality": {
+      "myth": "Dance is the only part that carries the story.",
+      "reality": "The theatre describes words, music and dance working together."
+    },
+    "practicalBenefits": [
+      "Notice which part of a performance supplies each clue.",
+      "Say what alternative explanations are still possible."
+    ],
+    "realLifeStory": "Fictional: Priya sees a performer stop and writes “afraid.” Her friend notes a spoken instruction to wait. Priya revises her note: the stop is visible, waiting has textual support, and fear is not established.",
+    "diagramType": "stages",
+    "diagramData": {
+      "title": "Three cues, one scene",
+      "nodes": [
+        "Words: what is stated",
+        "Music: what is heard",
+        "Movement: what is seen",
+        "Interpretation: what remains uncertain"
+      ],
+      "caption": "A note-taking sequence, not a claim that the cues happen in this order."
+    },
+    "indianAdaptation": "Use a familiar Tamil stage scene or an imagined scene. Compare how you collect clues, not whether the two theatre traditions are equivalent.",
+    "stepByStep": [
+      "Draw three columns: words, music, movement.",
+      "Write one observation in each column.",
+      "Remove the spoken line and reread your notes.",
+      "Underline the conclusion that now lacks support."
+    ],
+    "twoMinuteExercise": {
+      "title": "Same pause, missing line",
+      "instruction": "Fictional scene: someone says “Wait here,” a held note sounds, and a performer stops. Cross out the line. Can you still say the performer stopped? Yes. Can you still say they were told to wait? No; neither a held note nor a visible stop supplies that instruction."
+    },
+    "challenges": {
+      "daily": "Write one observation and one possible interpretation of a scene you know.",
+      "weekly": "Compare the National Theatre and UNESCO entries. Mark one historical claim and one claim about the form."
+    },
+    "commonMistakes": [
+      "Treating a change in music as a verbatim instruction.",
+      "Naming a motive from a single gesture.",
+      "Assuming this fictional exercise is an authentic excerpt."
+    ],
+    "limitations": "No performance is reconstructed. Cue meanings vary by scene and cannot be assigned fixed translations here.",
+    "reflectionQuestions": [
+      "Which cue actually said to wait?",
+      "What would help you distinguish fear from obedience?"
+    ],
+    "memoryTechnique": "Words state. Music sounds. Movement shows.",
+    "recommendedResources": [
+      {
+        "type": "Article",
+        "title": "Kumiodori",
+        "creator": "National Theatre Okinawa"
+      },
+      {
+        "type": "Article",
+        "title": "Kumiodori, traditional Okinawan musical theatre",
+        "creator": "UNESCO"
+      }
+    ],
+    "citations": [
+      {
+        "title": "Kumiodori (Japanese)",
+        "author": "National Theatre Okinawa",
+        "year": "Undated",
+        "note": "Documents the 1719 performance, its court setting, and the components of the form.",
+        "url": "https://www.nt-okinawa.or.jp/okinawan-traditional-performing-arts/kumiodori"
+      },
+      {
+        "title": "Kumiodori, traditional Okinawan musical theatre",
+        "author": "UNESCO",
+        "year": "2010",
+        "note": "Inscription record describes the form, musical accompaniment and language.",
+        "url": "https://ich.unesco.org/en/RL/kumiodori-traditional-okinawan-musical-theatre-00405"
+      }
+    ],
+    "tamilAudio": {
+      "quickScript": [],
+      "deepScript": []
+    }
   }
 ];
